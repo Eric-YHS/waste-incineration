@@ -1,0 +1,10 @@
+{
+  "trigger": "User explicitly requested considering Transformer or moderately more complex models.",
+  "models": ["small_transformer", "patch_transformer"],
+  "shared_architecture": "32-dimensional embeddings, 2 encoder layers, 4 attention heads, feedforward width64, GELU, dropout .1, learned positional embeddings, causal attention, last-token linear increment head.",
+  "tokens": "small_transformer uses61 engineered time steps. patch_transformer groups5 adjacent steps into13 ordered patches using four zero-padding steps at beginning; flatten each patch and project to32. All actual observations are at/before origin. No downsampled or averaged target.",
+  "inputs": "Same 12-signal engineered history and pressure reference constraint. No extra raw sensors. Exact parameter counts reported.",
+  "training": "Same three chronological folds,15s training stride, missing augmentation, SmoothL1 beta .1, AdamW .001 wd .0001, max60epochs, validation MAE scheduler/checkpoint/earlystop8. No architecture sweep. Seed42 pilot and seed123 for qualified candidate.",
+  "evaluation": "Same overall MAE/MSE, flat abs(delta)<.2 MSE, large abs(delta)>.5 MAE, direction, stress tests and CPU/GPU parity. Existing joint gate unchanged. Compare prior TCN and ongoing GRU/multihorizon controls. Old last five days excluded from selection.",
+  "limits": "A fixed-budget failure does not prove all Transformers are inferior. A better development score does not prove independent cross-month performance. Do not claim academic novelty for attention or patching."
+}

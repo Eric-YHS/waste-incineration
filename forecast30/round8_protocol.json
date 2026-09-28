@@ -1,0 +1,10 @@
+{
+  "objective": "Improve observable state representation rather than suppressing every predicted change. Address flat false fluctuations without trading away large-change accuracy.",
+  "data": "Same 12 signals, same causal 330s history and pressure-reference constraint. Same three forward folds; old final five days excluded. No new sensors or labels at inference.",
+  "models": ["gru12", "tcn_multihorizon", "gru_multihorizon"],
+  "architecture": "GRU hidden32 with 72 engineered inputs; TCN original width32. Single 30s head or six heads for 5,10,15,20,25,30s increments. Report parameter counts. No architecture sweep.",
+  "loss": "SmoothL1 beta .1 on 30s increment. Multihorizon adds .2 times mean SmoothL1 over 5/10/15/20/25s increment heads. Each auxiliary endpoint requires actually observed valid flow; invalid auxiliary targets excluded. No intermediate future target used as an input.",
+  "checkpoint": "Tuning MAE, original early-stop and learning-rate recipe, max60 epochs, seed42. Same missing augmentation and AdamW settings. Prior round5 pressure-invariant TCN is frozen reference.",
+  "joint_gate": "In each forward fold flat abs(delta)<.2 MSE improves at least20%, overall MSE and MAE do not worsen, and >.5-change MAE worsens at most2%. No changes to previous joint gate. If no joint winner, retain negative and partial gains rather than promoting.",
+  "verification": "Future input isolation, auxiliary endpoint validity, checkpoint reload. Successful candidate requires seed123 and robustness confirmation before replacing delivery. Already-seen month is development evidence only."
+}

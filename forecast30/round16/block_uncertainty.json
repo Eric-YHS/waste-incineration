@@ -1,0 +1,115 @@
+{
+  "repetitions": 2000,
+  "seed": 20260928,
+  "results": [
+    {
+      "fold": "early",
+      "block_seconds": 7200,
+      "blocks": 36,
+      "paired_origins": 51766,
+      "metrics": {
+        "mae": {
+          "relative_change": -0.011598674418461519,
+          "block_interval95": [
+            -0.014633957175892776,
+            -0.008816024344377272
+          ]
+        },
+        "mse": {
+          "relative_change": -0.00979369854807266,
+          "block_interval95": [
+            -0.014553417585583947,
+            -0.004912826047343025
+          ]
+        },
+        "flat_mse": {
+          "relative_change": -0.03629850290835501,
+          "block_interval95": [
+            -0.0430400110810318,
+            -0.028983742564885975
+          ]
+        },
+        "large_mae": {
+          "relative_change": -0.0008793772128792288,
+          "block_interval95": [
+            -0.00456111349968272,
+            0.00253641080039248
+          ]
+        }
+      }
+    },
+    {
+      "fold": "pre_shutdown",
+      "block_seconds": 7200,
+      "blocks": 36,
+      "paired_origins": 51834,
+      "metrics": {
+        "mae": {
+          "relative_change": -0.026897488155904092,
+          "block_interval95": [
+            -0.04000795336133917,
+            -0.013923683837268866
+          ]
+        },
+        "mse": {
+          "relative_change": -0.06787310358578791,
+          "block_interval95": [
+            -0.09467762664286512,
+            -0.043074147064754674
+          ]
+        },
+        "flat_mse": {
+          "relative_change": -0.2392253414973462,
+          "block_interval95": [
+            -0.264319449767907,
+            -0.2139334426310717
+          ]
+        },
+        "large_mae": {
+          "relative_change": -0.000981536785619519,
+          "block_interval95": [
+            -0.024577642965219047,
+            0.026885306439692638
+          ]
+        }
+      }
+    },
+    {
+      "fold": "post_shutdown",
+      "block_seconds": 7200,
+      "blocks": 24,
+      "paired_origins": 34554,
+      "metrics": {
+        "mae": {
+          "relative_change": -0.04223736311727844,
+          "block_interval95": [
+            -0.05995102078792375,
+            -0.026123861577885283
+          ]
+        },
+        "mse": {
+          "relative_change": -0.10358893242686362,
+          "block_interval95": [
+            -0.14438920202685585,
+            -0.06657182229847562
+          ]
+        },
+        "flat_mse": {
+          "relative_change": -0.24256338499840047,
+          "block_interval95": [
+            -0.2598540062345313,
+            -0.2227635479988984
+          ]
+        },
+        "large_mae": {
+          "relative_change": -0.039475318753501965,
+          "block_interval95": [
+            -0.07310961315022203,
+            -0.0073873370925636
+          ]
+        }
+      }
+    }
+  ],
+  "limitation": "Descriptive seen-month intervals. Does not account for selection bias, dependence beyond block or cross-month regime shift."
+}

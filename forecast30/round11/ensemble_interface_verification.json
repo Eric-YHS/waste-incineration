@@ -1,0 +1,189 @@
+{
+  "checks": [
+    {
+      "fold": "early",
+      "index": 172800,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 173322,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 173845,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 174368,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 174891,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 175414,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 175937,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 176460,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 176983,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 177505,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 178028,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 178551,
+      "parity_error": 0.0
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 224640,
+      "parity_error": 3.6622701585997675e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 225163,
+      "parity_error": 7.336679249192457e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 225687,
+      "parity_error": 5.2184818670752975e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 226210,
+      "parity_error": 2.38160892962469e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 226734,
+      "parity_error": 3.813351156622957e-06
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 227257,
+      "parity_error": 1.9087034601739106e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 227781,
+      "parity_error": 4.820818450923525e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 228304,
+      "parity_error": 4.4660818048214423e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 228828,
+      "parity_error": 3.614046237032653e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229352,
+      "parity_error": 2.6637259793460544e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229875,
+      "parity_error": 1.4907065590819002e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 230399,
+      "parity_error": 1.4327990172091631e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 397440,
+      "parity_error": 0.00011518997143866727
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 397789,
+      "parity_error": 5.214450914081681e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 398138,
+      "parity_error": 4.610174087815722e-06
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 398487,
+      "parity_error": 0.00013743669057930674
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 398836,
+      "parity_error": 1.931138064037441e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399185,
+      "parity_error": 1.004381573466162e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399534,
+      "parity_error": 8.477123215300253e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399883,
+      "parity_error": 7.349993927618925e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400581,
+      "parity_error": 4.419756233176031e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400930,
+      "parity_error": 6.130610648824586e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 401628,
+      "parity_error": 2.0910472528612445e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 401977,
+      "parity_error": 1.1719537013732406e-05
+    }
+  ],
+  "future_isolation": true,
+  "stale_rejection": true,
+  "all_aux_missing_fallback": true,
+  "positive_pressure_offset": true,
+  "limitation": "Selected snapshots, not full continuous fault replay or operational aggregate accuracy"
+}

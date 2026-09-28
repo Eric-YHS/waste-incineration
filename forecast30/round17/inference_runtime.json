@@ -1,0 +1,8 @@
+{
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.4.3",
+  "torch": "2.10.0+cpu",
+  "sklearn": "1.8.0",
+  "scope": "Local inference verification environment; training runtime retained in checkpoint experiment JSON"
+}

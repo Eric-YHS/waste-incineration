@@ -1,0 +1,26 @@
+{
+  "starts": [
+    "2026-08-26T10:45:00",
+    "2026-08-28T10:45:00",
+    "2026-08-30T10:45:00"
+  ],
+  "duration_seconds": 2100,
+  "onset_seconds": 600,
+  "restore_seconds": 1200,
+  "scenarios": [
+    "clean",
+    "offset_positive",
+    "offset_negative",
+    "ramp_then_hold",
+    "frozen",
+    "missing"
+  ],
+  "amplitude": "2 training standard deviations of each of the two steam pressures",
+  "ramp_seconds": 300,
+  "models": [
+    "retained",
+    "pressure_invariant"
+  ],
+  "selection": "Fixed dates including known 11:00 difficult period. Descriptive engineering audit, not unseen validation. No model/threshold tuning.",
+  "recovery": "Compare against the same model on the identical clean episode, including status. Require exact recovery once all contaminated history leaves the 340s buffer."
+}

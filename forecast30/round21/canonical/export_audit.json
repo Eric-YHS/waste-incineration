@@ -1,0 +1,79 @@
+{
+  "torch": "2.7.1+cu126",
+  "mha_fastpath": false,
+  "weights_unchanged": true,
+  "rows": [
+    {
+      "stem": "pressure_invariant_early_777",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "max_evaluation_difference": 0.0,
+      "mean_evaluation_difference": 0.0,
+      "max_tune_difference": 0.0
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "max_evaluation_difference": 0.00054168701171875,
+      "mean_evaluation_difference": 5.510905975825153e-05,
+      "max_tune_difference": 0.0004425048828125
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "max_evaluation_difference": 0.00072479248046875,
+      "mean_evaluation_difference": 6.59540673950687e-05,
+      "max_tune_difference": 0.0006103515625
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "max_evaluation_difference": 0.00058746337890625,
+      "mean_evaluation_difference": 5.8606838138075545e-05,
+      "max_tune_difference": 0.00055694580078125
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "max_evaluation_difference": 0.0002899169921875,
+      "mean_evaluation_difference": 4.1142811824101955e-05,
+      "max_tune_difference": 0.00023651123046875
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "max_evaluation_difference": 0.00045013427734375,
+      "mean_evaluation_difference": 5.424974369816482e-05,
+      "max_tune_difference": 0.0003662109375
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "max_evaluation_difference": 0.000457763671875,
+      "mean_evaluation_difference": 5.0705424655461684e-05,
+      "max_tune_difference": 0.000396728515625
+    }
+  ]
+}

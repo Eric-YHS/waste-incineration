@@ -1,0 +1,182 @@
+{
+  "clean": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.3624501854482323,
+        "sustained": 0.21322716606987846,
+        "recovery": 0.21800587224025353,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.3546077843868371,
+        "sustained": 0.21049617249288677,
+        "recovery": 0.20933932884066714,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "offset_positive": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.4061544013745857,
+        "sustained": 0.3204412578064718,
+        "recovery": 0.2200150583304611,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        330,
+        325,
+        330
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.3947013700851286,
+        "sustained": 0.21049617249288677,
+        "recovery": 0.21990286135206036,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        330
+      ]
+    }
+  },
+  "offset_negative": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.38988591203785905,
+        "sustained": 0.24538996190200618,
+        "recovery": 0.22069190530215993,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        330
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.38949349913934267,
+        "sustained": 0.21049617249288677,
+        "recovery": 0.22281280218386182,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        330
+      ]
+    }
+  },
+  "ramp_then_hold": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.4771615615998856,
+        "sustained": 0.35487441074701004,
+        "recovery": 0.2200150583304611,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        330,
+        325,
+        330
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.4296896192762587,
+        "sustained": 0.25167290958357447,
+        "recovery": 0.21990286135206036,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        330
+      ]
+    }
+  },
+  "frozen": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.4303191599219736,
+        "sustained": 0.2438523092387635,
+        "recovery": 0.21418350818110446,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        310,
+        320,
+        275
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.44028010512843274,
+        "sustained": 0.2564493344153887,
+        "recovery": 0.22000604517319622,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        305
+      ]
+    }
+  },
+  "missing": {
+    "retained": {
+      "phase_mae": {
+        "before": 0.18304335765349558,
+        "onset": 0.4350948526401712,
+        "sustained": 0.24014098555953414,
+        "recovery": 0.2200773650524663,
+        "recovered": 0.1632758549281529
+      },
+      "recovery_seconds": [
+        315,
+        315,
+        305
+      ]
+    },
+    "pressure_invariant": {
+      "phase_mae": {
+        "before": 0.18003116509853265,
+        "onset": 0.44428222347991636,
+        "sustained": 0.2555021592128424,
+        "recovery": 0.22097520267262177,
+        "recovered": 0.16218771253313338
+      },
+      "recovery_seconds": [
+        330,
+        330,
+        320
+      ]
+    }
+  }
+}

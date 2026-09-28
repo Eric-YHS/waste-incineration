@@ -1,0 +1,18 @@
+{
+  "status": "Locked before round4 training; exploratory development on the existing month, not independent validation.",
+  "motivation": "One month only. Limit added dimensions, parameters and search budget; test compressed process information before raw sensor expansion.",
+  "target": "Original observed main steam flow at t+30 seconds, t/h; same normal gate and chronological folds as round3_protocol.json.",
+  "sequence_candidates": ["air15", "domain18", "domain_slow26"],
+  "features": {"air15": "12 core + 3 air distribution summaries", "domain18": "air15 + 3 robust temperature spatial summaries", "domain_slow26": "domain18 + causal 10/30 minute means of feed setting, grate speed, oxygen and spatial temperature median"},
+  "network": "Same width32 TCN as round3; no width/depth search. Explicit rates, SmoothL1, missing augmentation, max60 epochs, early stop8, same optimizer.",
+  "seed": 42,
+  "confirmation_seed": 123,
+  "tree": "HistGradientBoosting on matched core/domain/slow feature sets, 12 or 24 leaves, learning_rate0.05, l2_regularization10, min_samples_leaf200, max_iter300; select 100/200/300 iterations only on chronological tuning. No random early-stop split.",
+  "ridge": "Same handcrafted inputs, training scaling, alpha=[100,1000,10000]; choose on chronological tuning.",
+  "selection": "Mean fold MAE, require >=3% gain over same-origin round3, no fold MAE or p95 worsening >2%; examine worst day and movement>1 separately. If no candidate passes, retain round3, report negative results. Do not add candidates after results just to obtain a win.",
+  "uncertainty": "Paired continuous 6-hour block bootstrap of absolute-error differences, developmental descriptive intervals, not independent generalization guarantees.",
+  "scope": "This stage evaluates compressed features and long historical summaries, not a learned multi-branch architecture or physics conservation law.",
+  "latency_budget": "CPU feature plus inference p95 <50ms provisional. Benchmark only promotion candidates; no promotion without runtime parity and fault tests.",
+  "old_holdout": "Do not use Aug26-30 to search in this round. No new month available.",
+  "fallback": "Keep existing deployed-prototype files unchanged unless candidate passes accuracy, robustness and runtime checks."
+}

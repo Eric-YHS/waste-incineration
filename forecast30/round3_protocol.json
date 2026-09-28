@@ -1,0 +1,20 @@
+{
+  "objective": "Lower 30-second MAE while maintaining temporal generalization and robustness; never change the target to a smoothed easier task.",
+  "data": "Existing 5-second export, original target at t+30s, t/h. No new month is available.",
+  "folds": [
+    {"name":"early","train_end":"2026-08-09","tune_end":"2026-08-11","eval_end":"2026-08-14"},
+    {"name":"pre_shutdown","train_end":"2026-08-12","tune_end":"2026-08-14","eval_end":"2026-08-17"},
+    {"name":"post_shutdown","train_end":"2026-08-21","tune_end":"2026-08-24","eval_end":"2026-08-26"}
+  ],
+  "old_holdout": "Aug 26-30 is already seen. Do not use it for this round's model selection. Recompute only after the candidate is fixed, labeled as development replay.",
+  "primary_selection": "Mean clean evaluation MAE across three folds; require each fold to beat same-fold persistence, compare p95 and worst-day MAE. Report robustness separately rather than hide tradeoffs in a score.",
+  "experiments": ["control_tcn15", "rates_tcn12", "rates_mlp12", "rates_hybrid12"],
+  "selection_seed": 42,
+  "confirmation_seed": 123,
+  "max_epochs": 60,
+  "early_stopping_patience": 8,
+  "stress": "On identical every-12th evaluation origins: two steam-pressure channels missing, frozen for 60s, current 10-training-std pressure spike, whole input delayed 5s/10s. No faults in target labels. Compare raw model and explicit fallback where implemented.",
+  "uncertainty": "Use tuning errors for 90% empirical absolute-error band; report actual coverage and width on later folds, no guarantee under shift.",
+  "acceptance_limit": "One month cannot establish cross-month or new waste composition generalization. No claimed industry MAE standard without sensor accuracy and business tolerance.",
+  "questions_policy": "Accumulate only consequential observed issues locally; do not interrupt the enterprise for speculative questions."
+}

@@ -1,0 +1,546 @@
+{
+  "comparisons": [
+    {
+      "fold": "early",
+      "index": 172800,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 173677,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 174554,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 175432,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 176309,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 177186,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 178064,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 178941,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 179818,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 180764,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 181641,
+      "error": 0.0
+    },
+    {
+      "fold": "early",
+      "index": 182519,
+      "error": 0.0
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 224640,
+      "error": 4.3245135458391815e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 225518,
+      "error": 7.906479640951147e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 226397,
+      "error": 0.0
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 227275,
+      "error": 8.16674425010433e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 228154,
+      "error": 1.4137675137249062e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229032,
+      "error": 0.0
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229911,
+      "error": 0.0
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 230789,
+      "error": 8.55356289264364e-06
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 231668,
+      "error": 2.3603750747724916e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 232546,
+      "error": 5.486717881808545e-06
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 233425,
+      "error": 2.350333829781448e-05
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 234303,
+      "error": 2.478832388419505e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 397440,
+      "error": 0.00014060519350778122
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 398025,
+      "error": 1.840386072160527e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399196,
+      "error": 2.568855202866871e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399782,
+      "error": 1.4199819645455136e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400368,
+      "error": 7.625149464729475e-06
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400953,
+      "error": 6.192431426654821e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 401539,
+      "error": 2.9114388510720346e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 402125,
+      "error": 1.4349414556136253e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 402710,
+      "error": 2.0636327647594044e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 403296,
+      "error": 4.358256835246266e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 403882,
+      "error": 3.29126124540835e-05
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 404467,
+      "error": 5.271916690219314e-05
+    }
+  ],
+  "checks": [
+    {
+      "fold": "early",
+      "index": 172800,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 173677,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 174554,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 175432,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 176309,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 177186,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 178064,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 178941,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 179818,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 180764,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 181641,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "early",
+      "index": 182519,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 224640,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 225518,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 226397,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 227275,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 228154,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229032,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 229911,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 230789,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 231668,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 232546,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 233425,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "pre_shutdown",
+      "index": 234303,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 397440,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 398025,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399196,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 399782,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400368,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 400953,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 401539,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 402125,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 402710,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 403296,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 403882,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    },
+    {
+      "fold": "post_shutdown",
+      "index": 404467,
+      "future_isolation": true,
+      "bad_quality_disables_gate": true,
+      "stale_rejected": true,
+      "positive_negative_pressure_offset_invariance": true,
+      "pressure_spike_disables_gate": true,
+      "all_aux_missing_fallback": true
+    }
+  ]
+}

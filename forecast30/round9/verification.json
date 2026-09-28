@@ -1,0 +1,277 @@
+{
+  "checks": 48,
+  "rows": [
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 172800,
+      "difference": 7.474422454833984e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 180263,
+      "difference": 3.102421760559082e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 187658,
+      "difference": 1.379847526550293e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 195053,
+      "difference": 4.215538501739502e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 202448,
+      "difference": 1.958012580871582e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 209843,
+      "difference": 8.416175842285156e-05
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 217238,
+      "difference": 0.00012597441673278809
+    },
+    {
+      "stem": "patch_transformer_early_42",
+      "index": 224633,
+      "difference": 5.5342912673950195e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 397440,
+      "difference": 2.8580427169799805e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 402376,
+      "difference": 0.00011295825242996216
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 407312,
+      "difference": 2.9385089874267578e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 412248,
+      "difference": 0.00011900067329406738
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 417184,
+      "difference": 5.9276819229125977e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 422120,
+      "difference": 2.4944543838500977e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 427056,
+      "difference": 6.937235593795776e-05
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "index": 431993,
+      "difference": 6.845593452453613e-05
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 224640,
+      "difference": 1.1965632438659668e-05
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 232044,
+      "difference": 1.6987323760986328e-06
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 239449,
+      "difference": 0.00014314055442810059
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 246854,
+      "difference": 6.198883056640625e-06
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 254258,
+      "difference": 1.55717134475708e-05
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 261663,
+      "difference": 2.796947956085205e-05
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 269068,
+      "difference": 6.808340549468994e-05
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "index": 276473,
+      "difference": 8.437037467956543e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 172800,
+      "difference": 8.791685104370117e-07
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 180263,
+      "difference": 2.81408429145813e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 187658,
+      "difference": 2.524256706237793e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 195053,
+      "difference": 2.332031726837158e-06
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 202448,
+      "difference": 6.812810897827148e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 209843,
+      "difference": 9.223818778991699e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 217238,
+      "difference": 5.8650970458984375e-05
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "index": 224633,
+      "difference": 0.00010994076728820801
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 397440,
+      "difference": 8.305907249450684e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 402376,
+      "difference": 6.060302257537842e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 407312,
+      "difference": 9.399652481079102e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 412248,
+      "difference": 2.73287296295166e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 417184,
+      "difference": 5.066394805908203e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 422120,
+      "difference": 4.571676254272461e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 427056,
+      "difference": 2.5838613510131836e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "index": 431993,
+      "difference": 7.283687591552734e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 224640,
+      "difference": 4.978477954864502e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 232044,
+      "difference": 2.1278858184814453e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 239449,
+      "difference": 4.357099533081055e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 246854,
+      "difference": 0.0001030266284942627
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 254258,
+      "difference": 1.519918441772461e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 261663,
+      "difference": 4.32133674621582e-06
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 269068,
+      "difference": 4.661083221435547e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "index": 276473,
+      "difference": 4.997849464416504e-05
+    }
+  ],
+  "auxiliary_audits": [
+    {
+      "stem": "patch_transformer_early_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 29153
+    },
+    {
+      "stem": "patch_transformer_post_shutdown_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 29153
+    },
+    {
+      "stem": "patch_transformer_pre_shutdown_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 29153
+    },
+    {
+      "stem": "small_transformer_early_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    },
+    {
+      "stem": "small_transformer_post_shutdown_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_42",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    }
+  ]
+}

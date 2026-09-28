@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Additional water branch, spray-water and actuator history may distinguish real disturbances from spurious flat predictions",
+  "scope": "Gate-only information ablation on frozen round11 two-seed backbones, not a claim to exhaust input usefulness for neural retraining",
+  "groups": ["water: 3 signals", "spray: 4 signals", "actuator: 3 signals"],
+  "features": "Current value and trailing 30s/60s differences per signal; no guessed physical balance or delay",
+  "quality": "GOOD finite observations on exact existing grid, no fill, missing selected feature disables shrinkage; audit each training period",
+  "fit_select_refit": "Same first-half validation fit and second-half selection as round11, full validation refit, future evaluation",
+  "search": "Same 40 gate configurations per group; no extra hyperparameter search or group-combination search",
+  "criteria": "Every forward fold: flat MSE decreases >=20%, overall MSE and MAE do not increase, large-change MAE increases <=2%, relative to averaged TCN; also report original TCN",
+  "reference": "Round11 unchanged gate with no new process inputs",
+  "limits": "Same month already explored. Group comparison is exploratory, not independent confirmation. New physical channels require future field quality and continuous-fault checks before deployment."
+}

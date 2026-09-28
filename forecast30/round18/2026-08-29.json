@@ -1,0 +1,50 @@
+{
+  "day": "2026-08-29",
+  "origins": 17280,
+  "rows": [
+    {
+      "model": "tcn42",
+      "issued": 17280,
+      "scored": 17280,
+      "statuses": {
+        "ok": 17005,
+        "degraded": 275
+      },
+      "paired_metrics": {
+        "n": 17280,
+        "mae": 0.2060867049075939,
+        "mse": 0.0852319789124286,
+        "p95": 0.5672023773193359,
+        "flat_mse": 0.03935567674858833,
+        "flat_n": 6142,
+        "flat_false_movement": 0.30739172907847606,
+        "large_mae": 0.31346443436457905,
+        "large_n": 4545,
+        "large_direction": 0.9584158415841584
+      }
+    },
+    {
+      "model": "frozen_candidate",
+      "issued": 17280,
+      "scored": 17280,
+      "statuses": {
+        "ok": 17005,
+        "degraded": 275
+      },
+      "paired_metrics": {
+        "n": 17280,
+        "mae": 0.19531209885828293,
+        "mse": 0.07444559302252117,
+        "p95": 0.5121096646005199,
+        "flat_mse": 0.029643444931761635,
+        "flat_n": 6142,
+        "flat_false_movement": 0.21165744057310323,
+        "large_mae": 0.29620503274302895,
+        "large_n": 4545,
+        "large_direction": 0.9720572057205721
+      }
+    }
+  ],
+  "gate_active": 17005,
+  "passes_joint_gate": true
+}

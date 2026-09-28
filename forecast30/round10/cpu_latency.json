@@ -1,0 +1,20 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "torch": "2.10.0+cpu",
+  "threads": 2,
+  "repetitions": 100,
+  "scope": "Warm repeated input, includes quality checks, feature generation and inference; excludes loading and data collection.",
+  "results": [
+    {
+      "model": "tcn",
+      "median_ms": 2.0813000155612826,
+      "p95_ms": 2.3652150528505445
+    },
+    {
+      "model": "transformer_gate",
+      "median_ms": 5.75320003554225,
+      "p95_ms": 6.604934995993972
+    }
+  ]
+}

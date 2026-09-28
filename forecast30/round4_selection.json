@@ -1,0 +1,14 @@
+{
+  "decision": "retain_round3_rates_tcn12_release_42_with_guard_v3",
+  "reason": "No predeclared compact process-feature candidate passed the >=3% mean forward-MAE improvement requirement. All three mean MAEs worsened against the same-origin seed42 baseline.",
+  "baseline_mean_mae": 0.1902469793955485,
+  "candidate_mean_mae": {"air15": 0.1914802392323812, "domain18": 0.19459940493106842, "domain_slow26": 0.19635884960492453},
+  "seed123_confirmation": {"candidate": "air15", "baseline_mean_mae": 0.1909037580092748, "candidate_mean_mae": 0.1912447214126587},
+  "operational_model_changed": false,
+  "last_five_day_model_search_performed": false,
+  "new_runtime_promoted": false,
+  "innovation_claim": "These spatial summaries and 10/30-minute historical means are not demonstrated improvements under this recipe; do not advertise them as successful domain customization.",
+  "limits": "One month of development data. Training/evaluation gaps can reflect both overfitting and temporal distribution shifts. This result does not establish that all additional sensors or all domain-aware architectures are unhelpful.",
+  "artifacts": "Local round4 contains final trial weights/scalers, selected tabular models, metrics, diagnostics, bootstrap summary and logs. Dense sequence replay arrays remain on ali in /root/steam_forecast_30s_20260928/round4. CPU pilot stored separately.",
+  "future_direction": "If further algorithm research is pursued, predeclare a small-budget experiment preserving the core predictor and constraining any context correction, rather than expanding the raw input set or repeatedly searching this month. Independent-month evaluation remains necessary."
+}

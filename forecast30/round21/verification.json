@@ -1,0 +1,514 @@
+{
+  "checkpoints": [
+    "pressure_invariant_early_777",
+    "pressure_invariant_pre_shutdown_777",
+    "pressure_invariant_post_shutdown_777",
+    "pressure_invariant_early_2026",
+    "pressure_invariant_pre_shutdown_2026",
+    "pressure_invariant_post_shutdown_2026",
+    "small_transformer_early_777",
+    "small_transformer_pre_shutdown_777",
+    "small_transformer_post_shutdown_777",
+    "small_transformer_early_2026",
+    "small_transformer_pre_shutdown_2026",
+    "small_transformer_post_shutdown_2026"
+  ],
+  "checks": [
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 172800,
+      "difference": 1.0281801223754883e-06
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 180263,
+      "difference": 9.723007678985596e-07
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 187658,
+      "difference": 4.023313522338867e-07
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 195053,
+      "difference": 3.0994415283203125e-06
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 202448,
+      "difference": 1.1920928955078125e-07
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 209843,
+      "difference": 2.3543834686279297e-06
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 217238,
+      "difference": 1.6689300537109375e-06
+    },
+    {
+      "stem": "pressure_invariant_early_777",
+      "index": 224633,
+      "difference": 2.2649765014648438e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 224640,
+      "difference": 2.0936131477355957e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 232044,
+      "difference": 2.6226043701171875e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 239449,
+      "difference": 2.5033950805664062e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 246854,
+      "difference": 6.258487701416016e-07
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 254258,
+      "difference": 1.3113021850585938e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 261663,
+      "difference": 1.341104507446289e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 269068,
+      "difference": 2.1532177925109863e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_777",
+      "index": 276473,
+      "difference": 3.3080577850341797e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 397440,
+      "difference": 8.940696716308594e-08
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 402376,
+      "difference": 1.2069940567016602e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 407312,
+      "difference": 9.5367431640625e-07
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 412248,
+      "difference": 2.6226043701171875e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 417184,
+      "difference": 1.1920928955078125e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 422120,
+      "difference": 1.4007091522216797e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 427056,
+      "difference": 1.7210841178894043e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_777",
+      "index": 431993,
+      "difference": 1.1920928955078125e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 172800,
+      "difference": 1.0952353477478027e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 180263,
+      "difference": 3.7029385566711426e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 187658,
+      "difference": 1.4901161193847656e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 195053,
+      "difference": 3.3229589462280273e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 202448,
+      "difference": 6.556510925292969e-07
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 209843,
+      "difference": 3.129243850708008e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 217238,
+      "difference": 1.1026859283447266e-06
+    },
+    {
+      "stem": "pressure_invariant_early_2026",
+      "index": 224633,
+      "difference": 5.960464477539062e-07
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 224640,
+      "difference": 1.996755599975586e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 232044,
+      "difference": 3.5762786865234375e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 239449,
+      "difference": 3.2335519790649414e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 246854,
+      "difference": 8.344650268554688e-07
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 254258,
+      "difference": 3.5762786865234375e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 261663,
+      "difference": 7.450580596923828e-07
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 269068,
+      "difference": 1.959502696990967e-06
+    },
+    {
+      "stem": "pressure_invariant_pre_shutdown_2026",
+      "index": 276473,
+      "difference": 1.2516975402832031e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 397440,
+      "difference": 2.2873282432556152e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 402376,
+      "difference": 7.096678018569946e-07
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 407312,
+      "difference": 1.7881393432617188e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 412248,
+      "difference": 3.0100345611572266e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 417184,
+      "difference": 2.086162567138672e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 422120,
+      "difference": 1.1324882507324219e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 427056,
+      "difference": 1.0505318641662598e-06
+    },
+    {
+      "stem": "pressure_invariant_post_shutdown_2026",
+      "index": 431993,
+      "difference": 1.5795230865478516e-06
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 172800,
+      "difference": 7.449090480804443e-05
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 180263,
+      "difference": 4.81531023979187e-05
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 187658,
+      "difference": 7.236003875732422e-05
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 195053,
+      "difference": 2.5272369384765625e-05
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 202448,
+      "difference": 7.966160774230957e-05
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 209843,
+      "difference": 0.00010567903518676758
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 217238,
+      "difference": 0.0001182258129119873
+    },
+    {
+      "stem": "small_transformer_early_777",
+      "index": 224633,
+      "difference": 2.2023916244506836e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 224640,
+      "difference": 5.868077278137207e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 232044,
+      "difference": 3.0353665351867676e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 239449,
+      "difference": 0.00010114908218383789
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 246854,
+      "difference": 0.0001634061336517334
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 254258,
+      "difference": 7.267296314239502e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 261663,
+      "difference": 0.00014039874076843262
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 269068,
+      "difference": 3.2104551792144775e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_777",
+      "index": 276473,
+      "difference": 0.00014060735702514648
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 397440,
+      "difference": 8.243322372436523e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 402376,
+      "difference": 3.5120174288749695e-06
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 407312,
+      "difference": 0.00012242794036865234
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 412248,
+      "difference": 0.00017304718494415283
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 417184,
+      "difference": 0.00024586915969848633
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 422120,
+      "difference": 1.7762184143066406e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 427056,
+      "difference": 9.212642908096313e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 431993,
+      "difference": 2.568960189819336e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 172800,
+      "difference": 1.0557472705841064e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 180263,
+      "difference": 2.5704503059387207e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 187658,
+      "difference": 4.100799560546875e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 195053,
+      "difference": 1.239776611328125e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 202448,
+      "difference": 0.00011271238327026367
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 209843,
+      "difference": 4.805624485015869e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 217238,
+      "difference": 5.1915645599365234e-05
+    },
+    {
+      "stem": "small_transformer_early_2026",
+      "index": 224633,
+      "difference": 6.0498714447021484e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 224640,
+      "difference": 6.464123725891113e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 232044,
+      "difference": 7.867813110351562e-06
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 239449,
+      "difference": 0.00010687112808227539
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 246854,
+      "difference": 9.799003601074219e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 254258,
+      "difference": 9.922683238983154e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 261663,
+      "difference": 1.0699033737182617e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 269068,
+      "difference": 3.053247928619385e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_2026",
+      "index": 276473,
+      "difference": 0.00010752677917480469
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 397440,
+      "difference": 1.7285346984863281e-06
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 402376,
+      "difference": 6.517767906188965e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 407312,
+      "difference": 3.3795833587646484e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 412248,
+      "difference": 0.00011496245861053467
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 417184,
+      "difference": 1.1920928955078125e-07
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 422120,
+      "difference": 3.756582736968994e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 427056,
+      "difference": 0.0002076476812362671
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 431993,
+      "difference": 0.00016689300537109375
+    }
+  ],
+  "selection_and_time_boundary_checks": true,
+  "torch": "2.10.0+cpu",
+  "tolerance": 0.0002,
+  "passed": false,
+  "failures": [
+    {
+      "stem": "small_transformer_post_shutdown_777",
+      "index": 417184,
+      "difference": 0.00024586915969848633
+    },
+    {
+      "stem": "small_transformer_post_shutdown_2026",
+      "index": 427056,
+      "difference": 0.0002076476812362671
+    }
+  ]
+}

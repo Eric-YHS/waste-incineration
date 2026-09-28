@@ -1,0 +1,11 @@
+{
+  "stage": "Ablations after initial four configurations, before inspecting any round-3 Aug26-30 result",
+  "reason": "Initial improvement combines longer training, loss, rates and augmentation. Separate effects and check a second seed rather than attribute all gain to feature engineering.",
+  "experiments": [
+    "Confirm rates_tcn12 with seed123 on all three chronological folds",
+    "robust_tcn12: same long training, smooth L1, dropout augmentation but no explicit rate channels",
+    "long_control_tcn15: original 15-channel MSE architecture with longer training and LR scheduling"
+  ],
+  "guard": "Pressure rate warning above 8 training standard deviations, recorded missing predictors, or both pressure signals flat for 60s while flow range exceeds0.3t/h. Use independently fitted target-only AR fallback; report false warning/fallback fractions. Input older than2s is unavailable rather than silently called a current forecast. Thresholds are engineering hypotheses, not confirmed faults.",
+  "selection": "Retain all ablation results. Select from clean cross-fold MAE, p95, worst day and guarded stress results. No arbitrary numeric target or test-driven seed picking."
+}

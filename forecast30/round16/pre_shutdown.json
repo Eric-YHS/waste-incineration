@@ -1,0 +1,139 @@
+{
+  "fold": "pre_shutdown",
+  "origins": 51840,
+  "rows": [
+    {
+      "model": "tcn42",
+      "statuses": {
+        "ok": 50504,
+        "degraded": 1336
+      },
+      "issued": 51840,
+      "scored": 51834,
+      "unavailable_labels": 6,
+      "coverage": 1.0,
+      "paired_metrics": {
+        "n": 51834,
+        "mae": 0.1941277572078994,
+        "mse": 0.07796609904874724,
+        "p95": 0.5397571563720702,
+        "flat_mse": 0.03413127796834518,
+        "flat_n": 20599,
+        "flat_false_movement": 0.2811786979950483,
+        "large_mae": 0.320216482576138,
+        "large_n": 11186,
+        "large_direction": 0.9549436795994993
+      },
+      "daily": [
+        {
+          "day": "2026-08-14",
+          "n": 17280,
+          "mae": 0.19984981042367442,
+          "mse": 0.08664244578146651,
+          "p95": 0.5588760375976561,
+          "flat_mse": 0.035802594294379146,
+          "flat_n": 6770,
+          "flat_false_movement": 0.27134416543574597,
+          "large_mae": 0.33495131275578444,
+          "large_n": 3858,
+          "large_direction": 0.9525660964230172
+        },
+        {
+          "day": "2026-08-15",
+          "n": 17280,
+          "mae": 0.19405892027748955,
+          "mse": 0.0790478657015565,
+          "p95": 0.542972564697265,
+          "flat_mse": 0.035945517606088585,
+          "flat_n": 6386,
+          "flat_false_movement": 0.30895709364234264,
+          "large_mae": 0.30718257692125106,
+          "large_n": 4032,
+          "large_direction": 0.964781746031746
+        },
+        {
+          "day": "2026-08-16",
+          "n": 17274,
+          "mae": 0.18847257731840597,
+          "mse": 0.06820459625252555,
+          "p95": 0.5193107604980466,
+          "flat_mse": 0.031054488252655377,
+          "flat_n": 7443,
+          "flat_false_movement": 0.26629047427112723,
+          "large_mae": 0.31891361023615866,
+          "large_n": 3296,
+          "large_direction": 0.9456917475728155
+        }
+      ]
+    },
+    {
+      "model": "ensemble_gate",
+      "statuses": {
+        "ok": 50504,
+        "degraded": 1336
+      },
+      "issued": 51840,
+      "scored": 51834,
+      "unavailable_labels": 6,
+      "coverage": 1.0,
+      "paired_metrics": {
+        "n": 51834,
+        "mae": 0.18890620815766773,
+        "mse": 0.0726742979318318,
+        "p95": 0.5125537548297359,
+        "flat_mse": 0.025966211340626957,
+        "flat_n": 20599,
+        "flat_false_movement": 0.17724161367056654,
+        "large_mae": 0.3199021783191278,
+        "large_n": 11186,
+        "large_direction": 0.9671017343107455
+      },
+      "daily": [
+        {
+          "day": "2026-08-14",
+          "n": 17280,
+          "mae": 0.19322478178465993,
+          "mse": 0.08057078822943216,
+          "p95": 0.5243168414141387,
+          "flat_mse": 0.02822947806163973,
+          "flat_n": 6770,
+          "flat_false_movement": 0.1793205317577548,
+          "large_mae": 0.32839193764522,
+          "large_n": 3858,
+          "large_direction": 0.9642301710730948
+        },
+        {
+          "day": "2026-08-15",
+          "n": 17280,
+          "mae": 0.1887949846015863,
+          "mse": 0.07299646546164304,
+          "p95": 0.5112268995610854,
+          "flat_mse": 0.026700217614327545,
+          "flat_n": 6386,
+          "flat_false_movement": 0.1969934231130598,
+          "large_mae": 0.30719131206934897,
+          "large_n": 4032,
+          "large_direction": 0.9794146825396826
+        },
+        {
+          "day": "2026-08-16",
+          "n": 17274,
+          "mae": 0.18469739669388754,
+          "mse": 0.06445278541257327,
+          "p95": 0.5038214130919217,
+          "flat_mse": 0.02327782228176515,
+          "flat_n": 7443,
+          "flat_false_movement": 0.15840386940749698,
+          "large_mae": 0.3255140476270904,
+          "large_n": 3296,
+          "large_direction": 0.9554004854368932
+        }
+      ]
+    }
+  ],
+  "gate_active": 50504,
+  "paired_origins": 51834,
+  "passes_joint_gate": true,
+  "elapsed_seconds": 630.4651875495911,
+  "scope": "All 5s origins in forward interval; actual protected interface. Fresh100ms arrival assumed; not real network or independent month."
+}

@@ -1,0 +1,10 @@
+{
+  "recorded_after": "Flat-probability postprocessing failed the original joint gate on all three tuning windows. Approx 20 percent flat MSE benefit cost 6-8 percent large-change MAE.",
+  "purpose": "Test whether learning flat-sensitive costs end-to-end can improve the tradeoff compared with postprocessing.",
+  "recipes": ["flat_mse2", "flat_huber2"],
+  "weight": "Training labels with abs(delta)<.2 t/h get weight2, all others weight1. Fixed, no sweep. Loss is weighted MSE or weighted SmoothL1 beta .1, divided by sum of weights.",
+  "checkpoint": "Validation weighted MSE with the same weight definition. Scheduler and early stopping use this criterion; other settings and three folds unchanged.",
+  "inference": "Identical pressure-invariant 12-signal TCN. Future flat labels are used only in training/evaluation losses, never inference.",
+  "evaluation": "Report flat MSE and false movements, overall MSE/MAE, large-change MAE and direction. Retain previous joint release gate; any tradeoff-only candidate is not automatically promoted. Last five days excluded.",
+  "limit": "Seed42 development pilot. Only successful joint candidate receives seed123 confirmation. No claim that reweighting creates new information or guarantees flat/noisy regimes are identifiable."
+}

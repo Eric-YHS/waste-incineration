@@ -1,0 +1,11 @@
+{
+  "purpose": "Seed-pair sensitivity confirmation of fixed heterogeneous mixture, without retuning to observed2.15%large-change degradation",
+  "new_pair": [777, 2026],
+  "original_pair": [42, 123],
+  "training": "Existing round5 pressure-invariant TCN and round9 small Transformer recipes, each on all three original chronological folds, 12 fits total",
+  "prediction": "Each architecture averages two seeds, architectures combined with equal weight; no weight search",
+  "gate": "Unchanged round20 features, classifiers, validation-half selection, full-validation refit and candidate grid",
+  "acceptance": "Each fold flat MSE improvement >=20%, overall MAE/MSE not worse, large-change MAE worsening <=2% relative to same-pair doubleTCN",
+  "decision": "Report both pairs, including prior first-fold failure. Do not promote by selecting whichever pair looks better on evaluation. New seeds do not create independent month evidence.",
+  "frozen_candidate": "Round17 artifacts and v1.1 remain unchanged"
+}

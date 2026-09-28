@@ -1,0 +1,200 @@
+[
+  {
+    "config": "flat_mse2",
+    "fold": "early",
+    "baseline": {
+      "n": 51766,
+      "mae": 0.18286082127711156,
+      "mse": 0.06885970051947393,
+      "p95": 0.4983081817626953,
+      "flat_mse": 0.03095223579659391,
+      "flat_n": 21690,
+      "flat_false_movement": 0.27680958967266023,
+      "large_mae": 0.3165846254633761,
+      "large_n": 9744,
+      "large_direction": 0.9574096880131363
+    },
+    "evaluation": {
+      "n": 51766,
+      "mae": 0.1865368912974691,
+      "mse": 0.06815590884569307,
+      "p95": 0.5063076019287109,
+      "flat_mse": 0.027925963632351516,
+      "flat_n": 21690,
+      "flat_false_movement": 0.23079760258183496,
+      "large_mae": 0.3347526027259764,
+      "large_n": 9744,
+      "large_direction": 0.957820197044335
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.09777232843953121,
+    "overall_mse_change": -0.010220661264447761,
+    "overall_mae_change": 0.020103103522578714,
+    "large_mae_change": 0.05738742756698412
+  },
+  {
+    "config": "flat_mse2",
+    "fold": "pre_shutdown",
+    "baseline": {
+      "n": 51834,
+      "mae": 0.19410695719462273,
+      "mse": 0.077940450706294,
+      "p95": 0.5393707275390625,
+      "flat_mse": 0.03411931799688766,
+      "flat_n": 20599,
+      "flat_false_movement": 0.28064469148987814,
+      "large_mae": 0.3200355412472814,
+      "large_n": 11186,
+      "large_direction": 0.955480064366172
+    },
+    "evaluation": {
+      "n": 51834,
+      "mae": 0.1973085990358513,
+      "mse": 0.07810962512415758,
+      "p95": 0.5433631896972656,
+      "flat_mse": 0.0294915528168594,
+      "flat_n": 20599,
+      "flat_false_movement": 0.2268556726054663,
+      "large_mae": 0.34140715385067344,
+      "large_n": 11186,
+      "large_direction": 0.9551224745217236
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.13563475039127104,
+    "overall_mse_change": 0.002170559912478387,
+    "overall_mae_change": 0.016494214774684268,
+    "large_mae_change": 0.06677887249678571
+  },
+  {
+    "config": "flat_mse2",
+    "fold": "post_shutdown",
+    "baseline": {
+      "n": 34554,
+      "mae": 0.19738551870280824,
+      "mse": 0.07543700336651862,
+      "p95": 0.5488624572753905,
+      "flat_mse": 0.03513969509722497,
+      "flat_n": 13041,
+      "flat_false_movement": 0.2949160340464688,
+      "large_mae": 0.31818452517738444,
+      "large_n": 8138,
+      "large_direction": 0.959203735561563
+    },
+    "evaluation": {
+      "n": 34554,
+      "mae": 0.2013201430114792,
+      "mse": 0.07579089414995435,
+      "p95": 0.5437496185302733,
+      "flat_mse": 0.03170294149633329,
+      "flat_n": 13041,
+      "flat_false_movement": 0.24898397362165478,
+      "large_mae": 0.3341629363946172,
+      "large_n": 8138,
+      "large_direction": 0.9633816662570657
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.09780260162710075,
+    "overall_mse_change": 0.004691209454812384,
+    "overall_mae_change": 0.019933703011896675,
+    "large_mae_change": 0.05021743659068578
+  },
+  {
+    "config": "flat_huber2",
+    "fold": "early",
+    "baseline": {
+      "n": 51766,
+      "mae": 0.18286082127711156,
+      "mse": 0.06885970051947393,
+      "p95": 0.4983081817626953,
+      "flat_mse": 0.03095223579659391,
+      "flat_n": 21690,
+      "flat_false_movement": 0.27680958967266023,
+      "large_mae": 0.3165846254633761,
+      "large_n": 9744,
+      "large_direction": 0.9574096880131363
+    },
+    "evaluation": {
+      "n": 51766,
+      "mae": 0.18735921787744936,
+      "mse": 0.07342883141855251,
+      "p95": 0.515167236328125,
+      "flat_mse": 0.02477932386561606,
+      "flat_n": 21690,
+      "flat_false_movement": 0.2,
+      "large_mae": 0.3558849129575031,
+      "large_n": 9744,
+      "large_direction": 0.9494047619047619
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.19943347458141092,
+    "overall_mse_change": 0.06635420811605774,
+    "overall_mae_change": 0.024600111543417125,
+    "large_mae_change": 0.12413833248094153
+  },
+  {
+    "config": "flat_huber2",
+    "fold": "pre_shutdown",
+    "baseline": {
+      "n": 51834,
+      "mae": 0.19410695719462273,
+      "mse": 0.077940450706294,
+      "p95": 0.5393707275390625,
+      "flat_mse": 0.03411931799688766,
+      "flat_n": 20599,
+      "flat_false_movement": 0.28064469148987814,
+      "large_mae": 0.3200355412472814,
+      "large_n": 11186,
+      "large_direction": 0.955480064366172
+    },
+    "evaluation": {
+      "n": 51834,
+      "mae": 0.1982648048558371,
+      "mse": 0.08141716196395053,
+      "p95": 0.5496223449707028,
+      "flat_mse": 0.026355972125230366,
+      "flat_n": 20599,
+      "flat_false_movement": 0.19297053255012378,
+      "large_mae": 0.3567025982457582,
+      "large_n": 11186,
+      "large_direction": 0.9516359735383515
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.22753520080223932,
+    "overall_mse_change": 0.04460727678824883,
+    "overall_mae_change": 0.021420394824104516,
+    "large_mae_change": 0.11457182804001542
+  },
+  {
+    "config": "flat_huber2",
+    "fold": "post_shutdown",
+    "baseline": {
+      "n": 34554,
+      "mae": 0.19738551870280824,
+      "mse": 0.07543700336651862,
+      "p95": 0.5488624572753905,
+      "flat_mse": 0.03513969509722497,
+      "flat_n": 13041,
+      "flat_false_movement": 0.2949160340464688,
+      "large_mae": 0.31818452517738444,
+      "large_n": 8138,
+      "large_direction": 0.959203735561563
+    },
+    "evaluation": {
+      "n": 34554,
+      "mae": 0.2014490233435291,
+      "mse": 0.07899704718926505,
+      "p95": 0.5603130340576172,
+      "flat_mse": 0.026887363663105214,
+      "flat_n": 13041,
+      "flat_false_movement": 0.20274518825243462,
+      "large_mae": 0.3510597080878527,
+      "large_n": 8138,
+      "large_direction": 0.9555173261243549
+    },
+    "passes_joint_gate": false,
+    "flat_mse_gain": 0.23484356968058762,
+    "overall_mse_change": 0.04719227519483482,
+    "overall_mae_change": 0.02058664013158462,
+    "large_mae_change": 0.10332112440773389
+  }
+]

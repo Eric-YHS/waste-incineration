@@ -1,0 +1,14 @@
+{
+  "hypothesis": "Direct residual regression better aligns correction with prediction error than flat classification",
+  "inputs": "Same 17 causal prediction/history features as round11; no added measurement",
+  "backbone": "Frozen equally averaged Transformer seeds42/123; averaged TCN reference and fallback",
+  "models": "Standardized Ridge alpha100 or HGB squared error 4leaves 100iterations lr0.05 minleaf200 l2=10",
+  "training_weights": [1, 2],
+  "weight_definition": "Flat true change <0.2 receives specified weight; others weight1; only during training",
+  "target": "Actual 30s change minus frozen Transformer prediction",
+  "correction": "Shrink-only clipped to zero through original prediction, or signed correction clipped to +/-0.5t/h; quality failure disables correction",
+  "alpha": [0, 0.25, 0.5, 1],
+  "selection": "Validation first half fit at30s stride; second half choose among32configurations with unchanged joint gate; full validation refit; next time period evaluate",
+  "gate": "Flat MSE improves >=20%, overall MSE/MAE not worse, large-change MAE increases <=2%",
+  "limits": "Exploratory same-month development. Not an independent holdout or field validation; no claim all methods have been exhausted."
+}

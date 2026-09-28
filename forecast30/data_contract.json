@@ -1,0 +1,95 @@
+{
+  "cadence_seconds": 5,
+  "horizon_seconds": 30,
+  "unit": "t/h",
+  "rows": 518401,
+  "start": "2026-08-01 00:00:00",
+  "end": "2026-08-31 00:00:00",
+  "source_cadence_note": "Enterprise historian is 1 second; supplied export is 5 seconds. No synthetic 1-second upsampling.",
+  "gate": "Past 5 minutes target >=60 t/h; provisional, using past information only.",
+  "label": "Observed flow at t+30 seconds, not future interval mean.",
+  "excluded": {
+    "#14炉膛后拱温度（左侧）": "Enterprise: likely faulty; constant 1231.25",
+    "二次风右侧调节风门": "Enterprise: likely fully open at 102.5; not faulty by default"
+  },
+  "shutdown": "Enterprise considers Aug 17-19 a shutdown; exact start/end pending operating log.",
+  "valid_origins": 518132,
+  "normal_origins": 483804,
+  "audit": [
+    {
+      "name": "主蒸汽流量",
+      "bad_quality": 3,
+      "negative_temperature": 0
+    },
+    {
+      "name": "汽包压力",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "汽包水位1",
+      "bad_quality": 3,
+      "negative_temperature": 0
+    },
+    {
+      "name": "过热蒸汽集箱蒸汽压力",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "过热蒸汽集箱蒸汽温度",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "锅炉给水流量",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "锅炉给水压力",
+      "bad_quality": 3,
+      "negative_temperature": 0
+    },
+    {
+      "name": "锅炉出口氧量",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "一次风吸入口流量",
+      "bad_quality": 5,
+      "negative_temperature": 0
+    },
+    {
+      "name": "二次风吸入口侧流量",
+      "bad_quality": 5,
+      "negative_temperature": 0
+    },
+    {
+      "name": "焚烧炉（炉膛）压力",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "一般给料速度（页面设定）",
+      "bad_quality": 6,
+      "negative_temperature": 0
+    },
+    {
+      "name": "焚烧炉排速度COMBUSTION_SPEED",
+      "bad_quality": 6,
+      "negative_temperature": 0
+    },
+    {
+      "name": "第一烟道顶部水冷壁金属温度左侧",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    },
+    {
+      "name": "#14炉水平烟道入口温度均值",
+      "bad_quality": 4,
+      "negative_temperature": 0
+    }
+  ]
+}

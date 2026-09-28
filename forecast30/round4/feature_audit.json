@@ -1,0 +1,358 @@
+{
+  "raw_new_signals": 21,
+  "derived_features": 14,
+  "sources": [
+    {
+      "name": "左侧单元1一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "左侧单元2一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "左侧单元3一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "左侧单元4一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "左侧单元5一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "右侧单元1一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "右侧单元2一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "右侧单元3一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "右侧单元4一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "右侧单元5一次风机流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "二次风左侧流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "二次风右侧流量",
+      "rows": 518394,
+      "invalid": 12
+    },
+    {
+      "name": "#14烟气上层左侧温度",
+      "rows": 518394,
+      "invalid": 56
+    },
+    {
+      "name": "#14烟气上层中间温度",
+      "rows": 518394,
+      "invalid": 14
+    },
+    {
+      "name": "#14烟气上层右侧温度",
+      "rows": 518394,
+      "invalid": 14
+    },
+    {
+      "name": "#14烟气中间层左侧温度",
+      "rows": 518394,
+      "invalid": 413
+    },
+    {
+      "name": "#14烟气中间层中间温度",
+      "rows": 518394,
+      "invalid": 56
+    },
+    {
+      "name": "#14烟气中间层右侧温度",
+      "rows": 518394,
+      "invalid": 21
+    },
+    {
+      "name": "#14烟气下层左侧温度",
+      "rows": 518394,
+      "invalid": 197680
+    },
+    {
+      "name": "#14烟气下层中间温度",
+      "rows": 518394,
+      "invalid": 7624
+    },
+    {
+      "name": "#14烟气下层右侧温度",
+      "rows": 518394,
+      "invalid": 48027
+    }
+  ],
+  "features": [
+    "air_left_right",
+    "air_front_share",
+    "secondary_left_right",
+    "thermal_median",
+    "thermal_vertical",
+    "thermal_left_right",
+    "slow_feed_10",
+    "slow_feed_30",
+    "slow_grate_10",
+    "slow_grate_30",
+    "slow_oxygen_10",
+    "slow_oxygen_30",
+    "slow_thermal_10",
+    "slow_thermal_30"
+  ],
+  "training_quality": [
+    {
+      "fold": "early",
+      "n": 138115,
+      "features": [
+        {
+          "name": "air_left_right",
+          "observed_fraction": 1.0,
+          "std": 0.0974953034297841
+        },
+        {
+          "name": "air_front_share",
+          "observed_fraction": 1.0,
+          "std": 0.07378721540199727
+        },
+        {
+          "name": "secondary_left_right",
+          "observed_fraction": 1.0,
+          "std": 0.015018513797138021
+        },
+        {
+          "name": "thermal_median",
+          "observed_fraction": 1.0,
+          "std": 31.699087159895257
+        },
+        {
+          "name": "thermal_vertical",
+          "observed_fraction": 0.9795967128841907,
+          "std": 27.11894872049365
+        },
+        {
+          "name": "thermal_left_right",
+          "observed_fraction": 1.0,
+          "std": 48.23372490193265
+        },
+        {
+          "name": "slow_feed_10",
+          "observed_fraction": 0.9996597038699634,
+          "std": 0.2486223475870621
+        },
+        {
+          "name": "slow_feed_30",
+          "observed_fraction": 0.9980957897404337,
+          "std": 0.2295273638996197
+        },
+        {
+          "name": "slow_grate_10",
+          "observed_fraction": 0.9996597038699634,
+          "std": 0.5165191239157388
+        },
+        {
+          "name": "slow_grate_30",
+          "observed_fraction": 0.9980957897404337,
+          "std": 0.4201577945648581
+        },
+        {
+          "name": "slow_oxygen_10",
+          "observed_fraction": 0.9996597038699634,
+          "std": 0.4654769272378557
+        },
+        {
+          "name": "slow_oxygen_30",
+          "observed_fraction": 0.9980957897404337,
+          "std": 0.3963785601254258
+        },
+        {
+          "name": "slow_thermal_10",
+          "observed_fraction": 0.9996597038699634,
+          "std": 30.9700781286707
+        },
+        {
+          "name": "slow_thermal_30",
+          "observed_fraction": 0.9980957897404337,
+          "std": 29.637705773305697
+        }
+      ]
+    },
+    {
+      "fold": "pre_shutdown",
+      "n": 189827,
+      "features": [
+        {
+          "name": "air_left_right",
+          "observed_fraction": 0.999994732045494,
+          "std": 0.10375351239494371
+        },
+        {
+          "name": "air_front_share",
+          "observed_fraction": 0.999994732045494,
+          "std": 0.0722924566532544
+        },
+        {
+          "name": "secondary_left_right",
+          "observed_fraction": 0.999994732045494,
+          "std": 0.015398513500577273
+        },
+        {
+          "name": "thermal_median",
+          "observed_fraction": 0.9999894640909881,
+          "std": 33.67055383789419
+        },
+        {
+          "name": "thermal_vertical",
+          "observed_fraction": 0.9840644376195167,
+          "std": 28.551881926566036
+        },
+        {
+          "name": "thermal_left_right",
+          "observed_fraction": 0.9999894640909881,
+          "std": 47.00930427718077
+        },
+        {
+          "name": "slow_feed_10",
+          "observed_fraction": 0.9997524061382206,
+          "std": 0.24151834537404293
+        },
+        {
+          "name": "slow_feed_30",
+          "observed_fraction": 0.9986145279649365,
+          "std": 0.22217591973594497
+        },
+        {
+          "name": "slow_grate_10",
+          "observed_fraction": 0.9997524061382206,
+          "std": 0.5167824089636165
+        },
+        {
+          "name": "slow_grate_30",
+          "observed_fraction": 0.9986145279649365,
+          "std": 0.41309315680646347
+        },
+        {
+          "name": "slow_oxygen_10",
+          "observed_fraction": 0.9997524061382206,
+          "std": 0.45967727771897127
+        },
+        {
+          "name": "slow_oxygen_30",
+          "observed_fraction": 0.9986145279649365,
+          "std": 0.3918216991317193
+        },
+        {
+          "name": "slow_thermal_10",
+          "observed_fraction": 0.9997524061382206,
+          "std": 32.94439439173967
+        },
+        {
+          "name": "slow_thermal_30",
+          "observed_fraction": 0.9986145279649365,
+          "std": 31.752820141667495
+        }
+      ]
+    },
+    {
+      "fold": "post_shutdown",
+      "n": 311019,
+      "features": [
+        {
+          "name": "air_left_right",
+          "observed_fraction": 0.9999967847623457,
+          "std": 0.09747118301334079
+        },
+        {
+          "name": "air_front_share",
+          "observed_fraction": 0.9999967847623457,
+          "std": 0.07069601589754664
+        },
+        {
+          "name": "secondary_left_right",
+          "observed_fraction": 0.9999967847623457,
+          "std": 0.024783483112265022
+        },
+        {
+          "name": "thermal_median",
+          "observed_fraction": 0.9999935695246914,
+          "std": 38.179553375076445
+        },
+        {
+          "name": "thermal_vertical",
+          "observed_fraction": 0.9752716072008463,
+          "std": 55.26346427448101
+        },
+        {
+          "name": "thermal_left_right",
+          "observed_fraction": 0.9999935695246914,
+          "std": 48.40335480024225
+        },
+        {
+          "name": "slow_feed_10",
+          "observed_fraction": 0.9998488838302483,
+          "std": 0.243969837353373
+        },
+        {
+          "name": "slow_feed_30",
+          "observed_fraction": 0.9991543924969214,
+          "std": 0.22562122274200297
+        },
+        {
+          "name": "slow_grate_10",
+          "observed_fraction": 0.9998488838302483,
+          "std": 0.5111147362415932
+        },
+        {
+          "name": "slow_grate_30",
+          "observed_fraction": 0.9991543924969214,
+          "std": 0.4080613706083315
+        },
+        {
+          "name": "slow_oxygen_10",
+          "observed_fraction": 0.9998488838302483,
+          "std": 0.44076801066350435
+        },
+        {
+          "name": "slow_oxygen_30",
+          "observed_fraction": 0.9991543924969214,
+          "std": 0.38151863990621054
+        },
+        {
+          "name": "slow_thermal_10",
+          "observed_fraction": 0.9998488838302483,
+          "std": 37.613895740789545
+        },
+        {
+          "name": "slow_thermal_30",
+          "observed_fraction": 0.9991543924969214,
+          "std": 36.76367424237229
+        }
+      ]
+    }
+  ],
+  "rules": "Quality GOOD, finite/nonnegative air and smoke temperature; past60min constant smoke invalid from detection onward. Air sums require all component points; temperature median needs5/9, layer means2/3. No future fill."
+}

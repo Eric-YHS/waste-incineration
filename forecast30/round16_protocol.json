@@ -1,0 +1,9 @@
+{
+  "purpose": "Evaluate operational protected ensemble over every origin of three existing forward folds",
+  "models": "Frozen round11 ensemble gate versus same-fold seed42 pressure-invariant TCN",
+  "issuance": "All exact5s origins within forward intervals, 69 raw points up to origin, 100ms arrival assumed, no future-label eligibility filter",
+  "score": "Only observed labels at exact+30s arriving strictly before fold evaluation end; report issuance, status, unmatched labels and paired metrics",
+  "selection": "No retraining or threshold adjustment; daily and flat/large diagnostics; original joint gate retained",
+  "compute": "One local CPU process per fold, one torch thread each, progress every1000 origins; preserve completed results",
+  "limits": "Already explored month. Fresh-arrival assumption is not real DCS/network verification. Full intervals are not an independent test."
+}

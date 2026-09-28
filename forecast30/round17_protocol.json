@@ -1,0 +1,10 @@
+{
+  "purpose": "Freeze a reproducible candidate for future independent-month replay, not promote based on seen-month improvement",
+  "backbone_training": "Aug1-20, fixed12signals and round9 small Transformer recipe, seeds42/123; retain existing seed42 TCN and train missing seed123 TCN",
+  "validation": "Aug21-25, backbone checkpoints by validation MAE; same round11 first-half gate fit, second-half constrained selection, then whole-validation refit",
+  "gate_candidates": "Exactly round11 candidates; no new alpha, features, architecture or thresholds",
+  "fallback": "If no gate qualifies on validation, freeze doubleTCN fallback and report failure honestly",
+  "development_replay": "Aug26-30 already seen. Replay after selection only, do not use it to change candidate or call it independent validation",
+  "nonpromotion": "Earlier early-fold joint target remains unmet. Independent month and user business tolerance remain unknown. No v1.1 replacement or claim full objective achieved.",
+  "future_data": "Hash frozen artifacts before accessing new-month outcomes; preserve new-month results without choosing a new checkpoint from them"
+}

@@ -1,0 +1,15 @@
+{
+  "names": [
+    "smooth_d15",
+    "smooth_acceleration",
+    "magnitude_deceleration",
+    "reversal_fraction30",
+    "path_efficiency30",
+    "range_position30",
+    "local_deviation",
+    "aligned_acceleration"
+  ],
+  "prefix_invariance": true,
+  "future_perturbation": true,
+  "constant_and_linear_cases": true
+}

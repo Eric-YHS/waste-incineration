@@ -1,0 +1,21 @@
+{
+  "config": "retained",
+  "fold": "post_shutdown",
+  "seed": 42,
+  "past_valid_forecasts": 86400,
+  "evaluation": {
+    "n": 34554,
+    "mae": 0.19582001864910126,
+    "rmse": 0.272201269865036,
+    "bias": -0.0032498559448868036,
+    "p95": 0.541231918334961,
+    "p99": 0.8510620880126953,
+    "max": 3.95794677734375,
+    "within_02": 0.6332986050819008,
+    "within_05": 0.9373155061642646,
+    "within_1": 0.9947618220755918
+  },
+  "previous_mae": 0.19582001864910126,
+  "mae_difference": 0.0,
+  "eligibility": "Past-only. Future target quality is used for scoring after arrival, never to decide whether to forecast."
+}

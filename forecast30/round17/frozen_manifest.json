@@ -1,0 +1,192 @@
+{
+  "status": "frozen_research_candidate_not_promoted",
+  "training_transforms_identical": true,
+  "shared_training_only_guard_artifacts": [
+    {
+      "source": "round5\\pressure_invariant_release_42_fallback.npz",
+      "target": "round5\\pressure_invariant_release_123_fallback.npz"
+    },
+    {
+      "source": "round5\\pressure_invariant_release_42_guard_parameters.npz",
+      "target": "round5\\pressure_invariant_release_123_guard_parameters.npz"
+    }
+  ],
+  "selection": "Aug21-25 validation only; Aug26-30 already seen development replay; no independent month yet",
+  "files": [
+    {
+      "path": "frozen_research_candidate.py",
+      "bytes": 850,
+      "sha256": "0e657b794b336656a1bfa7f828a497b94eef5685de9074455beeb3c85913cd22"
+    },
+    {
+      "path": "research_ensemble_gate.py",
+      "bytes": 2822,
+      "sha256": "3b478276a56736014e8277b94af29683d2982d7af0f5f0b2f9cca380e215054a"
+    },
+    {
+      "path": "research_transformer_gate.py",
+      "bytes": 3575,
+      "sha256": "25ad2b06d884593c5157626d8f69e63c9f163699cf94f5eb51754866c3bfed29"
+    },
+    {
+      "path": "robust_predictor.py",
+      "bytes": 5210,
+      "sha256": "acebc67b1bca6d003c725887c0f059194a7e8e773e5ed14099a6934af60538ac"
+    },
+    {
+      "path": "round10_transformer_gate.py",
+      "bytes": 3474,
+      "sha256": "10b8aa56dd857c2f0bfd0120821ab6e48ac7fba7856a262235bf74c88d17b8d5"
+    },
+    {
+      "path": "round11_seed_ensemble.py",
+      "bytes": 4555,
+      "sha256": "a962f362a75199ebb4238b818639c3da8e7b443cb12196f291c8ebba619bb949"
+    },
+    {
+      "path": "round17\\gate_release.joblib",
+      "bytes": 2305,
+      "sha256": "fd7998d030d8e2dd3f39fcfacdb2b39aa3986c63b5a561301775eeb14f0bbd48"
+    },
+    {
+      "path": "round17\\results.json",
+      "bytes": 16131,
+      "sha256": "ffa91a259e0d9ecb131ff9aab0f5fef43dd31e39e0e19906008507ddc68d049f"
+    },
+    {
+      "path": "round17_protocol.json",
+      "bytes": 1146,
+      "sha256": "73f83718b83f5e71bcdd96f46571c8c8a9a3bff2fcf8078e2a3699ff5b45b121"
+    },
+    {
+      "path": "round17_select.py",
+      "bytes": 455,
+      "sha256": "af511076e4dfcdc298741f94952d6154f4e67ad9c2d17c2dc9932258933fdb0e"
+    },
+    {
+      "path": "round3_train.py",
+      "bytes": 9882,
+      "sha256": "fae6e599ba8965a3b3bc2b20b7bef1c275e5655d9bc8d8ee6b096951c83e635a"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123.json",
+      "bytes": 11522,
+      "sha256": "ee4a6d81d62f075fad947e82c98a35ce077f747163e62f3468f29abe336786e1"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123.pt",
+      "bytes": 77509,
+      "sha256": "aeca2e69041e1f3e2573046abd1d593904fc852edbd9e6ce015017b0877f619b"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123_fallback.npz",
+      "bytes": 1084,
+      "sha256": "54d2b6b7745892796215e1953a27d4b4989b69e1837f0366e8885569fdfa4cd2"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123_guard_parameters.npz",
+      "bytes": 330,
+      "sha256": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123_predictions.npz",
+      "bytes": 804963,
+      "sha256": "c9836de743f6c2bf8da337fb095f643ba5e0b14a4ec5702aea4f9f3d4092e52a"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_123_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42.json",
+      "bytes": 11789,
+      "sha256": "1f3ca1b19cb24a3558cc6cc784f00d8a6db2f3e5e35587225aca72305126170f"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42.pt",
+      "bytes": 77489,
+      "sha256": "a0dedcbb03b0b131da3184ae409d1bbf397fe511b413afe3a86c020929bfd83f"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42_fallback.npz",
+      "bytes": 1084,
+      "sha256": "54d2b6b7745892796215e1953a27d4b4989b69e1837f0366e8885569fdfa4cd2"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42_guard_parameters.npz",
+      "bytes": 330,
+      "sha256": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42_predictions.npz",
+      "bytes": 805119,
+      "sha256": "4e2070ccca57be8059a602ddf298435ce77994994537d807065de367a00cb2f1"
+    },
+    {
+      "path": "round5\\pressure_invariant_release_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "path": "round5_train.py",
+      "bytes": 6752,
+      "sha256": "55a1a81b1f55b5e61705b2f63d798ede526e9997e943cc0d25892df519b5dee2"
+    },
+    {
+      "path": "round7_flat_gate.py",
+      "bytes": 5452,
+      "sha256": "192fd670349e6a21b8291419f03921251b9c776e69084438c2216ee9ca2cbc75"
+    },
+    {
+      "path": "round9\\small_transformer_release_123.json",
+      "bytes": 13249,
+      "sha256": "151c4368b05d352ae7d315affd89c397bd2bb2ef872d95054c5e3e948f6683a7"
+    },
+    {
+      "path": "round9\\small_transformer_release_123.pt",
+      "bytes": 100999,
+      "sha256": "8d28944a7c25992663bab18cbf3e4c05b6d8978eb0fbeb58edc6550da4323fc6"
+    },
+    {
+      "path": "round9\\small_transformer_release_123_predictions.npz",
+      "bytes": 804851,
+      "sha256": "8bb5538845daecd8f80d929b483bd53da7b197003f4c4069bd8b9c3bfd1b20da"
+    },
+    {
+      "path": "round9\\small_transformer_release_123_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "path": "round9\\small_transformer_release_42.json",
+      "bytes": 14151,
+      "sha256": "3fa749a8c0a0531b245fcdd3dfb00b2cbbcb666c0c94da8783bde09051207245"
+    },
+    {
+      "path": "round9\\small_transformer_release_42.pt",
+      "bytes": 100961,
+      "sha256": "bfd437a82392c7f63e301407405d3117d64c60ac27379abc7a0476a77d15175a"
+    },
+    {
+      "path": "round9\\small_transformer_release_42_predictions.npz",
+      "bytes": 804921,
+      "sha256": "e81811de5a7dc701162af243f1146930b1c928f87f5105d43a7fda99608410c0"
+    },
+    {
+      "path": "round9\\small_transformer_release_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "path": "round9_train.py",
+      "bytes": 7566,
+      "sha256": "23d5c6aedc28e614c438f9cb1820cbb19fb259270d40f6e97ddb6d0f0d847e0f"
+    },
+    {
+      "path": "train_sequence.py",
+      "bytes": 5824,
+      "sha256": "37474b66419ca270e9799b238c015344a116ac7c9ae82829daab46ec0d516ff8"
+    }
+  ]
+}

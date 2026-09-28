@@ -1,0 +1,36 @@
+{
+  "episodes": [
+    [
+      "release",
+      "2026-08-26T10:45:00"
+    ],
+    [
+      "release",
+      "2026-08-28T10:45:00"
+    ],
+    [
+      "release",
+      "2026-08-30T10:45:00"
+    ]
+  ],
+  "duration_seconds": 2100,
+  "onset_seconds": 600,
+  "restore_seconds": 1200,
+  "scenarios": [
+    "clean",
+    "offset_positive",
+    "offset_negative",
+    "ramp_then_hold",
+    "frozen",
+    "missing",
+    "missing_all_aux"
+  ],
+  "amplitude": "Same injected values for both models: 2 seed42 TCN training standard deviations, two steam pressures",
+  "models": [
+    "tcn42",
+    "frozen_candidate"
+  ],
+  "selection": "Fixed first forward-evaluation day and clock; no outcome-based episode selection",
+  "limits": "Three development-month snapshots of continuous operation, not full-month operational evaluation or real field faults",
+  "invariants": "Unaffected pre-onset, recovery after340s, accounting, rejected values never averaged; gate not promoted"
+}

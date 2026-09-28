@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    "air ratios",
+    "temperature contrasts",
+    "incomplete-group mask",
+    "no retrospective freeze flag",
+    "rolling-boundary arithmetic",
+    "future isolation",
+    "same eligible origins"
+  ],
+  "datasets": {
+    "core12": 12,
+    "air15": 15,
+    "domain18": 18,
+    "domain_slow26": 26
+  }
+}

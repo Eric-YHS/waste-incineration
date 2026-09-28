@@ -1,0 +1,113 @@
+{
+  "fold": "post_shutdown",
+  "origins": 34560,
+  "rows": [
+    {
+      "model": "tcn42",
+      "statuses": {
+        "ok": 33568,
+        "degraded": 992
+      },
+      "issued": 34560,
+      "scored": 34554,
+      "unavailable_labels": 6,
+      "coverage": 1.0,
+      "paired_metrics": {
+        "n": 34554,
+        "mae": 0.19774037563339208,
+        "mse": 0.07637179881816279,
+        "p95": 0.5501960754394527,
+        "flat_mse": 0.03518034848595769,
+        "flat_n": 13041,
+        "flat_false_movement": 0.2959895713518902,
+        "large_mae": 0.3194129805097301,
+        "large_n": 8138,
+        "large_direction": 0.9589579749324159
+      },
+      "daily": [
+        {
+          "day": "2026-08-24",
+          "n": 17280,
+          "mae": 0.19787993651849253,
+          "mse": 0.07703085742035977,
+          "p95": 0.5441139221191407,
+          "flat_mse": 0.03459744591005563,
+          "flat_n": 6793,
+          "flat_false_movement": 0.28647136758427794,
+          "large_mae": 0.33424382128267205,
+          "large_n": 3744,
+          "large_direction": 0.9535256410256411
+        },
+        {
+          "day": "2026-08-25",
+          "n": 17274,
+          "mae": 0.19760076627281925,
+          "mse": 0.07571251129668752,
+          "p95": 0.5552761077880859,
+          "flat_mse": 0.03581409643699845,
+          "flat_n": 6248,
+          "flat_false_movement": 0.30633802816901406,
+          "large_mae": 0.30677605109373224,
+          "large_n": 4394,
+          "large_direction": 0.9635867091488394
+        }
+      ]
+    },
+    {
+      "model": "ensemble_gate",
+      "statuses": {
+        "ok": 33568,
+        "degraded": 992
+      },
+      "issued": 34560,
+      "scored": 34554,
+      "unavailable_labels": 6,
+      "coverage": 1.0,
+      "paired_metrics": {
+        "n": 34554,
+        "mae": 0.18938834358481746,
+        "mse": 0.06846052571107011,
+        "p95": 0.512342920869178,
+        "flat_mse": 0.02664688407178043,
+        "flat_n": 13041,
+        "flat_false_movement": 0.20121156353040412,
+        "large_mae": 0.30680405129010235,
+        "large_n": 8138,
+        "large_direction": 0.9733349717375277
+      },
+      "daily": [
+        {
+          "day": "2026-08-24",
+          "n": 17280,
+          "mae": 0.18722496653780288,
+          "mse": 0.06728574037124464,
+          "p95": 0.49310340285540505,
+          "flat_mse": 0.025271230903684976,
+          "flat_n": 6793,
+          "flat_false_movement": 0.19328720741940233,
+          "large_mae": 0.3141662611113086,
+          "large_n": 3744,
+          "large_direction": 0.9716880341880342
+        },
+        {
+          "day": "2026-08-25",
+          "n": 17274,
+          "mae": 0.19155247206533216,
+          "mse": 0.06963571910415706,
+          "p95": 0.5291208793739307,
+          "flat_mse": 0.02814253259464734,
+          "flat_n": 6248,
+          "flat_false_movement": 0.20982714468629962,
+          "large_mae": 0.30053092576197393,
+          "large_n": 4394,
+          "large_direction": 0.9747382794720073
+        }
+      ]
+    }
+  ],
+  "gate_active": 33568,
+  "paired_origins": 34554,
+  "passes_joint_gate": true,
+  "elapsed_seconds": 418.2424519062042,
+  "scope": "All 5s origins in forward interval; actual protected interface. Fresh100ms arrival assumed; not real network or independent month."
+}

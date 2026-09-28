@@ -1,0 +1,217 @@
+{
+  "status": "Untested shortlist derived from existing measurement catalog; no predictive gain claimed.",
+  "selection_basis": "Water/steam branches and actuator outputs not covered by the earlier air/temperature expansion. Avoid declaring untested variables useless.",
+  "signals": [
+    {
+      "name": "SCR换热器进汽流量",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 440,
+      "min": -0.0,
+      "max": 4.81,
+      "mean": 3.5259699572140106,
+      "std": 1.0037073161122914,
+      "zero_pct": 6.8827957113701155,
+      "longest_constant_minutes": 708.5833333333334
+    },
+    {
+      "name": "一级减温水流量",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 363,
+      "min": 0.0,
+      "max": 4.89,
+      "mean": 2.772010787161888,
+      "std": 0.840636015552743,
+      "zero_pct": 6.500653942753967,
+      "longest_constant_minutes": 1888.8333333333333
+    },
+    {
+      "name": "一级减温水流量调节阀调节输出",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518391,
+        "BAD": 3
+      },
+      "unique": 722,
+      "min": -0.16,
+      "max": 71.37,
+      "mean": 45.47073943757065,
+      "std": 13.682850925868445,
+      "zero_pct": 0.0003858069344938406,
+      "longest_constant_minutes": 0.4166666666666667
+    },
+    {
+      "name": "二次风机马达速度给定",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 2275,
+      "min": -0.28,
+      "max": 38.59,
+      "mean": 19.10334407805646,
+      "std": 6.748922677527335,
+      "zero_pct": 0.0005787104017407609,
+      "longest_constant_minutes": 16.25
+    },
+    {
+      "name": "二级减温水流量",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 290,
+      "min": 0.0,
+      "max": 3.37,
+      "mean": 2.2557811433002697,
+      "std": 0.8379614008964594,
+      "zero_pct": 6.344016327349468,
+      "longest_constant_minutes": 1857.8333333333333
+    },
+    {
+      "name": "二级减温水流量调节阀调节输出",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518391,
+        "BAD": 3
+      },
+      "unique": 8042,
+      "min": -0.13,
+      "max": 99.9,
+      "mean": 74.85627867992298,
+      "std": 24.84538949264273,
+      "zero_pct": 0.0003858069344938406,
+      "longest_constant_minutes": 1.0833333333333333
+    },
+    {
+      "name": "引风机变频器控制柜转速给定",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518391,
+        "BAD": 3
+      },
+      "unique": 3119,
+      "min": -0.0,
+      "max": 47.24,
+      "mean": 36.839262163528126,
+      "std": 6.404099475194451,
+      "zero_pct": 0.0003858069344938406,
+      "longest_constant_minutes": 29.333333333333332
+    },
+    {
+      "name": "省煤器出口主给水调节阀调节输出",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 1034,
+      "min": -0.12,
+      "max": 85.69,
+      "mean": 20.993303606909027,
+      "std": 2.862347095240326,
+      "zero_pct": 0.0005787104017407609,
+      "longest_constant_minutes": 0.9166666666666666
+    },
+    {
+      "name": "锅炉给水至省煤器流量",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 5175,
+      "min": 0.0,
+      "max": 127.05,
+      "mean": 68.89540349618245,
+      "std": 17.21491936905567,
+      "zero_pct": 4.866568671705306,
+      "longest_constant_minutes": 1773.3333333333333
+    },
+    {
+      "name": "锅炉给水至空预器流量",
+      "rows": 518394,
+      "start": "2026-08-01 00:00:00",
+      "end": "2026-08-31 00:00:00",
+      "bad_time": 0,
+      "duplicate_time": 0,
+      "non_5sec": 3,
+      "missing": 0,
+      "quality": {
+        "GOOD": 518390,
+        "BAD": 4
+      },
+      "unique": 5165,
+      "min": 0.0,
+      "max": 127.33,
+      "mean": 68.38141770545184,
+      "std": 17.115676221952484,
+      "zero_pct": 4.8694622237140095,
+      "longest_constant_minutes": 1773.25
+    }
+  ],
+  "next_check": "Training-period quality and redundancy, causal short differences and narrow group ablation; no all183 expansion."
+}

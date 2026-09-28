@@ -1,0 +1,11 @@
+{
+  "purpose": "Determine whether training-seed variance explains unstable flat gating; fixed two-seed averaging, no weight search",
+  "seeds": [42, 123],
+  "backbones": "Existing small Transformer and pressure-invariant TCN, each equally averaged over two seeds",
+  "features": "Round10 historical features plus absolute between-seed disagreements for Transformer and TCN",
+  "selection": "First half validation fit; second half select same 40 gate configurations as round10; full validation refit; future evaluation",
+  "gate": "Flat MSE at least 20% lower; overall MSE and MAE no higher; large-change MAE at most 2% higher",
+  "references": "Gate selection uses averaged TCN; report both averaged TCN and original seed42 TCN",
+  "fallback": "Averaged TCN when validation has no admissible gate",
+  "limits": "Already explored month, not independent confirmation; two trained seeds do not constitute two replications of ensemble; operational fault replay remains required"
+}

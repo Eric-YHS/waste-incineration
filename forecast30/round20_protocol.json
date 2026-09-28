@@ -1,0 +1,9 @@
+{
+  "hypothesis": "Direct equal averaging of heterogeneous backbones may reduce shared local error and improve flat-large tradeoff",
+  "prediction": "0.5 times existing two-seed Transformer mean plus0.5 times existing two-seed TCN mean",
+  "scope": "Three chronological development folds only. Do not evaluate or tune release candidate from seen final-five-day regressions",
+  "selection": "Same round11 gate candidates, same validation-half fitting and constrained selection; no mixture-weight search",
+  "reference": "DoubleTCN baseline; unchanged >=20%flat improvement, overall MAE/MSE not worse, <=2%large MAE worsening",
+  "freeze": "Round17 predictor artifacts remain unchanged. Reuse historical training outputs without new training.",
+  "limits": "Hypothesis informed by seen-month diagnostics. Exploratory, not independent validation or automatic promotion."
+}

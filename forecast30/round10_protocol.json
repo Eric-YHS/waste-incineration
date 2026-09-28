@@ -1,0 +1,9 @@
+{
+  "rationale": "Small Transformer improves large-change MAE and total MSE in all three development folds but worsens flat MSE in two. Test whether this margin permits flat suppression without violating original joint gate.",
+  "backbones": "Frozen round9 small_transformer and round5 pressure_invariant TCN, seed42. Neither retrained here.",
+  "features": "Transformer delta and magnitude, TCN delta and magnitude, disagreement, same causal flow/pressure-change features as round7. No future inputs.",
+  "flat_classifier": "Same fixed logistic or 4-leaf histogram classifier as round7. Fit first half of tuning, choose second half, refit all tuning only for selected admissible candidate.",
+  "shrink": "Transformer p*(1-alpha*Pflat*limiter), alpha=[0,.25,.5,.75,1]. limiter=1 or clip(1-abs(p)/.5,0,1). The latter protects currently predicted larger movements. Threshold .5 fixed before forward evaluation; no additional sweep.",
+  "reference": "Original frozen TCN for all flat/overall/large joint constraints, not the weaker/worse-flat Transformer baseline. If no admissible validation choice, retain TCN unchanged.",
+  "gate": "Same: flat MSE -20% or better, overall MSE and MAE no worse, large>.5 MAE at most+2%, independently in each forward fold. Last five days excluded. No promotion without second seed and fault checks."
+}

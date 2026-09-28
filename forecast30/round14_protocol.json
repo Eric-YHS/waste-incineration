@@ -1,0 +1,9 @@
+{
+  "hypothesis": "Explicit causal deceleration and reversal features may help recognize the end of a movement",
+  "features": "Eight target-history features only, no added measurement: smoothed15s change, smoothed acceleration, reduction of change magnitude, reversal fraction30s, path efficiency30s, within-range position30s, current deviation from trailing15s mean, signed acceleration aligned with prior motion",
+  "ablation": "Round11 classifier gate versus same gate+phase features; round13 residual versus same residual+phase features",
+  "selection": "Reuse exactly prior model configurations and chronological fit/select/refit; no searches for new windows or thresholds",
+  "quality": "Observed target only, no filling; missing features disable adjustment",
+  "criteria": "Same each-fold >=20% flat MSE gain, overall MAE/MSE not worse, large-change MAE worsening <=2% against double TCN",
+  "limits": "Hypothesis suggested by already-seen forward errors, therefore exploratory development; no independent confirmation claim"
+}

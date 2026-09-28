@@ -1,0 +1,8 @@
+{
+  "promoted": false,
+  "joint_gate_passed": false,
+  "weights_unchanged_in_delivery": true,
+  "completed_weighted_training_jobs": 6,
+  "cpu_gpu_checks": 48,
+  "status": "Flat errors reduced with adverse large-change tradeoffs; not resolved under joint requirements."
+}

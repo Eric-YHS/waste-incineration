@@ -1,0 +1,185 @@
+{
+  "rows": [
+    {
+      "pair": [
+        42,
+        123
+      ],
+      "fold": "early",
+      "mae": 0.1798624142526289,
+      "flat_gain": 0.2376207001113293,
+      "mse_gain": 0.015069743337385089,
+      "large_change": 0.021509459304808853,
+      "passed": false,
+      "selected": {
+        "family": "logistic",
+        "mode": "small_only",
+        "alpha": 1,
+        "metrics": {
+          "n": 17208,
+          "mae": 0.19476955494529113,
+          "mse": 0.0840723745051272,
+          "p95": 0.5374088286505669,
+          "flat_mse": 0.0286220954864274,
+          "flat_n": 6719,
+          "flat_false_movement": 0.18708141092424468,
+          "large_mae": 0.32735558466544773,
+          "large_n": 3914,
+          "large_direction": 0.9586101175268268
+        },
+        "admissible": true
+      }
+    },
+    {
+      "pair": [
+        42,
+        123
+      ],
+      "fold": "pre_shutdown",
+      "mae": 0.18721658468741936,
+      "flat_gain": 0.20162527559962007,
+      "mse_gain": 0.055715922006495,
+      "large_change": -0.015987535712117418,
+      "passed": true,
+      "selected": {
+        "family": "logistic",
+        "mode": "small_only",
+        "alpha": 0.75,
+        "metrics": {
+          "n": 17274,
+          "mae": 0.1859030977782149,
+          "mse": 0.0652288404039281,
+          "p95": 0.5057989890245375,
+          "flat_mse": 0.027276472265529025,
+          "flat_n": 6295,
+          "flat_false_movement": 0.22065131056393963,
+          "large_mae": 0.28865364732560406,
+          "large_n": 4211,
+          "large_direction": 0.9731655188791261
+        },
+        "admissible": true
+      }
+    },
+    {
+      "pair": [
+        42,
+        123
+      ],
+      "fold": "post_shutdown",
+      "mae": 0.1890860544239679,
+      "flat_gain": 0.20286528733827713,
+      "mse_gain": 0.07623258440819713,
+      "large_change": -0.03081494450263078,
+      "passed": true,
+      "selected": {
+        "family": "tree",
+        "mode": "small_only",
+        "alpha": 0.75,
+        "metrics": {
+          "n": 25914,
+          "mae": 0.18346124113080953,
+          "mse": 0.06770391843859964,
+          "p95": 0.4867166995890447,
+          "flat_mse": 0.025179806694018248,
+          "flat_n": 10431,
+          "flat_false_movement": 0.1918320391141789,
+          "large_mae": 0.3116508187418029,
+          "large_n": 5477,
+          "large_direction": 0.9766295417199197
+        },
+        "admissible": true
+      }
+    },
+    {
+      "pair": [
+        777,
+        2026
+      ],
+      "fold": "early",
+      "mae": 0.18032420312295383,
+      "flat_gain": 0.24634637148877314,
+      "mse_gain": 0.029270270727068448,
+      "large_change": 0.014010442207358587,
+      "passed": true,
+      "selected": {
+        "family": "logistic",
+        "mode": "small_only",
+        "alpha": 1,
+        "metrics": {
+          "n": 17208,
+          "mae": 0.19553967514545237,
+          "mse": 0.08436751675294483,
+          "p95": 0.5390109334292944,
+          "flat_mse": 0.02820190660154297,
+          "flat_n": 6719,
+          "flat_false_movement": 0.18544426253906832,
+          "large_mae": 0.3307862678154923,
+          "large_n": 3914,
+          "large_direction": 0.9570771589167093
+        },
+        "admissible": true
+      }
+    },
+    {
+      "pair": [
+        777,
+        2026
+      ],
+      "fold": "pre_shutdown",
+      "mae": 0.18735962096538686,
+      "flat_gain": 0.19422174126117597,
+      "mse_gain": 0.06346985202954714,
+      "large_change": -0.032119161563628706,
+      "passed": false,
+      "selected": {
+        "family": "tree",
+        "mode": "small_only",
+        "alpha": 0.75,
+        "metrics": {
+          "n": 17274,
+          "mae": 0.1857058202424998,
+          "mse": 0.06501671416975949,
+          "p95": 0.5010177583778231,
+          "flat_mse": 0.02747312075180736,
+          "flat_n": 6295,
+          "flat_false_movement": 0.22033359809372519,
+          "large_mae": 0.28615840951547017,
+          "large_n": 4211,
+          "large_direction": 0.9743528853004038
+        },
+        "admissible": true
+      }
+    },
+    {
+      "pair": [
+        777,
+        2026
+      ],
+      "fold": "post_shutdown",
+      "mae": 0.19119086415121456,
+      "flat_gain": 0.2067150663959113,
+      "mse_gain": 0.06579871985194785,
+      "large_change": -0.014402787639557157,
+      "passed": true,
+      "selected": {
+        "family": "logistic",
+        "mode": "small_only",
+        "alpha": 0.75,
+        "metrics": {
+          "n": 25914,
+          "mae": 0.18514577229233303,
+          "mse": 0.06934300475296153,
+          "p95": 0.49263272025589383,
+          "flat_mse": 0.025440620892642447,
+          "flat_n": 10431,
+          "flat_false_movement": 0.19374940082446554,
+          "large_mae": 0.31794499147704497,
+          "large_n": 5477,
+          "large_direction": 0.974255979550849
+        },
+        "admissible": true
+      }
+    }
+  ],
+  "all_pairs_all_folds_pass": false
+}

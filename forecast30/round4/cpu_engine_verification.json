@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "seed": 42,
+      "n": 15,
+      "max_difference": 0.0
+    },
+    {
+      "seed": 123,
+      "n": 15,
+      "max_difference": 0.0
+    }
+  ]
+}

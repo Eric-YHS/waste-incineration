@@ -1,0 +1,8 @@
+{
+  "purpose": "Validate frozen round17 candidate through actual guards before any promotion",
+  "interval": "All86400 five-second origins Aug26-30, labels at exact+30s including Aug31 00:00 if observed; future labels never filter issuance",
+  "reference": "Existing pressure_invariant_release_42, identical origins and observed labels",
+  "invariants": "Verify all35 frozen manifest hashes before run; no weight, feature, guard, gate or acceptance change",
+  "continuous_faults": "Same prior three release-date35min episodes Aug26/28/30 10:45, same seven scenarios as round15, paired injected values",
+  "limitations": "Final five days already seen. Does not resolve first early fold or establish independent-month/general field performance."
+}

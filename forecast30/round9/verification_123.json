@@ -1,0 +1,142 @@
+{
+  "checks": 24,
+  "rows": [
+    {
+      "stem": "small_transformer_early_123",
+      "index": 172800,
+      "difference": 3.063306212425232e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 180263,
+      "difference": 3.602355718612671e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 187658,
+      "difference": 1.1295080184936523e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 195053,
+      "difference": 2.5801360607147217e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 202448,
+      "difference": 3.7163496017456055e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 209843,
+      "difference": 8.597970008850098e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 217238,
+      "difference": 3.081560134887695e-05
+    },
+    {
+      "stem": "small_transformer_early_123",
+      "index": 224633,
+      "difference": 5.695223808288574e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 397440,
+      "difference": 0.00016245245933532715
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 402376,
+      "difference": 2.7477741241455078e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 407312,
+      "difference": 5.8591365814208984e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 412248,
+      "difference": 8.45789909362793e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 417184,
+      "difference": 0.00010329484939575195
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 422120,
+      "difference": 2.771615982055664e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 427056,
+      "difference": 5.817413330078125e-05
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "index": 431993,
+      "difference": 4.839897155761719e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 224640,
+      "difference": 6.30989670753479e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 232044,
+      "difference": 2.5719404220581055e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 239449,
+      "difference": 9.098649024963379e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 246854,
+      "difference": 4.583597183227539e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 254258,
+      "difference": 4.108250141143799e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 261663,
+      "difference": 3.126263618469238e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 269068,
+      "difference": 2.1904706954956055e-05
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "index": 276473,
+      "difference": 8.922815322875977e-05
+    }
+  ],
+  "auxiliary_audits": [
+    {
+      "stem": "small_transformer_early_123",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    },
+    {
+      "stem": "small_transformer_post_shutdown_123",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    },
+    {
+      "stem": "small_transformer_pre_shutdown_123",
+      "auxiliary_endpoints_before_train_boundary": true,
+      "parameters": 21473
+    }
+  ]
+}

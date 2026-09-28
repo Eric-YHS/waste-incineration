@@ -1,0 +1,245 @@
+{
+  "comparisons": 48,
+  "rows": [
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 172800,
+      "difference": 2.175569534301758e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 180263,
+      "difference": 2.1979212760925293e-07
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 187658,
+      "difference": 1.6391277313232422e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 195053,
+      "difference": 2.1457672119140625e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 202448,
+      "difference": 1.817941665649414e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 209843,
+      "difference": 2.905726432800293e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 217238,
+      "difference": 3.6656856536865234e-06
+    },
+    {
+      "stem": "flat_huber2_early_42",
+      "index": 224633,
+      "difference": 2.0265579223632812e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 397440,
+      "difference": 3.933906555175781e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 402376,
+      "difference": 1.4379620552062988e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 407312,
+      "difference": 9.5367431640625e-07
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 412248,
+      "difference": 2.2649765014648438e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 417184,
+      "difference": 1.9371509552001953e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 422120,
+      "difference": 1.4901161193847656e-08
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 427056,
+      "difference": 2.6263296604156494e-06
+    },
+    {
+      "stem": "flat_huber2_post_shutdown_42",
+      "index": 431993,
+      "difference": 3.725290298461914e-06
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 224640,
+      "difference": 1.4156103134155273e-06
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 232044,
+      "difference": 9.387731552124023e-07
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 239449,
+      "difference": 4.76837158203125e-07
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 246854,
+      "difference": 4.172325134277344e-07
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 254258,
+      "difference": 1.4901161193847656e-07
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 261663,
+      "difference": 1.6093254089355469e-06
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 269068,
+      "difference": 3.5874545574188232e-06
+    },
+    {
+      "stem": "flat_huber2_pre_shutdown_42",
+      "index": 276473,
+      "difference": 3.516674041748047e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 172800,
+      "difference": 2.0116567611694336e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 180263,
+      "difference": 2.911314368247986e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 187658,
+      "difference": 3.0547380447387695e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 195053,
+      "difference": 3.3229589462280273e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 202448,
+      "difference": 2.086162567138672e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 209843,
+      "difference": 3.5315752029418945e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 217238,
+      "difference": 1.8477439880371094e-06
+    },
+    {
+      "stem": "flat_mse2_early_42",
+      "index": 224633,
+      "difference": 2.8014183044433594e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 397440,
+      "difference": 3.2633543014526367e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 402376,
+      "difference": 1.5757977962493896e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 407312,
+      "difference": 2.1457672119140625e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 412248,
+      "difference": 1.3709068298339844e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 417184,
+      "difference": 2.682209014892578e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 422120,
+      "difference": 2.0563602447509766e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 427056,
+      "difference": 3.5315752029418945e-06
+    },
+    {
+      "stem": "flat_mse2_post_shutdown_42",
+      "index": 431993,
+      "difference": 1.519918441772461e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 224640,
+      "difference": 5.513429641723633e-07
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 232044,
+      "difference": 4.917383193969727e-07
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 239449,
+      "difference": 1.2814998626708984e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 246854,
+      "difference": 3.4868717193603516e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 254258,
+      "difference": 3.7997961044311523e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 261663,
+      "difference": 1.519918441772461e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 269068,
+      "difference": 2.3096799850463867e-06
+    },
+    {
+      "stem": "flat_mse2_pre_shutdown_42",
+      "index": 276473,
+      "difference": 5.364418029785156e-07
+    }
+  ]
+}

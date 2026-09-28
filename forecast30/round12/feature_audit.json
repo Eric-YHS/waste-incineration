@@ -1,0 +1,327 @@
+{
+  "sources": [
+    {
+      "name": "SCR换热器进汽流量",
+      "group": "water",
+      "rows": 518394,
+      "sha256": "b5724c42119e7afcb54784a05eca50f92987ba90d4a59b0281759addb0fb2454",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 33,
+          "std": 0.03369129131100784,
+          "minimum": 3.5,
+          "maximum": 3.82
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 36,
+          "std": 0.03375192873819577,
+          "minimum": 3.5,
+          "maximum": 3.85
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 213,
+          "std": 0.13531698758447572,
+          "minimum": 1.97,
+          "maximum": 4.81
+        }
+      ]
+    },
+    {
+      "name": "锅炉给水至省煤器流量",
+      "group": "water",
+      "rows": 518394,
+      "sha256": "5c2e2e47aac5cda9367c559c97707b1da34785bf80ee1f9d675c378c28f99ed1",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 2949,
+          "std": 4.082624755463161,
+          "minimum": 36.73,
+          "maximum": 89.27
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 2992,
+          "std": 3.9569636915656865,
+          "minimum": 36.73,
+          "maximum": 89.4
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 3139,
+          "std": 3.9742373028423845,
+          "minimum": 36.73,
+          "maximum": 94.12
+        }
+      ]
+    },
+    {
+      "name": "锅炉给水至空预器流量",
+      "group": "water",
+      "rows": 518394,
+      "sha256": "19c67c1d61a777a0a678d4dd0977d595a0868208f5e9d54376f825a7d28d1445",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 2947,
+          "std": 4.066339258552389,
+          "minimum": 36.04,
+          "maximum": 88.73
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 2985,
+          "std": 3.9406546320590867,
+          "minimum": 36.04,
+          "maximum": 88.73
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 3135,
+          "std": 3.9602224209760277,
+          "minimum": 36.04,
+          "maximum": 93.68
+        }
+      ]
+    },
+    {
+      "name": "一级减温水流量",
+      "group": "spray",
+      "rows": 518394,
+      "sha256": "c4afca8201fca560f58166bf45e9e74cb9de3f27180a59bebc423c83705f8081",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 246,
+          "std": 0.3123462467778239,
+          "minimum": 1.84,
+          "maximum": 4.57
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 246,
+          "std": 0.3565490652069812,
+          "minimum": 1.84,
+          "maximum": 4.57
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 336,
+          "std": 0.4457712638299744,
+          "minimum": 1.01,
+          "maximum": 4.57
+        }
+      ]
+    },
+    {
+      "name": "二级减温水流量",
+      "group": "spray",
+      "rows": 518394,
+      "sha256": "4f2cad7fe4061a00a5286a1dbbc9dc1488e0d84feb2420f60f74253b160f7e15",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 283,
+          "std": 0.5197539529279719,
+          "minimum": 0.53,
+          "maximum": 3.37
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 285,
+          "std": 0.5364145583052057,
+          "minimum": 0.53,
+          "maximum": 3.37
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 290,
+          "std": 0.6110725075906264,
+          "minimum": 0.0,
+          "maximum": 3.37
+        }
+      ]
+    },
+    {
+      "name": "一级减温水流量调节阀调节输出",
+      "group": "spray",
+      "rows": 518394,
+      "sha256": "5791bdeeebfa008f451e396a445f72cbff7e92240370be56d64f6504df3b0691",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 406,
+          "std": 4.9235440955584515,
+          "minimum": 30.33,
+          "maximum": 71.37
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 415,
+          "std": 5.3863556205826555,
+          "minimum": 30.33,
+          "maximum": 71.37
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 608,
+          "std": 7.120876677940805,
+          "minimum": 10.62,
+          "maximum": 71.37
+        }
+      ]
+    },
+    {
+      "name": "二级减温水流量调节阀调节输出",
+      "group": "spray",
+      "rows": 518394,
+      "sha256": "a422563ccc29f3566874cceb0e71e3132ed262e7d855002ae8dd2372e5fca988",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 5327,
+          "std": 13.097214213354643,
+          "minimum": 8.0,
+          "maximum": 99.87
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 5816,
+          "std": 13.395973157530154,
+          "minimum": 8.0,
+          "maximum": 99.87
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 7454,
+          "std": 15.607972785448318,
+          "minimum": -0.12,
+          "maximum": 99.9
+        }
+      ]
+    },
+    {
+      "name": "二次风机马达速度给定",
+      "group": "actuator",
+      "rows": 518394,
+      "sha256": "8ba7dc63183f73389388004b507d06d80b9d5393c89012b35163a346096fca8a",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 1935,
+          "std": 5.221013027846961,
+          "minimum": 9.84,
+          "maximum": 38.59
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 1976,
+          "std": 5.229571434450363,
+          "minimum": 9.84,
+          "maximum": 38.59
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 2102,
+          "std": 5.10207820343183,
+          "minimum": -0.23,
+          "maximum": 38.59
+        }
+      ]
+    },
+    {
+      "name": "引风机变频器控制柜转速给定",
+      "group": "actuator",
+      "rows": 518394,
+      "sha256": "0751633b94602d11940d004fd07a9eb48d900dbe2a101d03f105d10a50dfded4",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 1147,
+          "std": 1.5948169078387553,
+          "minimum": 33.09,
+          "maximum": 45.79
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 1295,
+          "std": 1.718994235749638,
+          "minimum": 33.09,
+          "maximum": 47.24
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 1.0,
+          "unique": 1480,
+          "std": 1.8489437266447857,
+          "minimum": 30.64,
+          "maximum": 47.24
+        }
+      ]
+    },
+    {
+      "name": "省煤器出口主给水调节阀调节输出",
+      "group": "actuator",
+      "rows": 518394,
+      "sha256": "673e47fed96918b00c462cadc9ca062b357214c4994e5d347b856f22dcf67853",
+      "training_quality": [
+        {
+          "fold": "early",
+          "observed_fraction": 1.0,
+          "unique": 814,
+          "std": 1.2107491897734206,
+          "minimum": 13.15,
+          "maximum": 25.31
+        },
+        {
+          "fold": "pre_shutdown",
+          "observed_fraction": 0.999994732045494,
+          "unique": 827,
+          "std": 1.201536564315661,
+          "minimum": 13.15,
+          "maximum": 25.31
+        },
+        {
+          "fold": "post_shutdown",
+          "observed_fraction": 0.9999967847623457,
+          "unique": 859,
+          "std": 1.1969380286072524,
+          "minimum": 13.15,
+          "maximum": 26.23
+        }
+      ]
+    }
+  ],
+  "features": "current,30s difference,60s difference per point",
+  "missing": "No forward or backward fill; gate disabled if any selected feature missing",
+  "prefix_invariance": true
+}

@@ -1,0 +1,6 @@
+{
+  "reason": "Seed42 Transformer plus validation-selected gate improves overall MAE/MSE and flat MSE in every forward fold, unlike previous candidates. Investigate reproducibility of this partial advance.",
+  "strict_gate_status": "Not passed: early/pre flat gains about18 percent below20; early large-change MAE about3 percent worse exceeds2. No promotion or threshold relaxation.",
+  "confirmation": "Train same small_transformer seed123 on unchanged three folds. Apply same first-half gate fit, second-half hyperparameter choice and full-tune refit; compare same-seed TCN. No architecture, alpha-grid or acceptance changes.",
+  "decision": "Report both seeds even if negative. Partial reproducible improvement can be retained as research evidence but not called a complete resolution."
+}

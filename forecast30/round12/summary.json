@@ -1,0 +1,56 @@
+[
+  {
+    "group": "water",
+    "fold": "early",
+    "mae_change": 0.0,
+    "passed": false
+  },
+  {
+    "group": "water",
+    "fold": "pre_shutdown",
+    "mae_change": -0.0001198863641615755,
+    "passed": true
+  },
+  {
+    "group": "water",
+    "fold": "post_shutdown",
+    "mae_change": 4.0483596687790335e-05,
+    "passed": true
+  },
+  {
+    "group": "spray",
+    "fold": "early",
+    "mae_change": 0.0,
+    "passed": false
+  },
+  {
+    "group": "spray",
+    "fold": "pre_shutdown",
+    "mae_change": -0.00016651248658139384,
+    "passed": true
+  },
+  {
+    "group": "spray",
+    "fold": "post_shutdown",
+    "mae_change": 0.00016559311527991616,
+    "passed": true
+  },
+  {
+    "group": "actuator",
+    "fold": "early",
+    "mae_change": 0.0,
+    "passed": false
+  },
+  {
+    "group": "actuator",
+    "fold": "pre_shutdown",
+    "mae_change": -0.00015755735296602014,
+    "passed": true
+  },
+  {
+    "group": "actuator",
+    "fold": "post_shutdown",
+    "mae_change": -9.104032855891675e-05,
+    "passed": true
+  }
+]

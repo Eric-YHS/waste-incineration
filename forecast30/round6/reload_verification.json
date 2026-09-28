@@ -1,0 +1,365 @@
+{
+  "comparisons": 72,
+  "rows": [
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 172800,
+      "difference": 2.5331974029541016e-06
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 180263,
+      "difference": 2.4456530809402466e-06
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 187658,
+      "difference": 3.725290298461914e-07
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 195053,
+      "difference": 8.791685104370117e-07
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 202448,
+      "difference": 7.748603820800781e-07
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 209843,
+      "difference": 1.6391277313232422e-06
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 217238,
+      "difference": 1.1920928955078125e-07
+    },
+    {
+      "stem": "beta01_mse_early_42",
+      "index": 224633,
+      "difference": 3.814697265625e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 397440,
+      "difference": 3.039836883544922e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 402376,
+      "difference": 2.5033950805664062e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 407312,
+      "difference": 3.4570693969726562e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 412248,
+      "difference": 5.364418029785156e-07
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 417184,
+      "difference": 2.473592758178711e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 422120,
+      "difference": 1.1771917343139648e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 427056,
+      "difference": 3.11434268951416e-06
+    },
+    {
+      "stem": "beta01_mse_post_shutdown_42",
+      "index": 431993,
+      "difference": 3.5762786865234375e-07
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 224640,
+      "difference": 9.5367431640625e-07
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 232044,
+      "difference": 1.519918441772461e-06
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 239449,
+      "difference": 7.152557373046875e-07
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 246854,
+      "difference": 2.294778823852539e-06
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 254258,
+      "difference": 2.8014183044433594e-06
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 261663,
+      "difference": 4.3213367462158203e-07
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 269068,
+      "difference": 2.000480890274048e-06
+    },
+    {
+      "stem": "beta01_mse_pre_shutdown_42",
+      "index": 276473,
+      "difference": 1.519918441772461e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 172800,
+      "difference": 1.817941665649414e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 180263,
+      "difference": 1.903623342514038e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 187658,
+      "difference": 3.1739473342895508e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 195053,
+      "difference": 2.60770320892334e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 202448,
+      "difference": 1.9073486328125e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 209843,
+      "difference": 3.6656856536865234e-06
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 217238,
+      "difference": 3.2782554626464844e-07
+    },
+    {
+      "stem": "beta1_mse_early_42",
+      "index": 224633,
+      "difference": 3.5762786865234375e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 397440,
+      "difference": 1.519918441772461e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 402376,
+      "difference": 1.4007091522216797e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 407312,
+      "difference": 2.86102294921875e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 412248,
+      "difference": 5.662441253662109e-07
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 417184,
+      "difference": 3.2186508178710938e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 422120,
+      "difference": 1.5422701835632324e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 427056,
+      "difference": 2.123415470123291e-06
+    },
+    {
+      "stem": "beta1_mse_post_shutdown_42",
+      "index": 431993,
+      "difference": 1.6391277313232422e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 224640,
+      "difference": 3.5762786865234375e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 232044,
+      "difference": 7.748603820800781e-07
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 239449,
+      "difference": 5.364418029785156e-07
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 246854,
+      "difference": 2.473592758178711e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 254258,
+      "difference": 2.294778823852539e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 261663,
+      "difference": 1.2218952178955078e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 269068,
+      "difference": 1.4081597328186035e-06
+    },
+    {
+      "stem": "beta1_mse_pre_shutdown_42",
+      "index": 276473,
+      "difference": 3.725290298461914e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 172800,
+      "difference": 2.8908252716064453e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 180263,
+      "difference": 3.0957162380218506e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 187658,
+      "difference": 2.4139881134033203e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 195053,
+      "difference": 3.7848949432373047e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 202448,
+      "difference": 3.676861524581909e-06
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 209843,
+      "difference": 6.854534149169922e-07
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 217238,
+      "difference": 4.470348358154297e-07
+    },
+    {
+      "stem": "mse_early_42",
+      "index": 224633,
+      "difference": 3.159046173095703e-06
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 397440,
+      "difference": 2.9802322387695312e-08
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 402376,
+      "difference": 1.1026859283447266e-06
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 407312,
+      "difference": 0.0
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 412248,
+      "difference": 0.0
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 417184,
+      "difference": 3.3080577850341797e-06
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 422120,
+      "difference": 1.8477439880371094e-06
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 427056,
+      "difference": 2.5331974029541016e-07
+    },
+    {
+      "stem": "mse_post_shutdown_42",
+      "index": 431993,
+      "difference": 3.2782554626464844e-06
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 224640,
+      "difference": 1.9073486328125e-06
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 232044,
+      "difference": 9.685754776000977e-07
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 239449,
+      "difference": 2.980232238769531e-07
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 246854,
+      "difference": 2.175569534301758e-06
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 254258,
+      "difference": 3.2782554626464844e-07
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 261663,
+      "difference": 2.8312206268310547e-06
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 269068,
+      "difference": 1.0691583156585693e-06
+    },
+    {
+      "stem": "mse_pre_shutdown_42",
+      "index": 276473,
+      "difference": 3.159046173095703e-06
+    }
+  ]
+}

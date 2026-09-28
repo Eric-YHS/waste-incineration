@@ -1,0 +1,154 @@
+{
+  "manifest_unchanged": true,
+  "checks": [
+    {
+      "index": 432000,
+      "parity_error": 0.00013087758863150611
+    },
+    {
+      "index": 432434,
+      "parity_error": 1.0219057585914015e-05
+    },
+    {
+      "index": 432868,
+      "parity_error": 1.1540534046616813e-05
+    },
+    {
+      "index": 433302,
+      "parity_error": 0.00013223760488756398
+    },
+    {
+      "index": 433736,
+      "parity_error": 0.00010467155121318683
+    },
+    {
+      "index": 434170,
+      "parity_error": 5.211008982541898e-05
+    },
+    {
+      "index": 434604,
+      "parity_error": 3.0438798944487644e-05
+    },
+    {
+      "index": 435038,
+      "parity_error": 6.180604769667752e-05
+    },
+    {
+      "index": 435473,
+      "parity_error": 3.1381820434717156e-05
+    },
+    {
+      "index": 435907,
+      "parity_error": 7.832249309558392e-06
+    },
+    {
+      "index": 436341,
+      "parity_error": 4.803598407931986e-05
+    },
+    {
+      "index": 436775,
+      "parity_error": 2.7718158548850624e-05
+    },
+    {
+      "index": 437209,
+      "parity_error": 2.1029976892350533e-05
+    },
+    {
+      "index": 437643,
+      "parity_error": 0.00014246972941123204
+    },
+    {
+      "index": 438077,
+      "parity_error": 5.792662356896017e-05
+    },
+    {
+      "index": 438512,
+      "parity_error": 7.471923620983034e-05
+    },
+    {
+      "index": 438946,
+      "parity_error": 1.7505431330278043e-05
+    },
+    {
+      "index": 439380,
+      "parity_error": 4.244488721383277e-05
+    },
+    {
+      "index": 439814,
+      "parity_error": 6.562444681890156e-06
+    },
+    {
+      "index": 440248,
+      "parity_error": 4.394139563146382e-05
+    },
+    {
+      "index": 440682,
+      "parity_error": 1.0578195315247285e-06
+    },
+    {
+      "index": 441116,
+      "parity_error": 6.226926842600733e-06
+    },
+    {
+      "index": 441551,
+      "parity_error": 5.1882129341151995e-05
+    },
+    {
+      "index": 441985,
+      "parity_error": 3.161260134731947e-05
+    },
+    {
+      "index": 442419,
+      "parity_error": 5.341437872630195e-05
+    },
+    {
+      "index": 442853,
+      "parity_error": 4.9035231711513916e-05
+    },
+    {
+      "index": 443287,
+      "parity_error": 9.489869464118783e-05
+    },
+    {
+      "index": 443721,
+      "parity_error": 8.939124650453323e-05
+    },
+    {
+      "index": 444155,
+      "parity_error": 4.368568582435728e-05
+    },
+    {
+      "index": 444590,
+      "parity_error": 9.95358269051394e-06
+    },
+    {
+      "index": 445024,
+      "parity_error": 0.00013115183647016693
+    },
+    {
+      "index": 445458,
+      "parity_error": 4.016264155382032e-05
+    },
+    {
+      "index": 445892,
+      "parity_error": 2.702867053017144e-05
+    },
+    {
+      "index": 446326,
+      "parity_error": 1.2441556592079905e-05
+    },
+    {
+      "index": 446760,
+      "parity_error": 3.683039493296292e-05
+    },
+    {
+      "index": 447194,
+      "parity_error": 0.00011940999031878619
+    }
+  ],
+  "future_isolation": true,
+  "stale_rejection": true,
+  "all_aux_missing_fallback": true,
+  "positive_negative_pressure_offset": true,
+  "scope": "Selected clean snapshots and guard branches, not full final-five-day operational accuracy"
+}

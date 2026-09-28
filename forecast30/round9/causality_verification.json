@@ -1,0 +1,16 @@
+[
+  {
+    "config": "small_transformer",
+    "parameters": 21473,
+    "tokens": 61,
+    "future_token_max_difference": 0.0,
+    "finite_input_gradients": true
+  },
+  {
+    "config": "patch_transformer",
+    "parameters": 29153,
+    "tokens": 13,
+    "future_token_max_difference": 0.0,
+    "finite_input_gradients": true
+  }
+]

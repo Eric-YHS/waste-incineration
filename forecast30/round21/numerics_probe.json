@@ -1,0 +1,24 @@
+[
+  {
+    "seed": 777,
+    "index": 417184,
+    "saved": 77.9947738647461,
+    "gpu_batch": 77.99477487802505,
+    "gpu_single": 77.99477481842041,
+    "cpu_single": 77.99501985311508,
+    "cpu_double": 77.99501984381236,
+    "gpu_fastpath_disabled": 77.99501979351044,
+    "cpu_fastpath_disabled": 77.99501973390579
+  },
+  {
+    "seed": 2026,
+    "index": 427056,
+    "saved": 79.30345916748047,
+    "gpu_batch": 79.30345787107944,
+    "gpu_single": 79.30345775187016,
+    "cpu_single": 79.3036668151617,
+    "cpu_double": 79.30366672074003,
+    "gpu_fastpath_disabled": 79.30366678535938,
+    "cpu_fastpath_disabled": 79.3036668151617
+  }
+]

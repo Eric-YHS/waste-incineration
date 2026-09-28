@@ -1,0 +1,226 @@
+{
+  "n": 86389,
+  "thresholds": {
+    "flat": 0.2,
+    "large": 0.5
+  },
+  "groups": {
+    "all": {
+      "tcn": {
+        "n": 86389,
+        "mae": 0.19625935282219995,
+        "mse": 0.07420902284402275,
+        "predicted_movement_rate": 0.5248584889279885
+      },
+      "candidate": {
+        "n": 86389,
+        "mae": 0.18894933888341262,
+        "mse": 0.06699114937984688,
+        "predicted_movement_rate": 0.45012675224855014
+      },
+      "persistence": {
+        "n": 86389,
+        "mae": 0.34164744143555625,
+        "mse": 0.20178458376468517,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "endpoint_flat": {
+      "tcn": {
+        "n": 33131,
+        "mae": 0.14290681256209076,
+        "mse": 0.034096658574078995,
+        "predicted_movement_rate": 0.28689143098608555
+      },
+      "candidate": {
+        "n": 33131,
+        "mae": 0.12306750613832139,
+        "mse": 0.026259644703747597,
+        "predicted_movement_rate": 0.1939271377259968
+      },
+      "persistence": {
+        "n": 33131,
+        "mae": 0.09768125998013509,
+        "mse": 0.012866442201194686,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "path_flat": {
+      "tcn": {
+        "n": 23205,
+        "mae": 0.13658422278166074,
+        "mse": 0.030762590677803514,
+        "predicted_movement_rate": 0.26089204912734326
+      },
+      "candidate": {
+        "n": 23205,
+        "mae": 0.11628910150126318,
+        "mse": 0.023240075704875247,
+        "predicted_movement_rate": 0.1672053436759319
+      },
+      "persistence": {
+        "n": 23205,
+        "mae": 0.09205638554249825,
+        "mse": 0.011634081976316256,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "endpoint_flat_but_excursion": {
+      "tcn": {
+        "n": 9926,
+        "mae": 0.15768776116725683,
+        "mse": 0.04189104156149312,
+        "predicted_movement_rate": 0.34767277856135403
+      },
+      "candidate": {
+        "n": 9926,
+        "mae": 0.13891405858673322,
+        "mse": 0.03331879225752886,
+        "predicted_movement_rate": 0.2563973403183558
+      },
+      "persistence": {
+        "n": 9926,
+        "mae": 0.110831089853736,
+        "mse": 0.015747453587282134,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "flat_after_past_change": {
+      "tcn": {
+        "n": 16801,
+        "mae": 0.1623473084829342,
+        "mse": 0.04296085098167637,
+        "predicted_movement_rate": 0.3832509969644664
+      },
+      "candidate": {
+        "n": 16801,
+        "mae": 0.13799837297215167,
+        "mse": 0.03299603510632243,
+        "predicted_movement_rate": 0.27182905779417893
+      },
+      "persistence": {
+        "n": 16801,
+        "mae": 0.09945885101022284,
+        "mse": 0.013253382874920788,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "flat_after_past_flat": {
+      "tcn": {
+        "n": 16330,
+        "mae": 0.12290560178645754,
+        "mse": 0.024976799624903036,
+        "predicted_movement_rate": 0.18775260257195345
+      },
+      "candidate": {
+        "n": 16330,
+        "mae": 0.10770599397205176,
+        "mse": 0.0193289591462669,
+        "predicted_movement_rate": 0.11377832210655235
+      },
+      "persistence": {
+        "n": 16330,
+        "mae": 0.09585239856577474,
+        "mse": 0.012468341144288856,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "past_path_flat": {
+      "tcn": {
+        "n": 23234,
+        "mae": 0.18329436735718163,
+        "mse": 0.06455414309409284,
+        "predicted_movement_rate": 0.27778256004131874
+      },
+      "candidate": {
+        "n": 23234,
+        "mae": 0.17675319277792612,
+        "mse": 0.05777054514601937,
+        "predicted_movement_rate": 0.20616338125161401
+      },
+      "persistence": {
+        "n": 23234,
+        "mae": 0.2429934814668537,
+        "mse": 0.10561434603408908,
+        "predicted_movement_rate": 0.0
+      }
+    },
+    "large": {
+      "tcn": {
+        "n": 19678,
+        "mae": 0.31582253424420276,
+        "mse": 0.17875678712642426,
+        "predicted_movement_rate": 0.8540502083545076
+      },
+      "candidate": {
+        "n": 19678,
+        "mae": 0.3051045303975124,
+        "mse": 0.16162249040801469,
+        "predicted_movement_rate": 0.8444455737371684
+      },
+      "persistence": {
+        "n": 19678,
+        "mae": 0.764034476727535,
+        "mse": 0.6602727329834881,
+        "predicted_movement_rate": 0.0
+      }
+    }
+  },
+  "diagnosis": {
+    "endpoint_flat_excursion_fraction": 0.29959856327910417,
+    "false_movement_after_past_change_fraction": 0.7108171206225681,
+    "false_movement_same_direction_as_past_fraction": 0.7965758754863813,
+    "future_large_given_past_path_flat": 0.10342601360075751
+  },
+  "fixed_past_flat_persistence_rule": {
+    "all": {
+      "n": 86389,
+      "mae": 0.2067644179721686,
+      "mse": 0.07985856154844949,
+      "predicted_movement_rate": 0.39467987822523704
+    },
+    "endpoint_flat": {
+      "n": 33131,
+      "mae": 0.12033283147732082,
+      "mse": 0.024431681007384676,
+      "predicted_movement_rate": 0.16024267302526335
+    },
+    "large": {
+      "n": 19678,
+      "mae": 0.33969102542792334,
+      "mse": 0.1989345874586539,
+      "predicted_movement_rate": 0.7716739506047362
+    }
+  },
+  "sources": [
+    {
+      "path": "data.npz",
+      "sha256": "7956d560a8616caf5c9947e8d05beaca5ffc0dc44bd5b3c4159c66904a306ecc"
+    },
+    {
+      "path": "round17\\frozen_manifest.json",
+      "sha256": "0de4d7246dbe99300a6e95100301324b7cdbd9e3c08fc218c9474ccaefac58f4"
+    },
+    {
+      "path": "round18\\2026-08-26_predictions.npz",
+      "sha256": "5948b4d18218e8e2fbbe743af9d4faaeeb5194b4330d53c39cd47db41662f540"
+    },
+    {
+      "path": "round18\\2026-08-27_predictions.npz",
+      "sha256": "ecea0600e97f0da40acb2e00968f512bce84327638afb764d03b39e9dd16695f"
+    },
+    {
+      "path": "round18\\2026-08-28_predictions.npz",
+      "sha256": "4cd9368afa041ae9f3bea92f718e7c07b05d6ae25bc83e02010e538444c7f86b"
+    },
+    {
+      "path": "round18\\2026-08-29_predictions.npz",
+      "sha256": "3db612b4a8327ddbfda2d2cc100d3a245cc5b41339f58a52399eab1ae6127a70"
+    },
+    {
+      "path": "round18\\2026-08-30_predictions.npz",
+      "sha256": "b6c0e9332fddaa371bf53465556ee8e880171d90dbb2a1cf68c8f5a9e23b116f"
+    }
+  ],
+  "limitations": "Seen-month descriptive audit; overlapping samples; future-path groups are retrospective only. One fixed historical rule, no tuning. No noise floor or impossibility claim."
+}

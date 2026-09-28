@@ -1,0 +1,12 @@
+{
+  "purpose": "Diagnose whether change-amplitude MSE improves by changing loss and validation checkpoint objective, without adding sensors or model capacity.",
+  "scope": "All existing month is development data. Same three chronological folds as round3. Last five days excluded from candidate selection.",
+  "architecture": "Same 12-signal pressure-invariant TCN, 17889 parameters; same preprocessing, missing augmentation, optimizer and maximum epochs.",
+  "configs": ["beta01_mse", "beta1_mse", "mse"],
+  "losses": "SmoothL1 beta .1, SmoothL1 beta 1, or mean squared error, on raw 30-second increments. No target clipping or smoothing.",
+  "checkpoint": "All three new configurations use tuning MSE for checkpoint selection, learning-rate scheduler and early stopping. Existing round5 beta .1 with tuning MAE selection is an additional reference; beta01_mse separates checkpoint-objective effects from loss effects.",
+  "seeds": "42 primary; confirm promising candidate and beta01_mse control with 123 before any promotion.",
+  "shrinkage": "For frozen round5 predictions compare soft threshold max(abs(delta)-tau,0)*sign(delta), tau in [0,.02,.05,.1]. Choose tau using tuning MSE only, evaluate on subsequent fold. Include tau=0. No selection using true future-change regime.",
+  "gate": "Accuracy candidate requires >=3% mean fold MSE reduction vs round5 pressure-invariant and no fold MAE or p95 worsening >2%. Also compare against beta01_mse control to attribute gains. Stress and second-seed checks required before replacement. Do not hide large-error regression behind average metrics.",
+  "report": "MSE, MAE, RMSE, normalized MSE vs persistence, large-change errors and fault tests. Preserve failures. No guarantee that squared-error training improves generalization."
+}

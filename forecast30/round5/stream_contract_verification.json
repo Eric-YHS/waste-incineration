@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    "normal_accounting",
+    "one_second_ingress_no_averaging",
+    "misaligned_sampling_visible",
+    "missing_target_not_scored",
+    "bad_target_not_scored",
+    "stale_stream_zero_coverage",
+    "timezone_aware_equivalence",
+    "receive_reversal_rejected_without_mutation",
+    "timezone_switch_rejected"
+  ],
+  "normal_monitoring": {
+    "scored": 26,
+    "unscored": 0,
+    "window_n": 26,
+    "issued": 32,
+    "pending_labels": 6,
+    "expected_grid_slots": 100,
+    "missing_grid_slots": 0,
+    "status_counts": {
+      "unavailable": 68,
+      "ok": 32
+    },
+    "prediction_coverage": 0.32,
+    "recent_mae": 0.1903219956618089
+  }
+}

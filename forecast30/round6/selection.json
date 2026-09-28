@@ -1,0 +1,7 @@
+{
+  "promoted": false,
+  "reason": "No seed42 configuration passes predefined 3 percent mean-MSE gain gate; no second-seed promotion confirmation performed.",
+  "retained_delivery": "steam30_pilot_v1_1.zip",
+  "training_jobs_completed": 9,
+  "checkpoint_reload_checks": 72
+}

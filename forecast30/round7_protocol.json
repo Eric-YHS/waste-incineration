@@ -1,0 +1,11 @@
+{
+  "objective": "Reduce false fluctuations when actual absolute 30-second change is below .2 t/h, without using future change to route forecasts.",
+  "data": "Same development month, same three chronological folds, frozen round5 pressure-invariant backbone. Last five days excluded from selection.",
+  "features": "Frozen predicted increment and magnitude, past flow changes at 5/15/30/60s, past 60s range/std, pressure changes at 15/30s. No absolute pressure references, no future observations or future quality flags.",
+  "fit": "Train a small flat-probability classifier on first half of each tuning window using 30s stride and labels observed strictly before split; choose shrink strength on second half with labels before eval boundary; refit classifier on full tuning window before forward evaluation.",
+  "classifiers": "Standardized L2 logistic regression C=1 or histogram gradient boosting max_leaf_nodes=4,max_iter=100,min_samples_leaf=200,l2_regularization=10,learning_rate=.05, no random early stopping. Fixed budget.",
+  "gate": "Prediction increment is p*(1-alpha*P(flat|past,p)), alpha in [0,.25,.5,.75,1]. Flat label abs(true increment)<.2 used only after labels arrive for fitting/evaluation, never as inference input.",
+  "validation_selection": "Require >=20% flat-group MSE reduction, overall MSE and MAE <= baseline, and >.5 t/h actual-change MAE <=1.02*baseline. Among admissible choices select lowest overall MSE. If none qualify retain alpha=0.",
+  "forward_gate": "Same constraints must hold in each chronological forward fold before promotion; inspect direction, flat false-alarm fraction, and synthetic pressure faults. A nonzero candidate needs seed123 confirmation. No weakening gates to force success.",
+  "interpretation": "Future-defined flat grouping is a diagnostic target; test-time decisions use only past features. This is a limited development experiment, not evidence of new-month generalization."
+}

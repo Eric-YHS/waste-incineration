@@ -1,0 +1,9 @@
+{
+  "selected_configuration":"rates_tcn12",
+  "reason":"Mean MAE 0.19025 across 3 development folds; confirmation seed 0.19090. Each fold improves over original TCN. Hybrid and MLP are not better. Merely extending original 15-signal MSE model does not improve mean generalization (0.21172 vs0.21020). Removing rate channels gives0.19381, so explicit rates add modest but consistent value.",
+  "release_seed_policy":"Report42 and123; use predesignated42 for prototype, never choose by last5days results.",
+  "locked_before_release_replay":true,
+  "guard_v2":"1-2 suspect auxiliary channels: remove their entire history and recompute causal features with missing masks, return degraded. More than2 suspect channels: use trained target-only AR, return fallback. Stale whole snapshot: unavailable. Preserve v1 results because blanket AR fallback is more conservative but less accurate.",
+  "guard_v3":"After reviewing seen final-5-day false degradation cases, calibrate each pressure jump threshold from training only: max(8,1.1*99.99th percentile of normalized 5-second changes). Saved as guard_parameters.npz. Neural weights unchanged. This protective-rule revision is development using already-seen data, not independent evaluation.",
+  "known_limitations":"Guard thresholds are provisional. Does not guarantee detection of gradual bias or all simultaneous sensor faults. Small number of operating regimes and one month only."
+}

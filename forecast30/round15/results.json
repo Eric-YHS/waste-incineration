@@ -1,0 +1,3648 @@
+[
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21422426628343988,
+        "p95": 0.6861648559570312,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "ok": 62,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24363284640842015,
+        "p95": 0.7985054016113278,
+        "max": 1.0240097045898438,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.22826093785903034,
+        "p95": 0.5751102447509765,
+        "max": 0.7822418212890625,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 345,
+        "degraded": 7
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.24001852487553063
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21970367431640625,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05452971024946733
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24363284640842015,
+        "p95": 0.7985054016113278,
+        "max": 1.0240097045898438,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2969776602352367,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09615067874684054
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 227,
+        "degraded": 125
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2545687504586457
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21836610273881393,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05337593772194602
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24363284640842015,
+        "p95": 0.7985054016113278,
+        "max": 1.0240097045898438,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29716772191664753,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0965431437772863
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 227,
+        "degraded": 125
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2543509599101337
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2882107821377841,
+        "p95": 0.6915721893310547,
+        "max": 1.1564712524414062,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.26302765354965674
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2573343912760417,
+        "p95": 0.6883102416992187,
+        "max": 0.9429168701171875,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06671509919343172
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2969776602352367,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09615067874684054
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 288,
+        "degraded": 64
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.26977497166980896
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.20952213171756628,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "ok": 21,
+          "degraded": 45
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05942408243815104
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24768560904043693,
+        "p95": 0.7997364044189449,
+        "max": 0.9649276733398438,
+        "origins": 54,
+        "statuses": {
+          "degraded": 50,
+          "ok": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.1068690264666522
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.24772397209616268,
+        "p95": 0.6016338348388671,
+        "max": 0.7491531372070312,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06006465238683364
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 255,
+        "degraded": 97
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.24357920299375677
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21538023515181107,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.060795408306699814
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24744994552047164,
+        "p95": 0.7997364044189449,
+        "max": 0.9649276733398438,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10663336294668692
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29929127412683826,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09377176621380974
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 170,
+        "degraded": 182
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2547944791055139
+    }
+  },
+  {
+    "fold": "early",
+    "model": "tcn42",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.28380482013408953,
+        "p95": 0.6853881835937494,
+        "max": 0.9641799926757812,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2909371697202639,
+        "p95": 1.0526134361072828,
+        "max": 1.7660122473929079,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.157742200567636
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.32174209860647857,
+        "p95": 0.6935551169159899,
+        "max": 0.9687439943847949,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.2672017905741215
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.32819421811942817,
+        "p95": 0.8955669396271778,
+        "max": 1.1151153068495745,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.1649793357206678
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23549393245152064,
+        "p95": 0.630585479736328,
+        "max": 0.8193435668945312,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 170,
+        "fallback": 180,
+        "degraded": 2
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.28648215002938204
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2135953036221591,
+        "p95": 0.6610908508300781,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "ok": 62,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2409149452492043,
+        "p95": 0.7900026321411129,
+        "max": 0.9727783203125,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.23343961379107306,
+        "p95": 0.6239871978759766,
+        "max": 0.7828521728515625,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 345,
+        "degraded": 7
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.23906402367387894
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.22074601144501657,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.057003021240234375
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2409149452492043,
+        "p95": 0.7900026321411129,
+        "max": 0.9727783203125,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29622969907872815,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09632688410141889
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 227,
+        "degraded": 125
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.25276827950009034
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21973887356844815,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05629782243208452
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2409149452492043,
+        "p95": 0.7900026321411129,
+        "max": 0.9727783203125,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29657532187069163,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09664782355813419
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 227,
+        "degraded": 125
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.252644092361362
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.27343143116344104,
+        "p95": 0.6255836486816406,
+        "max": 1.2218017578125,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.2488042080041134
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.252018963849103,
+        "p95": 0.7037878036499021,
+        "max": 0.8808860778808594,
+        "origins": 54,
+        "statuses": {
+          "ok": 53,
+          "degraded": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06138469554759838
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29622969907872815,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09632688410141889
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 288,
+        "degraded": 64
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2645510965689069
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21013086492365057,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "ok": 21,
+          "degraded": 45
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06259617660984848
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24514085275155525,
+        "p95": 0.7997364044189449,
+        "max": 0.9649276733398438,
+        "origins": 54,
+        "statuses": {
+          "degraded": 50,
+          "ok": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10650853757505063
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2484549915089327,
+        "p95": 0.6416883468627929,
+        "max": 0.7486915588378906,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05686036278219784
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 315,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 255,
+        "degraded": 97
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.24201371077168193
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21538023515181107,
+        "p95": 0.6689682006835938,
+        "max": 1.56585693359375,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06583936286695076
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24744994552047164,
+        "p95": 0.7997364044189449,
+        "max": 0.9649276733398438,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10881763034396702
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.29714348736931295,
+        "p95": 0.8122211456298828,
+        "max": 1.0790328979492188,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09532591875861673
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 315,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 170,
+        "degraded": 182
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2529442517054563
+    }
+  },
+  {
+    "fold": "early",
+    "model": "ensemble_gate",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2863623545720027,
+        "p95": 0.6371866226196282,
+        "max": 0.9340705871582031,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2909371697202639,
+        "p95": 1.0526134361072828,
+        "max": 1.7660122473929079,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.15370768842895727
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.32174209860647857,
+        "p95": 0.6935551169159899,
+        "max": 0.9687439943847949,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.261315090862398
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.32601905529917313,
+        "p95": 0.8955669396271778,
+        "max": 1.1151153068495745,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.15530822577653472
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23076275416782924,
+        "p95": 0.6202623367309568,
+        "max": 0.8070755004882812,
+        "origins": 112,
+        "statuses": {
+          "ok": 110,
+          "degraded": 2
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 170,
+        "fallback": 180,
+        "degraded": 2
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.28462654236266083
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2580434625799006,
+        "p95": 0.8770713806152344,
+        "max": 1.2663726806640625,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24674662837275751,
+        "p95": 0.7785717010498043,
+        "max": 0.9562835693359375,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.23296232784495635,
+        "p95": 0.5042583465576171,
+        "max": 0.6062698364257812,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 348,
+        "degraded": 4
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2359858386089347
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2695957530628551,
+        "p95": 0.8961505889892578,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0675578261866714
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24674662837275751,
+        "p95": 0.7785717010498043,
+        "max": 0.9562835693359375,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2150391971363741,
+        "p95": 0.5335132598876953,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0875694050508387
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 226,
+        "degraded": 126
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2346669897178694
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2690164970629143,
+        "p95": 0.8961505889892578,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06723103378758286
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.24674662837275751,
+        "p95": 0.7785717010498043,
+        "max": 0.9562835693359375,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.21443456761977253,
+        "p95": 0.5335132598876953,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.08792069379021139
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 226,
+        "degraded": 126
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.23443766687646767
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2923516938180635,
+        "p95": 0.8375205993652344,
+        "max": 1.0995025634765625,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.16450523607658618
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.25708643595377606,
+        "p95": 0.6992012023925779,
+        "max": 0.8642349243164062,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.062054951985677086
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2150391971363741,
+        "p95": 0.5335132598876953,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0875694050508387
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 287,
+        "degraded": 65
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.24062144549595826
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.28542639992453833,
+        "p95": 0.9157943725585938,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "ok": 11,
+          "degraded": 55
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.07634076205166904
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.31045970210322626,
+        "p95": 0.8606906890869137,
+        "max": 1.332427978515625,
+        "origins": 54,
+        "statuses": {
+          "degraded": 53,
+          "ok": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12933801721643517
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.23924625621122472,
+        "p95": 0.4831798553466796,
+        "max": 0.5173187255859375,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.07436842076918658
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 179,
+        "degraded": 173
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.25238782408609556
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.28440198031338776,
+        "p95": 0.9157943725585938,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.08266922921845407
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.3110877143012153,
+        "p95": 0.8606906890869137,
+        "max": 1.332427978515625,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12871000501844618
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2119901320513557,
+        "p95": 0.5335132598876953,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.08454165739171646
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 168,
+        "degraded": 184
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2469337331077267
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "tcn42",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.15570919330303484,
+        "p95": 0.4897987365722655,
+        "max": 0.684356689453125,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.4422859444732961,
+        "p95": 1.3356340344336424,
+        "max": 2.021359220319269,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.2379247026253331
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.31122354174383665,
+        "p95": 0.8191060741740038,
+        "max": 1.0607677653983387,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.18598371683034234
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2503032076007332,
+        "p95": 0.586180943644178,
+        "max": 0.7392684883998442,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.21044373827232998
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.257601124899728,
+        "p95": 0.8404312133789057,
+        "max": 1.5017242431640625,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 325,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 168,
+        "fallback": 180,
+        "degraded": 4
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.28460126332105956
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.21120111809685096,
+        "p95": 0.7631858321774772,
+        "max": 1.4014341776606472,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.19453255974074007,
+        "p95": 0.4499520166701188,
+        "max": 0.546616787103062,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.16717525397584446,
+        "p95": 0.40339909115256206,
+        "max": 0.5615853248073392,
+        "origins": 68,
+        "statuses": {
+          "ok": 68
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 348,
+        "degraded": 4
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.19456527025593506
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.2855486330945451,
+        "p95": 0.8961505889892578,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.13090312461154888
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.19453255974074007,
+        "p95": 0.4499520166701188,
+        "max": 0.546616787103062,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.21620722197620587,
+        "p95": 0.5530353546142578,
+        "max": 0.6177284474822358,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12640190153225941
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 226,
+        "degraded": 126
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.21838350671221363
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.25244022395427873,
+        "p95": 0.8289909362792969,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 61,
+          "ok": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12134433182483252
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.19453255974074007,
+        "p95": 0.4499520166701188,
+        "max": 0.546616787103062,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.20595929566341992,
+        "p95": 0.5335132598876953,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.14697630732513414
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 226,
+        "degraded": 126
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.21005398650259796
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.26767425300370723,
+        "p95": 0.8112899219365381,
+        "max": 1.1443872963247088,
+        "origins": 66,
+        "statuses": {
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.19040545819863017
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.25795493070629155,
+        "p95": 0.6100462325682876,
+        "max": 0.7195623778459748,
+        "origins": 54,
+        "statuses": {
+          "ok": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.14111951185276939
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.21620722197620587,
+        "p95": 0.5530353546142578,
+        "max": 0.6177284474822358,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12640190153225941
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 287,
+        "degraded": 65
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.22487223199008785
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.24674992701084922,
+        "p95": 0.9157943725585938,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "ok": 11,
+          "degraded": 55
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09879976485537738
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.30958388518914387,
+        "p95": 0.8606906890869137,
+        "max": 1.332427978515625,
+        "origins": 54,
+        "statuses": {
+          "degraded": 53,
+          "ok": 1
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.20011711631715964
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.23990843901286474,
+        "p95": 0.4895225524902343,
+        "max": 0.610438937689878,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.13362431500008462
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 179,
+        "degraded": 173
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.23359662732256822
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.28440198031338776,
+        "p95": 0.9157943725585938,
+        "max": 1.4377822875976562,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.13854711476287637
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.3110877143012153,
+        "p95": 0.8606906890869137,
+        "max": 1.332427978515625,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.20162094542923106
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.21403358844250817,
+        "p95": 0.5530353546142578,
+        "max": 0.5834121704101562,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12330994207917226
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 168,
+        "degraded": 184
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2359282818059068
+    }
+  },
+  {
+    "fold": "pre_shutdown",
+    "model": "ensemble_gate",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.13757176052230946,
+        "p95": 0.39084221144034553,
+        "max": 0.4337548530896669,
+        "origins": 52,
+        "statuses": {
+          "ok": 52
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.4422859444732961,
+        "p95": 1.3356340344336424,
+        "max": 2.021359220319269,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.25995853642378497
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.31122354174383665,
+        "p95": 0.8191060741740038,
+        "max": 1.0607677653983387,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.19407480099200175
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2532322347424027,
+        "p95": 0.5982093666333362,
+        "max": 0.7392684883998442,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.226606802863095
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.23306766497925593,
+        "p95": 0.7310571824120063,
+        "max": 1.6264778844173264,
+        "origins": 112,
+        "statuses": {
+          "ok": 108,
+          "degraded": 4
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 168,
+        "fallback": 180,
+        "degraded": 4
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.27376985482569965
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.48051198323567706,
+        "p95": 3.3527050018310547,
+        "max": 4.171165466308594,
+        "origins": 66,
+        "statuses": {
+          "ok": 58,
+          "degraded": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2822580898509306,
+        "p95": 0.8189460754394531,
+        "max": 1.07135009765625,
+        "origins": 68,
+        "statuses": {
+          "degraded": 2,
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 275,
+        "degraded": 77
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.28774067432205114
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.4963189327355587,
+        "p95": 3.414682388305664,
+        "max": 4.2953643798828125,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.057683308919270836
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.30206859813017006,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10166246750775505
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 158,
+        "degraded": 194
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2946492674722837
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.49167760213216144,
+        "p95": 3.413137435913086,
+        "max": 4.1413116455078125,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.05481615933504971
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.30373326469870177,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.101898193359375
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 158,
+        "degraded": 194
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2940910868562026
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.49175482085256866,
+        "p95": 3.2792205810546875,
+        "max": 4.424530029296875,
+        "origins": 66,
+        "statuses": {
+          "ok": 61,
+          "degraded": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.16789210926402698
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.25437503390842015,
+        "p95": 0.7235782623291004,
+        "max": 1.27972412109375,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09099776656539352
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.30206859813017006,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10166246750775505
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 219,
+        "degraded": 133
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2934183550707867
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.498818368622751,
+        "p95": 3.4222583770751953,
+        "max": 4.429450988769531,
+        "origins": 66,
+        "statuses": {
+          "ok": 36,
+          "degraded": 30
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.03879061612215909
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2828896133987992,
+        "p95": 0.645101165771483,
+        "max": 1.077667236328125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 37,
+          "ok": 17
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.07241920188621238
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2790092019473805,
+        "p95": 0.8309501647949219,
+        "max": 0.957855224609375,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0778504539938534
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 211,
+        "degraded": 141
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.29468408485368497
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.501388203014027,
+        "p95": 3.4222583770751953,
+        "max": 4.429450988769531,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0655377705891927
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2801629525643808,
+        "p95": 0.645101165771483,
+        "max": 1.077667236328125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0746753833912037
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.30099117054658775,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09967287848977481
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 159,
+        "degraded": 193
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.29906889193319863
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "tcn42",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2929986807016226,
+        "p95": 1.2535991668701167,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.6118813255403464,
+        "p95": 3.502022574697655,
+        "max": 6.069287505896256,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.21974915625062863
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2627651036094589,
+        "p95": 0.7811481928948825,
+        "max": 1.9943856274568645,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.17096841027485543
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.3837308494460584,
+        "p95": 1.0743905584175464,
+        "max": 1.680109758298542,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.19629568282552534
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.1792844363621303,
+        "p95": 0.4766361236572257,
+        "max": 0.7069625854492188,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 159,
+        "degraded": 13,
+        "fallback": 180
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.33369132085902314
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "clean",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.45740964306409443,
+        "p95": 3.342668553999122,
+        "max": 4.171165466308594,
+        "origins": 66,
+        "statuses": {
+          "ok": 58,
+          "degraded": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.30053630789746366,
+        "p95": 0.8560299267487416,
+        "max": 0.9650782765934309,
+        "origins": 68,
+        "statuses": {
+          "degraded": 2,
+          "ok": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 0,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 275,
+        "degraded": 77
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.28831619759542004
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "offset_positive",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.4963189327355587,
+        "p95": 3.414682388305664,
+        "max": 4.2953643798828125,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.07077300707968703
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.3017515506941012,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10677637342158686
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 158,
+        "degraded": 194
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.29597703467197495
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "offset_negative",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.49167760213216144,
+        "p95": 3.413137435913086,
+        "max": 4.1413116455078125,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.06790585749546592
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2566836321795428,
+        "p95": 0.5679023742675775,
+        "max": 1.2442169189453125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.32086724345187306,
+        "p95": 0.8717787677455042,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.1081733836563967
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 158,
+        "degraded": 194
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.29884853550349016
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "ramp_then_hold",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.47770606056352555,
+        "p95": 3.3058382260598016,
+        "max": 4.424530029296875,
+        "origins": 66,
+        "statuses": {
+          "ok": 61,
+          "degraded": 5
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.12958059375610298
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.25437503390842015,
+        "p95": 0.7235782623291004,
+        "max": 1.27972412109375,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09099776656539352
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.3017515506941012,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10677637342158686
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 219,
+        "degraded": 133
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2920663009436662
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "frozen",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.4805836825377334,
+        "p95": 3.4222583770751953,
+        "max": 4.429450988769531,
+        "origins": 66,
+        "statuses": {
+          "ok": 36,
+          "degraded": 30
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.03875243347319191
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.29486262507491445,
+        "p95": 0.6675228211102716,
+        "max": 1.077667236328125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 37,
+          "ok": 17
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10594834629044617
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.2845315324267439,
+        "p95": 0.8309501647949219,
+        "max": 0.957855224609375,
+        "origins": 68,
+        "statuses": {
+          "degraded": 61,
+          "ok": 7
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.09240809272766919
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 211,
+        "degraded": 141
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.2955498030566955
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "missing",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.501388203014027,
+        "p95": 3.4222583770751953,
+        "max": 4.429450988769531,
+        "origins": 66,
+        "statuses": {
+          "degraded": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.07862746874960891
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2801629525643808,
+        "p95": 0.645101165771483,
+        "max": 1.077667236328125,
+        "origins": 54,
+        "statuses": {
+          "degraded": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0746753833912037
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.3055633582607056,
+        "p95": 0.8228328704833984,
+        "max": 0.9279022216796875,
+        "origins": 68,
+        "statuses": {
+          "degraded": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.10229621044935258
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 159,
+        "degraded": 193
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.3013575492780132
+    }
+  },
+  {
+    "fold": "post_shutdown",
+    "model": "ensemble_gate",
+    "attack": "missing_all_aux",
+    "phases": {
+      "before": {
+        "n": 52,
+        "mae": 0.2980714472030939,
+        "p95": 1.2725113018042133,
+        "max": 1.785736083984375,
+        "origins": 52,
+        "statuses": {
+          "ok": 39,
+          "degraded": 13
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      },
+      "onset": {
+        "n": 66,
+        "mae": 0.6118813255403464,
+        "p95": 3.502022574697655,
+        "max": 6.069287505896256,
+        "origins": 66,
+        "statuses": {
+          "fallback": 66
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.20618146789079533
+      },
+      "sustained": {
+        "n": 54,
+        "mae": 0.2627651036094589,
+        "p95": 0.7811481928948825,
+        "max": 1.9943856274568645,
+        "origins": 54,
+        "statuses": {
+          "fallback": 54
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.17096841027485543
+      },
+      "recovery": {
+        "n": 68,
+        "mae": 0.3898304307256346,
+        "p95": 1.0743905584175464,
+        "max": 1.680109758298542,
+        "origins": 68,
+        "statuses": {
+          "fallback": 60,
+          "ok": 8
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.18838827819006934
+      },
+      "recovered": {
+        "n": 112,
+        "mae": 0.18310864939251445,
+        "p95": 0.45232274179360366,
+        "max": 0.8737973228558218,
+        "origins": 112,
+        "statuses": {
+          "ok": 112
+        },
+        "coverage": 1.0,
+        "change_from_clean": 0.0
+      }
+    },
+    "recovery_seconds": 330,
+    "accounting": {
+      "scored": 346,
+      "unscored": 0,
+      "window_n": 346,
+      "issued": 352,
+      "pending_labels": 6,
+      "expected_grid_slots": 420,
+      "missing_grid_slots": 0,
+      "status_counts": {
+        "unavailable": 68,
+        "ok": 159,
+        "degraded": 13,
+        "fallback": 180
+      },
+      "prediction_coverage": 0.8380952380952381,
+      "recent_mae": 0.33628015959820534
+    }
+  }
+]

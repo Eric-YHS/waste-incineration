@@ -1,0 +1,182 @@
+[
+  {
+    "path": "forecast30\\full_ensemble_replay.py",
+    "sha256": "9ce3562b600695bb51b8c8ab55c602021d7e8a8f370d216f0a9e600a8ebe4944"
+  },
+  {
+    "path": "forecast30\\research_ensemble_gate.py",
+    "sha256": "3b478276a56736014e8277b94af29683d2982d7af0f5f0b2f9cca380e215054a"
+  },
+  {
+    "path": "forecast30\\research_transformer_gate.py",
+    "sha256": "25ad2b06d884593c5157626d8f69e63c9f163699cf94f5eb51754866c3bfed29"
+  },
+  {
+    "path": "forecast30\\robust_predictor.py",
+    "sha256": "acebc67b1bca6d003c725887c0f059194a7e8e773e5ed14099a6934af60538ac"
+  },
+  {
+    "path": "forecast30\\round16_protocol.json",
+    "sha256": "96bed70e17a8080f3951d067662e6a6095474f226e58f9706b9696744457c0e7"
+  },
+  {
+    "path": "forecast30\\data.npz",
+    "sha256": "7956d560a8616caf5c9947e8d05beaca5ffc0dc44bd5b3c4159c66904a306ecc"
+  },
+  {
+    "path": "forecast30\\round11\\results.json",
+    "sha256": "3087fd789878e7827a33cc73e85ccf1ee78ba2822daa0d9dfabfc9e6694275f9"
+  },
+  {
+    "path": "forecast30\\round11\\gate_post_shutdown.joblib",
+    "sha256": "83336ef866ff92f9ead578eb46ddda6a0dec2833937237108d5aa438d6af485c"
+  },
+  {
+    "path": "forecast30\\round11\\gate_pre_shutdown.joblib",
+    "sha256": "84c2c1e88c2b097e7d3f9e03996903bb70339fe57520c896a5ba00d41bce3a8c"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_early_123_scaler.npz",
+    "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_early_123.pt",
+    "sha256": "bba23f85cc7682927de02616a9444c9080fb30353d5e50c3803fdeec1ac033c9"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_early_42_scaler.npz",
+    "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_early_42.pt",
+    "sha256": "91f89b26b22c0769ef4826c456ca99d0a1a10486983b5530e2cc3397bad244b0"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_post_shutdown_123_scaler.npz",
+    "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_post_shutdown_123.pt",
+    "sha256": "29d79e656f324d1088e7d78f7a37002ff602774ebc56640da53ccf1de9dce36c"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_post_shutdown_42_scaler.npz",
+    "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_post_shutdown_42.pt",
+    "sha256": "5eb5261bb44ec1c9bdcc013c8c510c6983a0a78cca05c6dd96118e26c98bcdfb"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_pre_shutdown_123_scaler.npz",
+    "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_pre_shutdown_123.pt",
+    "sha256": "7ae14334804c10e9becfb55932e52db3981b695e7fdafe2c2281cf4278f8f2e2"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_pre_shutdown_42_scaler.npz",
+    "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+  },
+  {
+    "path": "forecast30\\round9\\small_transformer_pre_shutdown_42.pt",
+    "sha256": "93ef1e3e51dad06a06672b0818889d408b2883a4c33f966ebdbaaac73d5faa26"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_123_fallback.npz",
+    "sha256": "fc9e2e8a75fdf6120fd9804ff303e1731fe7165944f6e0739147a0d470343b37"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_123_guard_parameters.npz",
+    "sha256": "0bff7a3b478e4549d2f524823b9a1b140b93aa53e60fa594adc7cf0190d14c47"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_123_scaler.npz",
+    "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_123.pt",
+    "sha256": "e40bf0af0baf6885e4fc89080f14aae48978e4841403a0ef76f37e4bba9283b7"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_42_fallback.npz",
+    "sha256": "fc9e2e8a75fdf6120fd9804ff303e1731fe7165944f6e0739147a0d470343b37"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_42_guard_parameters.npz",
+    "sha256": "0bff7a3b478e4549d2f524823b9a1b140b93aa53e60fa594adc7cf0190d14c47"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_42_scaler.npz",
+    "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_early_42.pt",
+    "sha256": "b6315ca037c8e672deaae9c88a744c864161ed82c9224487cdb085b15ef7e53a"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_123_fallback.npz",
+    "sha256": "54d2b6b7745892796215e1953a27d4b4989b69e1837f0366e8885569fdfa4cd2"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_123_guard_parameters.npz",
+    "sha256": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_123_scaler.npz",
+    "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_123.pt",
+    "sha256": "ea599f0c0e8d51717f8bc9b4d585bcdf8423385a3009e0e4e2869c7ac9467d39"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_42_fallback.npz",
+    "sha256": "54d2b6b7745892796215e1953a27d4b4989b69e1837f0366e8885569fdfa4cd2"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_42_guard_parameters.npz",
+    "sha256": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_42_scaler.npz",
+    "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_post_shutdown_42.pt",
+    "sha256": "0502747173c9866bc99ef11eaea51c61424d402c1f04a908e975e7dc0f541466"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_123_fallback.npz",
+    "sha256": "0098e4d1e579c6eb0ad0db31f9fcbfb53b51730faa7489c53cdae859758fd498"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_123_guard_parameters.npz",
+    "sha256": "09a5ec22f9419a90395c0d96eda65f0e72e62d3e888ba04ba86bb0edbf67631c"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_123_scaler.npz",
+    "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_123.pt",
+    "sha256": "27ccffc8f798455320dc84415e9b85da5a374642f411dd5cc962e6b1bef8e0f9"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_42_fallback.npz",
+    "sha256": "0098e4d1e579c6eb0ad0db31f9fcbfb53b51730faa7489c53cdae859758fd498"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_42_guard_parameters.npz",
+    "sha256": "09a5ec22f9419a90395c0d96eda65f0e72e62d3e888ba04ba86bb0edbf67631c"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_42_scaler.npz",
+    "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+  },
+  {
+    "path": "forecast30\\round5\\pressure_invariant_pre_shutdown_42.pt",
+    "sha256": "2ca7cc6f44bee32e1ef6fc24fe7de590a49aac6140c8b51010311a372a589fac"
+  }
+]

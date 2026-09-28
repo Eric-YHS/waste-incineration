@@ -1,0 +1,184 @@
+{
+  "models": {
+    "control12": {
+      "42": {
+        "mae": [
+          0.1822475790977478,
+          0.1926960051059723,
+          0.19576257467269897
+        ],
+        "p95": [
+          0.49837303161621094,
+          0.5363998413085938,
+          0.5429355621337888
+        ],
+        "mean_mae": 0.19023538629213968
+      },
+      "123": {
+        "mae": [
+          0.1830209493637085,
+          0.19264402985572815,
+          0.19642367959022522
+        ],
+        "p95": [
+          0.5088062286376953,
+          0.5343612670898437,
+          0.5435958862304686
+        ],
+        "mean_mae": 0.1906962196032206
+      }
+    },
+    "pressure_invariant": {
+      "42": {
+        "mae": [
+          0.1828608214855194,
+          0.19410695135593414,
+          0.1973855048418045
+        ],
+        "p95": [
+          0.4983081817626953,
+          0.5393707275390625,
+          0.5488624572753905
+        ],
+        "mean_mae": 0.19145109256108603
+      },
+      "123": {
+        "mae": [
+          0.1843961477279663,
+          0.19366875290870667,
+          0.19700677692890167
+        ],
+        "p95": [
+          0.5115470886230469,
+          0.5385723114013672,
+          0.5459892272949215
+        ],
+        "mean_mae": 0.19169055918852487
+      }
+    },
+    "generic_centered": {
+      "42": {
+        "mae": [
+          0.18948665261268616,
+          0.19689959287643433,
+          0.2011963129043579
+        ],
+        "p95": [
+          0.5152626037597656,
+          0.5394325256347655,
+          0.5545459747314452
+        ],
+        "mean_mae": 0.19586085279782614
+      }
+    },
+    "pressure_multitask": {
+      "42": {
+        "mae": [
+          0.18392425775527954,
+          0.19377660751342773,
+          0.19687116146087646
+        ],
+        "p95": [
+          0.5016536712646484,
+          0.5403839111328124,
+          0.5461708068847656
+        ],
+        "mean_mae": 0.19152400890986124
+      }
+    }
+  },
+  "faults": {
+    "clean": {
+      "retained": 0.18961321603085335,
+      "control12": 0.18913943673533584,
+      "pressure_invariant": 0.1915032932319026
+    },
+    "bias_positive": {
+      "retained": 0.26331864577052533,
+      "control12": 0.2653708339404776,
+      "pressure_invariant": 0.1915032932319026
+    },
+    "bias_negative": {
+      "retained": 0.28009467444316455,
+      "control12": 0.2839124114549954,
+      "pressure_invariant": 0.1915032932319026
+    },
+    "bias_drum_only": {
+      "retained": 0.26131738603895976,
+      "control12": 0.2619996857580902,
+      "pressure_invariant": 0.1915032932319026
+    },
+    "bias_header_only": {
+      "retained": 0.19245647710501065,
+      "control12": 0.191749325519133,
+      "pressure_invariant": 0.1915032932319026
+    },
+    "step_60s": {
+      "retained": 0.2190193039520373,
+      "control12": 0.2181630639359835,
+      "pressure_invariant": 0.21911291984512157
+    },
+    "ramp_330s": {
+      "retained": 0.4245328748657447,
+      "control12": 0.4257066519217135,
+      "pressure_invariant": 0.2986998407159398
+    },
+    "missing_pressure": {
+      "retained": 0.21903137764548938,
+      "control12": 0.21817821308193397,
+      "pressure_invariant": 0.21912967831648103
+    },
+    "frozen_pressure": {
+      "retained": 0.21865898489483349,
+      "control12": 0.21773852280436126,
+      "pressure_invariant": 0.21917194354239192
+    },
+    "spike_pressure": {
+      "retained": 0.21903137764548938,
+      "control12": 0.21817821308193397,
+      "pressure_invariant": 0.21912967831648103
+    },
+    "missing_all_aux": {
+      "retained": 0.2763805514167031,
+      "control12": 0.2763805514167031,
+      "pressure_invariant": 0.2763805514167031
+    }
+  },
+  "fault_scope": "Every twelfth eligible origin; same scenarios and guards; unweighted mean across three chronological folds and two seeds. Synthetic faults, not field incidence.",
+  "release_full_clean": {
+    "retained": {
+      "n": 86395,
+      "mae": 0.19556397780740667,
+      "rmse": 0.2709443350136341,
+      "bias": 0.0003466983382103999,
+      "p95": 0.5279083251953127,
+      "p99": 0.855273284912109,
+      "max": 3.7133865356445312,
+      "within_02": 0.628358122576538,
+      "within_05": 0.9412813241507032,
+      "within_1": 0.9948608137044967
+    },
+    "pressure_invariant": {
+      "n": 86395,
+      "mae": 0.19626042880258032,
+      "rmse": 0.2724134852627447,
+      "bias": -8.49344697399571e-05,
+      "p95": 0.534539031982422,
+      "p99": 0.8628628540039038,
+      "max": 3.6519851684570312,
+      "within_02": 0.62680710689276,
+      "within_05": 0.939348341917935,
+      "within_1": 0.9947219167775913
+    }
+  },
+  "relative_fault_benefit_vs_retained": {
+    "bias_positive": 0.27273174039185877,
+    "bias_negative": 0.31629084482732095,
+    "ramp_330s": 0.2964035098332459
+  },
+  "within_two_percent_clean_mae_and_p95": true,
+  "accuracy_winner": false,
+  "robustness_candidate": true,
+  "choice": "Pressure-invariant candidate for shadow pilot; retain round3 as accuracy reference and rollback; no calibrator or added sensors.",
+  "limitation": "One repeatedly used development month; all folds and release segment already seen. No independent future-month or field validation."
+}
