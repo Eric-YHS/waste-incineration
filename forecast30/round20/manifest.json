@@ -1,0 +1,33 @@
+{
+  "status": "research_only_not_promoted",
+  "files": [
+    {
+      "name": "early_predictions.npz",
+      "sha256": "2ec1c4cc541c9085bb0d4b32e53a92c196f78d4786b30174e5d0a8ae6b69e364"
+    },
+    {
+      "name": "gate_early.joblib",
+      "sha256": "0de2664d1812cb54bd067755c342b8983700bcfdefb68899523e85d4fab76613"
+    },
+    {
+      "name": "gate_post_shutdown.joblib",
+      "sha256": "fa93a507ecf6682a5c9fe34e8b1218d922575ca747d221185cd21da82ab0e510"
+    },
+    {
+      "name": "gate_pre_shutdown.joblib",
+      "sha256": "357fc578ed133adbe9ebbaabe41b250c14ea6c31d5e74c7b302f20ffa3a29986"
+    },
+    {
+      "name": "post_shutdown_predictions.npz",
+      "sha256": "e3b2a924e20f4143de3ada3f28e139161b28f66ef2ec3ba8eeaca11fe04bef41"
+    },
+    {
+      "name": "pre_shutdown_predictions.npz",
+      "sha256": "e6b0a6b99f9d0b19d90a48c1223fb4f0360cc29619552b9a3f4b0de9925e64d9"
+    },
+    {
+      "name": "results.json",
+      "sha256": "f9532944c3639f120a8dd864486b38c02039581d4acca2587931a34ca881c60e"
+    }
+  ]
+}

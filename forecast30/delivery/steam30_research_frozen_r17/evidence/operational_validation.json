@@ -1,0 +1,799 @@
+{
+  "frozen_hashes_unchanged": true,
+  "origins": 86400,
+  "paired_origins": 86395,
+  "baseline": {
+    "n": 86395,
+    "mae": 0.19626042995058804,
+    "mse": 0.07420910737389037,
+    "p95": 0.534539031982422,
+    "flat_mse": 0.034096786225218806,
+    "flat_n": 33132,
+    "flat_false_movement": 0.28691295424363156,
+    "large_mae": 0.3158090199881453,
+    "large_n": 19680,
+    "large_direction": 0.9533028455284552
+  },
+  "candidate": {
+    "n": 86395,
+    "mae": 0.188948596918,
+    "mse": 0.06698950636194786,
+    "p95": 0.4972892660204837,
+    "flat_mse": 0.026260143793836274,
+    "flat_n": 33132,
+    "flat_false_movement": 0.1939514668598334,
+    "large_mae": 0.30509982007815634,
+    "large_n": 19680,
+    "large_direction": 0.9683434959349594
+  },
+  "passes_joint_gate": true,
+  "daily": [
+    {
+      "day": "2026-08-26",
+      "origins": 17280,
+      "rows": [
+        {
+          "model": "tcn42",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16873,
+            "degraded": 407
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.1872728705406189,
+            "mse": 0.06845583049623909,
+            "p95": 0.5043651580810545,
+            "flat_mse": 0.030984568254813355,
+            "flat_n": 6592,
+            "flat_false_movement": 0.2766990291262136,
+            "large_mae": 0.2986813106012789,
+            "large_n": 3967,
+            "large_direction": 0.9616838921099067
+          }
+        },
+        {
+          "model": "frozen_candidate",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16873,
+            "degraded": 407
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.1833913410704333,
+            "mse": 0.06501571317145184,
+            "p95": 0.48154679213648116,
+            "flat_mse": 0.024433934553854616,
+            "flat_n": 6592,
+            "flat_false_movement": 0.18932038834951456,
+            "large_mae": 0.29512165097506826,
+            "large_n": 3967,
+            "large_direction": 0.975044113940005
+          }
+        }
+      ],
+      "gate_active": 16873,
+      "passes_joint_gate": true
+    },
+    {
+      "day": "2026-08-27",
+      "origins": 17280,
+      "rows": [
+        {
+          "model": "tcn42",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16916,
+            "degraded": 364
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.19487350428545916,
+            "mse": 0.07243259349345155,
+            "p95": 0.5295063018798828,
+            "flat_mse": 0.03265049847810367,
+            "flat_n": 6600,
+            "flat_false_movement": 0.27984848484848485,
+            "large_mae": 0.30889455835601287,
+            "large_n": 3927,
+            "large_direction": 0.946524064171123
+          }
+        },
+        {
+          "model": "frozen_candidate",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16916,
+            "degraded": 364
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.18892946431414168,
+            "mse": 0.06627992814624104,
+            "p95": 0.49591199764516675,
+            "flat_mse": 0.025248584804654348,
+            "flat_n": 6600,
+            "flat_false_movement": 0.18757575757575756,
+            "large_mae": 0.30230573902992647,
+            "large_n": 3927,
+            "large_direction": 0.9612936083524318
+          }
+        }
+      ],
+      "gate_active": 16916,
+      "passes_joint_gate": true
+    },
+    {
+      "day": "2026-08-28",
+      "origins": 17280,
+      "rows": [
+        {
+          "model": "tcn42",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16853,
+            "degraded": 427
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.19479827792556198,
+            "mse": 0.07010950508808525,
+            "p95": 0.5227664947509766,
+            "flat_mse": 0.034196054505535665,
+            "flat_n": 7053,
+            "flat_false_movement": 0.2808733872111158,
+            "large_mae": 0.3330096243675332,
+            "large_n": 3356,
+            "large_direction": 0.9436829558998808
+          }
+        },
+        {
+          "model": "frozen_candidate",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 16853,
+            "degraded": 427
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.18581767193278184,
+            "mse": 0.06221689638455081,
+            "p95": 0.4844585064181349,
+            "flat_mse": 0.025964676157591723,
+            "flat_n": 7053,
+            "flat_false_movement": 0.1853112150857791,
+            "large_mae": 0.32012735605405146,
+            "large_n": 3356,
+            "large_direction": 0.9645411203814065
+          }
+        }
+      ],
+      "gate_active": 16853,
+      "passes_joint_gate": true
+    },
+    {
+      "day": "2026-08-29",
+      "origins": 17280,
+      "rows": [
+        {
+          "model": "tcn42",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 17005,
+            "degraded": 275
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.2060867049075939,
+            "mse": 0.0852319789124286,
+            "p95": 0.5672023773193359,
+            "flat_mse": 0.03935567674858833,
+            "flat_n": 6142,
+            "flat_false_movement": 0.30739172907847606,
+            "large_mae": 0.31346443436457905,
+            "large_n": 4545,
+            "large_direction": 0.9584158415841584
+          }
+        },
+        {
+          "model": "frozen_candidate",
+          "issued": 17280,
+          "scored": 17280,
+          "statuses": {
+            "ok": 17005,
+            "degraded": 275
+          },
+          "paired_metrics": {
+            "n": 17280,
+            "mae": 0.19531209885828293,
+            "mse": 0.07444559302252117,
+            "p95": 0.5121096646005199,
+            "flat_mse": 0.029643444931761635,
+            "flat_n": 6142,
+            "flat_false_movement": 0.21165744057310323,
+            "large_mae": 0.29620503274302895,
+            "large_n": 4545,
+            "large_direction": 0.9720572057205721
+          }
+        }
+      ],
+      "gate_active": 17005,
+      "passes_joint_gate": true
+    },
+    {
+      "day": "2026-08-30",
+      "origins": 17280,
+      "rows": [
+        {
+          "model": "tcn42",
+          "issued": 17280,
+          "scored": 17275,
+          "statuses": {
+            "ok": 16976,
+            "degraded": 304
+          },
+          "paired_metrics": {
+            "n": 17275,
+            "mae": 0.1982713739640806,
+            "mse": 0.07481580442816353,
+            "p95": 0.5410705566406249,
+            "flat_mse": 0.03366105534549488,
+            "flat_n": 6745,
+            "flat_false_movement": 0.29147516679021496,
+            "large_mae": 0.3281718584254595,
+            "large_n": 3885,
+            "large_direction": 0.9539253539253539
+          }
+        },
+        {
+          "model": "frozen_candidate",
+          "issued": 17280,
+          "scored": 17275,
+          "statuses": {
+            "ok": 16976,
+            "degraded": 304
+          },
+          "paired_metrics": {
+            "n": 17275,
+            "mae": 0.19129308679684826,
+            "mse": 0.06698940105450353,
+            "p95": 0.5068959864038106,
+            "flat_mse": 0.026262865556305515,
+            "flat_n": 6745,
+            "flat_false_movement": 0.19762787249814678,
+            "large_mae": 0.3155374393346297,
+            "large_n": 3885,
+            "large_direction": 0.9675675675675676
+          }
+        }
+      ],
+      "gate_active": 16976,
+      "passes_joint_gate": true
+    }
+  ],
+  "fault_replays": 42,
+  "max_recovery_seconds": 330,
+  "fault_phases": [
+    {
+      "episode": "release_2026-08-26",
+      "attack": "clean",
+      "phase": "onset",
+      "reference": 0.4196590076793324,
+      "candidate": 0.47402307733153426,
+      "relative_change": 0.12954343564035264
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "clean",
+      "phase": "sustained",
+      "reference": 0.17144704748083045,
+      "candidate": 0.15953305218814612,
+      "relative_change": -0.06949081636425636
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "clean",
+      "phase": "recovery",
+      "reference": 0.20660175996668198,
+      "candidate": 0.21199813448678176,
+      "relative_change": 0.02611969288630478
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_positive",
+      "phase": "onset",
+      "reference": 0.4536491162849195,
+      "candidate": 0.4903997200564798,
+      "relative_change": 0.081011077619908
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_positive",
+      "phase": "sustained",
+      "reference": 0.17144704748083045,
+      "candidate": 0.15953305218814612,
+      "relative_change": -0.06949081636425636
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_positive",
+      "phase": "recovery",
+      "reference": 0.22159856908461628,
+      "candidate": 0.2270599941986233,
+      "relative_change": 0.024645579330982104
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_negative",
+      "phase": "onset",
+      "reference": 0.44966830629290955,
+      "candidate": 0.48537547006821763,
+      "relative_change": 0.07940778408351679
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_negative",
+      "phase": "sustained",
+      "reference": 0.17144704748083045,
+      "candidate": 0.15953305218814612,
+      "relative_change": -0.06949081636425636
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "offset_negative",
+      "phase": "recovery",
+      "reference": 0.2272002276252298,
+      "candidate": 0.23735987757952934,
+      "relative_change": 0.04471672436463425
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "ramp_then_hold",
+      "phase": "onset",
+      "reference": 0.46831269697709516,
+      "candidate": 0.49602068392071264,
+      "relative_change": 0.0591655684812078
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "ramp_then_hold",
+      "phase": "sustained",
+      "reference": 0.19566133287217882,
+      "candidate": 0.1810916238084459,
+      "relative_change": -0.07446391604237401
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "ramp_then_hold",
+      "phase": "recovery",
+      "reference": 0.22159856908461628,
+      "candidate": 0.2270599941986233,
+      "relative_change": 0.024645579330982104
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "frozen",
+      "phase": "onset",
+      "reference": 0.5270808826793324,
+      "candidate": 0.5340001580571937,
+      "relative_change": 0.013127540013760708
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "frozen",
+      "phase": "sustained",
+      "reference": 0.20613959983543115,
+      "candidate": 0.20542819603045412,
+      "relative_change": -0.0034510778401868336
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "frozen",
+      "phase": "recovery",
+      "reference": 0.2132538066190832,
+      "candidate": 0.2233410546352097,
+      "relative_change": 0.047301608238789816
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing",
+      "phase": "onset",
+      "reference": 0.5302540172230114,
+      "candidate": 0.5302540172230114,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing",
+      "phase": "sustained",
+      "reference": 0.20760797571252892,
+      "candidate": 0.20760797571252892,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing",
+      "phase": "recovery",
+      "reference": 0.22489457971909466,
+      "candidate": 0.2252240027149624,
+      "relative_change": 0.001464788507927528
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing_all_aux",
+      "phase": "onset",
+      "reference": 0.6010019378576131,
+      "candidate": 0.6010019378576131,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing_all_aux",
+      "phase": "sustained",
+      "reference": 0.2701977032892373,
+      "candidate": 0.2701977032892373,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-26",
+      "attack": "missing_all_aux",
+      "phase": "recovery",
+      "reference": 0.2744975215100544,
+      "candidate": 0.27473039900600826,
+      "relative_change": 0.0008483774085563667
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "clean",
+      "phase": "onset",
+      "reference": 0.36157642711292615,
+      "candidate": 0.41343276775359933,
+      "relative_change": 0.1434173711343123
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "clean",
+      "phase": "sustained",
+      "reference": 0.15346286914966725,
+      "candidate": 0.18703022072142675,
+      "relative_change": 0.21873272510643837
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "clean",
+      "phase": "recovery",
+      "reference": 0.1417249791762408,
+      "candidate": 0.1691444554343564,
+      "relative_change": 0.193469608656766
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_positive",
+      "phase": "onset",
+      "reference": 0.3928800640684186,
+      "candidate": 0.44074622166822075,
+      "relative_change": 0.12183402004197008
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_positive",
+      "phase": "sustained",
+      "reference": 0.15346286914966725,
+      "candidate": 0.18703022072142675,
+      "relative_change": 0.21873272510643837
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_positive",
+      "phase": "recovery",
+      "reference": 0.192228541654699,
+      "candidate": 0.18721634347192323,
+      "relative_change": -0.026074162242666343
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_negative",
+      "phase": "onset",
+      "reference": 0.3852823430841619,
+      "candidate": 0.42869649828458173,
+      "relative_change": 0.11268140359844181
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_negative",
+      "phase": "sustained",
+      "reference": 0.15346286914966725,
+      "candidate": 0.18703022072142675,
+      "relative_change": 0.21873272510643837
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "offset_negative",
+      "phase": "recovery",
+      "reference": 0.19635537091423483,
+      "candidate": 0.1975844273376275,
+      "relative_change": 0.006259347109631719
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "ramp_then_hold",
+      "phase": "onset",
+      "reference": 0.4457316543116714,
+      "candidate": 0.461408288865466,
+      "relative_change": 0.035170565972038714
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "ramp_then_hold",
+      "phase": "sustained",
+      "reference": 0.2030006691261574,
+      "candidate": 0.21103486320738216,
+      "relative_change": 0.039577180291124
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "ramp_then_hold",
+      "phase": "recovery",
+      "reference": 0.192228541654699,
+      "candidate": 0.18721634347192323,
+      "relative_change": -0.026074162242666343
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "frozen",
+      "phase": "onset",
+      "reference": 0.45098090894294507,
+      "candidate": 0.45008100387613537,
+      "relative_change": -0.001995439383274511
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "frozen",
+      "phase": "sustained",
+      "reference": 0.2150972154405382,
+      "candidate": 0.2264137806771121,
+      "relative_change": 0.0526113981224563
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "frozen",
+      "phase": "recovery",
+      "reference": 0.17350701724781709,
+      "candidate": 0.17003527717310013,
+      "relative_change": -0.020009219971537706
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing",
+      "phase": "onset",
+      "reference": 0.4563802083333333,
+      "candidate": 0.4563802083333333,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing",
+      "phase": "sustained",
+      "reference": 0.21103696469907407,
+      "candidate": 0.21103696469907407,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing",
+      "phase": "recovery",
+      "reference": 0.1938939936020795,
+      "candidate": 0.1948905839093643,
+      "relative_change": 0.005139871992786205
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing_all_aux",
+      "phase": "onset",
+      "reference": 0.5435472559713681,
+      "candidate": 0.5435472559713681,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing_all_aux",
+      "phase": "sustained",
+      "reference": 0.268609818573002,
+      "candidate": 0.268609818573002,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-28",
+      "attack": "missing_all_aux",
+      "phase": "recovery",
+      "reference": 0.31785644310354355,
+      "candidate": 0.31883003303025625,
+      "relative_change": 0.0030629862877926683
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "clean",
+      "phase": "onset",
+      "reference": 0.28258791836825287,
+      "candidate": 0.22282135457852717,
+      "relative_change": -0.21149723645241347
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "clean",
+      "phase": "sustained",
+      "reference": 0.30657860084816263,
+      "candidate": 0.24805205888867582,
+      "relative_change": -0.19090224104869247
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "clean",
+      "phase": "recovery",
+      "reference": 0.2796912473790786,
+      "candidate": 0.22454688061262662,
+      "relative_change": -0.19716157471210471
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_positive",
+      "phase": "onset",
+      "reference": 0.33757492990204785,
+      "candidate": 0.3271205127588543,
+      "relative_change": -0.0309691751879414
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_positive",
+      "phase": "sustained",
+      "reference": 0.30657860084816263,
+      "candidate": 0.24805205888867582,
+      "relative_change": -0.19090224104869247
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_positive",
+      "phase": "recovery",
+      "reference": 0.2458814733168658,
+      "candidate": 0.2509676160422803,
+      "relative_change": 0.020685343457577332
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_negative",
+      "phase": "onset",
+      "reference": 0.3335298480409564,
+      "candidate": 0.3217371152413921,
+      "relative_change": -0.035357353678631576
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_negative",
+      "phase": "sustained",
+      "reference": 0.30657860084816263,
+      "candidate": 0.24805205888867582,
+      "relative_change": -0.19090224104869247
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "offset_negative",
+      "phase": "recovery",
+      "reference": 0.24488280801212087,
+      "candidate": 0.24295063408328943,
+      "relative_change": -0.007890198354536193
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "ramp_then_hold",
+      "phase": "onset",
+      "reference": 0.37502450654000946,
+      "candidate": 0.32480953055576595,
+      "relative_change": -0.1338978522964508
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "ramp_then_hold",
+      "phase": "sustained",
+      "reference": 0.35635672675238717,
+      "candidate": 0.32873528380414574,
+      "relative_change": -0.07751065400102308
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "ramp_then_hold",
+      "phase": "recovery",
+      "reference": 0.2458814733168658,
+      "candidate": 0.2509676160422803,
+      "relative_change": 0.020685343457577332
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "frozen",
+      "phase": "onset",
+      "reference": 0.3427785237630208,
+      "candidate": 0.33408840697310893,
+      "relative_change": -0.025351987325552994
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "frozen",
+      "phase": "sustained",
+      "reference": 0.34811118797019674,
+      "candidate": 0.3508091149683865,
+      "relative_change": 0.007750187559098842
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "frozen",
+      "phase": "recovery",
+      "reference": 0.2732573116526884,
+      "candidate": 0.2326693444202149,
+      "relative_change": -0.1485338744899205
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing",
+      "phase": "onset",
+      "reference": 0.34621244488340436,
+      "candidate": 0.34621244488340436,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing",
+      "phase": "sustained",
+      "reference": 0.3478615372269242,
+      "candidate": 0.3478615372269242,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing",
+      "phase": "recovery",
+      "reference": 0.24413703469669118,
+      "candidate": 0.24191942625356794,
+      "relative_change": -0.009083457763294
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing_all_aux",
+      "phase": "onset",
+      "reference": 0.4941048284605083,
+      "candidate": 0.4941048284605083,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing_all_aux",
+      "phase": "sustained",
+      "reference": 0.42471517231198996,
+      "candidate": 0.42471517231198996,
+      "relative_change": 0.0
+    },
+    {
+      "episode": "release_2026-08-30",
+      "attack": "missing_all_aux",
+      "phase": "recovery",
+      "reference": 0.23969555325821337,
+      "candidate": 0.23757667815608277,
+      "relative_change": -0.00883985986944047
+    }
+  ],
+  "fault_phases_worse5": 12,
+  "worst_fault_phase": {
+    "episode": "release_2026-08-28",
+    "attack": "clean",
+    "phase": "sustained",
+    "reference": 0.15346286914966725,
+    "candidate": 0.18703022072142675,
+    "relative_change": 0.21873272510643837
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "files": {
+    "forecast30\\prepare.py": "3641b76e8746a7260d1f66e816a5ddee35f58a993d7cb1cf41f3bb45200990a6",
+    "forecast30\\experiment.py": "29dd1a53513dfde7b9074dd24d509e5df185710dca9d475f392d01adf66d360d",
+    "forecast30\\train_sequence.py": "37474b66419ca270e9799b238c015344a116ac7c9ae82829daab46ec0d516ff8",
+    "forecast30\\predict.py": "155ac5dd3787e48aec5ede8a7e11b5cc3f132f575c75925a24535bb94e932d50",
+    "forecast30\\data.npz": "7956d560a8616caf5c9947e8d05beaca5ffc0dc44bd5b3c4159c66904a306ecc",
+    "forecast30\\ridge_12signal_candidate.joblib": "bd7a4f33a9a9820d1a2cf1829d3fe0c9e822a16836c41fef09d638c9f50aa4cc",
+    "forecast30\\local_environment.json": "adc91696ad449b1085fc599c506d84e0024eedcdc0b1435ca183d7834e540cc0",
+    "forecast30\\summarize.py": "24869455c5d4106ddb64cd5a13e64214a1f04b1bcdd42c9b76ce50d1ee43931e",
+    "forecast30\\verify_tcn.py": "690193e3e6d0d882132ca3b2e7c861ce2ed2204769d38836dd4102e8a3b168b2",
+    "forecast30\\verify_sequence_outputs.py": "9f89d74cba34bd95db25147fc476f29482414f21bf96bc3e32c7dc01ab70690c",
+    "forecast30\\gru_123.pt": "63e8276ba12fb3ccf015e5171ebec62ca1b0f78421bb917ed8ebf550e837f055",
+    "forecast30\\gru_42.pt": "d50c0569b89d880891724ef1e853ae40f1da3519fc327eea2eaa98ac129eb123",
+    "forecast30\\tcn_123.pt": "5923fad2bd227b1521673fa79f7c9319c7c6e9c4c92e72a5c12782a44444462c",
+    "forecast30\\tcn_42.pt": "bc53e97e35073bf34d7ab288bd5c7c7f9821f72545d84ef81279c278704cca1e",
+    "forecast30\\gru_scaler.npz": "4b81eb6e5babb7feaaa0e5a1e3e385aa95c67d93bec5aec28fc12ceb32347704",
+    "forecast30\\tcn_scaler.npz": "4b81eb6e5babb7feaaa0e5a1e3e385aa95c67d93bec5aec28fc12ceb32347704",
+    "forecast30\\cpu_metrics.json": "1cc46ca53240243c1db02dd331c8c850997326ae0427e0eb805a56ebc53f728d",
+    "forecast30\\gru_metrics.json": "21526728eedd9ff850e8cfdf2c7a7751581655ba5a3c1351d8d80e564470a7e4",
+    "forecast30\\tcn_metrics.json": "72557ec0db55d88321617e10bf8f77592ccb4898b8e07e168ebfec4952b60ad8"
+  },
+  "remote_directory": "/root/steam_forecast_30s_20260928",
+  "remote_environment": "/root/miniconda3/envs/py39_cu113/bin/python",
+  "remote_torch": "1.12.1",
+  "source_contract": "forecast30/data_contract.json",
+  "gpu_training_complete": true,
+  "gpu_verification": "sequence_verification.json"
+}

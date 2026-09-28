@@ -1,0 +1,35 @@
+{
+  "status": "research_only_not_promoted",
+  "files": [
+    {
+      "name": "early_predictions.npz",
+      "bytes": 423855,
+      "sha256": "4be8bc50f0b5b74e64393289caa63dc6fcbf3c15d63e0911f8a873612e9b4c7c"
+    },
+    {
+      "name": "phase_audit.json",
+      "bytes": 1688,
+      "sha256": "c8569df99385338eb7904f4720da77571d2148aa75eb8b8ec15a06b95a6f8210"
+    },
+    {
+      "name": "post_shutdown_predictions.npz",
+      "bytes": 285132,
+      "sha256": "4dac17ce69be92407208c0c79b0aad62ebc2e4c579f8305d32d74d5ea15c3d9e"
+    },
+    {
+      "name": "pre_shutdown_predictions.npz",
+      "bytes": 616213,
+      "sha256": "178613b20941a089f65bd80107e34cff68c1614cc47ad28cbd3724b86abe5adb"
+    },
+    {
+      "name": "pre_shutdown.joblib",
+      "bytes": 87664,
+      "sha256": "eaebcea1de15c8a90f65c90fd4c966de7158cc87f725bc155748a0d08bb468be"
+    },
+    {
+      "name": "results.json",
+      "bytes": 58560,
+      "sha256": "a7ddbb2f1743f259bafc1aa6014b8f48c279311deaa619923681245aecfa337f"
+    }
+  ]
+}

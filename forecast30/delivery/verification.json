@@ -1,0 +1,13 @@
+{
+  "archive": "steam30_pilot_v1.zip",
+  "bytes": 255944,
+  "sha256": "f27234214d676e99811db33305a4f0ecd8a54d3b7dcfdbc5cfa54b6988911be8",
+  "manifest_files": 28,
+  "cli_records": 100,
+  "cli_scored_mature_labels": 26,
+  "packaged_cli_matches_expected": true,
+  "windows_cpu_selfcheck": true,
+  "nscc_cpu_selfcheck": true,
+  "windows_torch": "2.10.0+cpu",
+  "nscc_torch": "2.7.1+cu126"
+}

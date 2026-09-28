@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-08-26 00:02:35",
+  "sampling_status": "grid_observation",
+  "forecast": {
+    "origin": "2026-08-26 00:02:35",
+    "target_time": "2026-08-26 00:03:05",
+    "input_age_seconds": 0.1,
+    "unit": "t/h",
+    "model": "pressure_invariant_release_42",
+    "status": "ok",
+    "reason": null,
+    "prediction": 76.00855255126953
+  },
+  "matured_feedback": {
+    "target_time": "2026-08-26 00:02:35",
+    "prediction": 76.61182403564453,
+    "observed": 76.47000122070312,
+    "error": 0.14182281494140625
+  },
+  "monitoring": {
+    "scored": 26,
+    "unscored": 0,
+    "window_n": 26,
+    "issued": 32,
+    "pending_labels": 6,
+    "expected_grid_slots": 100,
+    "missing_grid_slots": 0,
+    "status_counts": {
+      "unavailable": 68,
+      "ok": 32
+    },
+    "prediction_coverage": 0.32,
+    "recent_mae": 0.1903219956618089
+  }
+}

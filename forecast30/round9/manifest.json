@@ -1,0 +1,236 @@
+{
+  "round": "round9",
+  "status": "research_only_not_promoted",
+  "files": [
+    {
+      "name": "causality_verification.json",
+      "bytes": 341,
+      "sha256": "271b51349f32c6f5ebf11662ee2f203bc6cb0a9a9b06b661158a8a0ff454363d"
+    },
+    {
+      "name": "patch_transformer_early_42_predictions.npz",
+      "bytes": 402331,
+      "sha256": "6370688a4b3f2513aa9e285312c04c6350dd26df5cfebd46a57663eced8f9fcf"
+    },
+    {
+      "name": "patch_transformer_early_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "patch_transformer_early_42.json",
+      "bytes": 11157,
+      "sha256": "b00c03a57870da4a90667a92bccd3ad3b42c7ee03896c5c4c26bec51e835fcb7"
+    },
+    {
+      "name": "patch_transformer_early_42.pt",
+      "bytes": 128021,
+      "sha256": "2b3dd78c116ed71ae9c90b26b5e42da5d04e580ae2e1d7497abb1615bfde0663"
+    },
+    {
+      "name": "patch_transformer_post_shutdown_42_predictions.npz",
+      "bytes": 402665,
+      "sha256": "c11c876dc29eb2636bef25339c37959f95265686eaf059a6466800c5b33fde48"
+    },
+    {
+      "name": "patch_transformer_post_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "patch_transformer_post_shutdown_42.json",
+      "bytes": 9123,
+      "sha256": "81ec375c2375f49959dd439861837ca8d64c010d9f31b3810df72f6cac231be3"
+    },
+    {
+      "name": "patch_transformer_post_shutdown_42.pt",
+      "bytes": 128389,
+      "sha256": "2ead39db2c4b76eaf7f52f6fd7777a5116a1a5ffddea1ab90e2a26dbcb32a96f"
+    },
+    {
+      "name": "patch_transformer_pre_shutdown_42_predictions.npz",
+      "bytes": 402611,
+      "sha256": "3cea17a16ee8d14f5e87e0a97c9880aed177e8a0bc38feed7b481af4082df5ca"
+    },
+    {
+      "name": "patch_transformer_pre_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "patch_transformer_pre_shutdown_42.json",
+      "bytes": 11124,
+      "sha256": "7e67f2f969c29c72a743f89e6ce5afd6f8be4021e211f14012bee74469d255b7"
+    },
+    {
+      "name": "patch_transformer_pre_shutdown_42.pt",
+      "bytes": 128351,
+      "sha256": "74d5f6d09cd447427e21604b5f545b65c04bde8173097dcfffffe570b68c26c0"
+    },
+    {
+      "name": "patch_transformer.log",
+      "bytes": 12021,
+      "sha256": "819aba4769c727dd80813865b6907b84a4db1abdd034cfa2b5cf60bbf8228535"
+    },
+    {
+      "name": "patch_transformer.pid",
+      "bytes": 5,
+      "sha256": "1c4817465873b4c6b8bb986cfad7e0e4faa5b1f6bd052b997e4abe8a51c1a835"
+    },
+    {
+      "name": "small_transformer_123.log",
+      "bytes": 13082,
+      "sha256": "6ddece18d5394da386369c8e19d97f86ed715d0a95dbb64e171b8769b98ce708"
+    },
+    {
+      "name": "small_transformer_123.pid",
+      "bytes": 5,
+      "sha256": "941d2d55dca52da5a5177f48dfe4ee3e353f7544d5186b34edf72cc3b6290ad8"
+    },
+    {
+      "name": "small_transformer_early_123_predictions.npz",
+      "bytes": 402320,
+      "sha256": "95aa7ff5b8485ff499460451e00d6766ce3e1f7aae2d81f76ded698bc8104bac"
+    },
+    {
+      "name": "small_transformer_early_123_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "small_transformer_early_123.json",
+      "bytes": 10154,
+      "sha256": "7b23aa86676efd2604785b36d9a8ab86d1e2f4d5770e02f8b645e7196aa6b0a6"
+    },
+    {
+      "name": "small_transformer_early_123.pt",
+      "bytes": 100923,
+      "sha256": "bba23f85cc7682927de02616a9444c9080fb30353d5e50c3803fdeec1ac033c9"
+    },
+    {
+      "name": "small_transformer_early_42_predictions.npz",
+      "bytes": 402335,
+      "sha256": "74b81b15a11d21eba3d0df7ae5034d58e7b9e4a57ea0aebadd7b3139a5dff129"
+    },
+    {
+      "name": "small_transformer_early_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "small_transformer_early_42.json",
+      "bytes": 11634,
+      "sha256": "a3db261c565e6f776dc246b1f4d1cf194fd332096e1084fc7b0d1594279c197b"
+    },
+    {
+      "name": "small_transformer_early_42.pt",
+      "bytes": 100885,
+      "sha256": "91f89b26b22c0769ef4826c456ca99d0a1a10486983b5530e2cc3397bad244b0"
+    },
+    {
+      "name": "small_transformer_post_shutdown_123_predictions.npz",
+      "bytes": 402666,
+      "sha256": "7037e80029e28246266153369f878392c743fd607ef3b73536b15492efdae79b"
+    },
+    {
+      "name": "small_transformer_post_shutdown_123_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "small_transformer_post_shutdown_123.json",
+      "bytes": 12272,
+      "sha256": "a49ad01d0d0b67313ab38c4950843daf238707b3c0c41dc3860e184b5f24d876"
+    },
+    {
+      "name": "small_transformer_post_shutdown_123.pt",
+      "bytes": 101227,
+      "sha256": "29d79e656f324d1088e7d78f7a37002ff602774ebc56640da53ccf1de9dce36c"
+    },
+    {
+      "name": "small_transformer_post_shutdown_42_predictions.npz",
+      "bytes": 402662,
+      "sha256": "caa18202181d6016bf28eda9ee57cbac3fed58543d807f4a72490f45bdc9bbda"
+    },
+    {
+      "name": "small_transformer_post_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "small_transformer_post_shutdown_42.json",
+      "bytes": 10821,
+      "sha256": "d2e8c401cfc7890a8898a0b5f7506da218510d91c0ba996a3387c55a53b7e2a8"
+    },
+    {
+      "name": "small_transformer_post_shutdown_42.pt",
+      "bytes": 101189,
+      "sha256": "5eb5261bb44ec1c9bdcc013c8c510c6983a0a78cca05c6dd96118e26c98bcdfb"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_123_predictions.npz",
+      "bytes": 402401,
+      "sha256": "bb56e82a86224c06c6b72e9689b87ac48d05366564e51ae1c038fa44effad1a7"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_123_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_123.json",
+      "bytes": 12649,
+      "sha256": "8eade23be0355b849d377d716b7c6f18efc4014468dbf965a045131e83445993"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_123.pt",
+      "bytes": 101189,
+      "sha256": "7ae14334804c10e9becfb55932e52db3981b695e7fdafe2c2281cf4278f8f2e2"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_42_predictions.npz",
+      "bytes": 402444,
+      "sha256": "d52e39d4456199f81655fb8e082918342852293987444c12a9541b0f3f4255f4"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_42.json",
+      "bytes": 12393,
+      "sha256": "f86c0d9eb0cd9cd05dbeadc5a5d5043f63fa2f9e425aad9288fc9cb59f7c638a"
+    },
+    {
+      "name": "small_transformer_pre_shutdown_42.pt",
+      "bytes": 101151,
+      "sha256": "93ef1e3e51dad06a06672b0818889d408b2883a4c33f966ebdbaaac73d5faa26"
+    },
+    {
+      "name": "small_transformer.log",
+      "bytes": 12880,
+      "sha256": "e30d6e4595adf05465f9f36419bff410ccc2af53b1b2fd081282c6827be55253"
+    },
+    {
+      "name": "small_transformer.pid",
+      "bytes": 5,
+      "sha256": "1ae88639b60bae8ecffea52cfade12f9a8dec970a17eadae7a42dfa4e1a87526"
+    },
+    {
+      "name": "summary.json",
+      "bytes": 28917,
+      "sha256": "e638eaf212b160c2a7a9bb4df45453c930a742a5ef2ffd75c95689a758e8cd97"
+    },
+    {
+      "name": "verification_123.json",
+      "bytes": 3720,
+      "sha256": "daddebefb2e89bd1d6d09872ab547f401ec53a86d18b6a5893869688a5eb654b"
+    },
+    {
+      "name": "verification.json",
+      "bytes": 7315,
+      "sha256": "abe282225225376f7194cf43e326a24e4665565f6b2c654e26164b232c9483fd"
+    }
+  ]
+}

@@ -1,47 +1,28 @@
-# Enterprise data, individual observations and model artifacts stay local.
+# Raw CSVs are distributed once, in the original LFS ZIP archive.
 14*/
-*.csv
-*.tsv
-*.xlsx
-*.xls
-*.npz
-*.npy
-*.pkl
-*.pt
-*.pth
-*.joblib
-*.jsonl
-*.zip
 *.gz
 *.tgz
-*.png
-*.pdf
-*.log
 *.err
 *.pid
 *.sh
 *.ps1
 *.sftp
-*.sha256
-/analysis/*.json
-/analysis/*.md
 __pycache__/
 *.pyc
 .env*
 *.pem
 *.key
 *.id
-forecast30/delivery/
+forecast30/delivery/steam30_pilot_v1/
+forecast30/delivery/steam30_pilot_v1_1/
+forecast30/delivery/steam30_pilot_v1.zip
+forecast30/delivery/steam30_pilot_v1_1.zip
 forecast30/*progress.json
 forecast30/**/*progress.json
-forecast30/**/runtime.json
-forecast30/**/manifest.json
-forecast30/manifest.json
 forecast30/independent_validation_dependency.json
-docs/企业反馈记录.md
 .publication_*
 
-# Local evidence excluded by publication inspection.
-forecast30/inference_benchmark.json
-forecast30/round3/release_golden.json
-forecast30/round5/stream_example_expected.json
+# Server transfer archives/helpers and legacy pilot bundles stay local.
+
+# Machine-specific metadata omitted from private sharing.
+forecast30/round5/runtime.json

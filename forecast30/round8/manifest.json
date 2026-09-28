@@ -1,0 +1,226 @@
+{
+  "round": "round8",
+  "status": "research_only_not_promoted",
+  "files": [
+    {
+      "name": "gru_multihorizon_early_42_predictions.npz",
+      "bytes": 402271,
+      "sha256": "ec73cc67e498f0aa7c4315c94b2dd59f35b01be9f7729e6cc3d8a7b991e7afb8"
+    },
+    {
+      "name": "gru_multihorizon_early_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "gru_multihorizon_early_42.json",
+      "bytes": 9659,
+      "sha256": "83a0d1649f13a7b90a7e3232f7edc7dad940f8d77f761b0c415b2f0d24f0fa1e"
+    },
+    {
+      "name": "gru_multihorizon_early_42.pt",
+      "bytes": 45513,
+      "sha256": "bcc21f2b83b436cda5379e8fd96182b91e5320e3abf9ee9afa47617e1270257f"
+    },
+    {
+      "name": "gru_multihorizon_post_shutdown_42_predictions.npz",
+      "bytes": 402652,
+      "sha256": "f2ef397864b34d03558f046c9d67ac951a0e20d97a60a9fe8a9fddd05b19d8f3"
+    },
+    {
+      "name": "gru_multihorizon_post_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "gru_multihorizon_post_shutdown_42.json",
+      "bytes": 10398,
+      "sha256": "2679202bc560e5a9f737ebdb238b19bd2de311166ae8a25a708468d8c433fcdd"
+    },
+    {
+      "name": "gru_multihorizon_post_shutdown_42.pt",
+      "bytes": 45625,
+      "sha256": "8cae7039f2f5abde0a2ac7ac8fcc4cf975092058d95d32a5172b52cacebf349b"
+    },
+    {
+      "name": "gru_multihorizon_pre_shutdown_42_predictions.npz",
+      "bytes": 402379,
+      "sha256": "7cf18b915b12810270c15d1bce24059d02c4cf8f42322f7e19649a317553cf3a"
+    },
+    {
+      "name": "gru_multihorizon_pre_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "gru_multihorizon_pre_shutdown_42.json",
+      "bytes": 9140,
+      "sha256": "a4397218486ace12a60d1f3aa634ac31078d87017bbc606342d6319480517d7c"
+    },
+    {
+      "name": "gru_multihorizon_pre_shutdown_42.pt",
+      "bytes": 45611,
+      "sha256": "7bb27d9bdb0386445a4c59b0728f3932b85373c94353a146f4cc9937088e321c"
+    },
+    {
+      "name": "gru_multihorizon.log",
+      "bytes": 11620,
+      "sha256": "93edd5d6e02fb01e2965dd897a768d4f6b1fa4aa7490bc31720a41e2e7d17c72"
+    },
+    {
+      "name": "gru_multihorizon.pid",
+      "bytes": 5,
+      "sha256": "5b14fb7f0b8a8a429e2c69632aeed0ad7db835afbf11da5a698a93946c9d834f"
+    },
+    {
+      "name": "gru12_early_42_predictions.npz",
+      "bytes": 402068,
+      "sha256": "6826392b8c4acb2e3865e1170e03f269b490435b4a1ff7528f14c2415d5a00bb"
+    },
+    {
+      "name": "gru12_early_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "gru12_early_42.json",
+      "bytes": 10152,
+      "sha256": "0486871f31fb74f2f389257285c97873f8ae74d289ed6954c4c904d3fbd9ae87"
+    },
+    {
+      "name": "gru12_early_42.pt",
+      "bytes": 44137,
+      "sha256": "3155b5579b19b5988951e1404cec3ef52ad229a90e6eb17f1bf0f88153257fd5"
+    },
+    {
+      "name": "gru12_post_shutdown_42_predictions.npz",
+      "bytes": 402717,
+      "sha256": "f3fe3e6edd763e6cbd2711fa83b6dec43b6591e3d3657dc1e422f57b385d5946"
+    },
+    {
+      "name": "gru12_post_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "gru12_post_shutdown_42.json",
+      "bytes": 9899,
+      "sha256": "87fc3469aa90b87a7f324a24fa49c00ad1febbb507c6f5fb672ac728a1be022b"
+    },
+    {
+      "name": "gru12_post_shutdown_42.pt",
+      "bytes": 44297,
+      "sha256": "acff58ebf1b24ce8f91ed47029c4f0f9b7df97c76d7e577c1cdc258a92df33c6"
+    },
+    {
+      "name": "gru12_pre_shutdown_42_predictions.npz",
+      "bytes": 402456,
+      "sha256": "aadcca63aca5f8fa3880d4f504abacc46a9b3fd135959bdc44a8f3148fa423f5"
+    },
+    {
+      "name": "gru12_pre_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "gru12_pre_shutdown_42.json",
+      "bytes": 11263,
+      "sha256": "68929171226c9f3202cfe49e8aeaaa1757818add944d617c5d2cb4ec11af80aa"
+    },
+    {
+      "name": "gru12_pre_shutdown_42.pt",
+      "bytes": 44221,
+      "sha256": "2439ae132321e0b80b4a10e7ecdc253a1266c0f8f845ac3ccb8b5d07f505a748"
+    },
+    {
+      "name": "gru12.log",
+      "bytes": 11943,
+      "sha256": "f880fbddfdeeeee84362779b2910a0002016d2a62d7ae2d64d4f73eef1ccb29b"
+    },
+    {
+      "name": "gru12.pid",
+      "bytes": 5,
+      "sha256": "c5aeba7f7b48e1efc2d73205a4e08c186a7adba1063902c8077d4a999c881a26"
+    },
+    {
+      "name": "summary.json",
+      "bytes": 43443,
+      "sha256": "1eb0a99138bedb4077e3fd55c0bf816cfebd957b8223c1cff0aa9783082ce0b7"
+    },
+    {
+      "name": "tcn_multihorizon_early_42_predictions.npz",
+      "bytes": 402253,
+      "sha256": "2f683bfc6070bcb30e315575d866f7df1960ab4e4e67a52961e9f30f8e3cdb09"
+    },
+    {
+      "name": "tcn_multihorizon_early_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "bf2a0eb1006ab5fc77a972fc3f61c0db674cab49343825d7dc026de6c29694dd"
+    },
+    {
+      "name": "tcn_multihorizon_early_42.json",
+      "bytes": 10165,
+      "sha256": "b90253b61cd6535e0e0ab461326c1e31be4554c0b0bddfa0f56526ad704e116c"
+    },
+    {
+      "name": "tcn_multihorizon_early_42.pt",
+      "bytes": 78591,
+      "sha256": "70a16e22855eeda0675b00522a7e09c87eb96b4ac7768d3c1fd6c95c16010c0a"
+    },
+    {
+      "name": "tcn_multihorizon_post_shutdown_42_predictions.npz",
+      "bytes": 402772,
+      "sha256": "c39d9835a56b1a3f697818670d96315215b3ccfae1c588dac2fcec33dc54ebe2"
+    },
+    {
+      "name": "tcn_multihorizon_post_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "122792375fd38845dcba1079b54f0e4db3d62452e6e08ebe479a392f279084a3"
+    },
+    {
+      "name": "tcn_multihorizon_post_shutdown_42.json",
+      "bytes": 9308,
+      "sha256": "03c1f3c9df20ed1ced81512ccb7cdfb8049b36603b333f3b55b68f86c766b4e8"
+    },
+    {
+      "name": "tcn_multihorizon_post_shutdown_42.pt",
+      "bytes": 78767,
+      "sha256": "3a3116468fbda178a7f96f143b191fba2f68d21669a1c20c8ac142de830da6da"
+    },
+    {
+      "name": "tcn_multihorizon_pre_shutdown_42_predictions.npz",
+      "bytes": 402660,
+      "sha256": "ed827f1fce7ba245a75f716e78e9e07e870af5e0e3cf94636553693cfb5d3f64"
+    },
+    {
+      "name": "tcn_multihorizon_pre_shutdown_42_scaler.npz",
+      "bytes": 3169,
+      "sha256": "e6ec49465e74a3c75429960121cbef35722ade9a30a2e73f92918609bb7af4f3"
+    },
+    {
+      "name": "tcn_multihorizon_pre_shutdown_42.json",
+      "bytes": 9690,
+      "sha256": "1e328bbb570308bb14178d6a5e5d6cb99b3eb9a2f4321ec499ab6e7e35fec8e4"
+    },
+    {
+      "name": "tcn_multihorizon_pre_shutdown_42.pt",
+      "bytes": 78745,
+      "sha256": "e9a371d563bdf3d741a6eda36b2adde1a7a182e27d010a4b8525f468fc201838"
+    },
+    {
+      "name": "tcn_multihorizon.log",
+      "bytes": 11650,
+      "sha256": "5da4be214868da17bbb55478e47870de61819c8dd6481675583b331f2e8570e2"
+    },
+    {
+      "name": "tcn_multihorizon.pid",
+      "bytes": 5,
+      "sha256": "11ab77859c51a3bdb9be213864030f061a0dcc0b8ef0862f8f99866a6e81e586"
+    },
+    {
+      "name": "verification.json",
+      "bytes": 10588,
+      "sha256": "381556e1b423720395fa81c1464d4f9dfb9aa98e0a5d4aefe3590e342c36e398"
+    }
+  ]
+}

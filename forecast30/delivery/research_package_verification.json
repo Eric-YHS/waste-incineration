@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "archive_sha256": "f75c5aff2398be199f875126661809bc9fab1a8263471339497795f307a5ea31",
+  "archive_bytes": 363392,
+  "isolated_extraction": true,
+  "example_records": 100,
+  "paired_models": 2,
+  "cli_accounting": true,
+  "tamper_rejected": true,
+  "scope": "Local environment self-contained artifact test, not field or independent-month validation"
+}

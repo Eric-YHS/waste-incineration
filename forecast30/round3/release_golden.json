@@ -1,0 +1,354 @@
+[
+  {
+    "seed": 42,
+    "examples": [
+      {
+        "index": 432000,
+        "origin": "2026-08-26T00:00:00",
+        "current": 79.02999877929688,
+        "actual": 78.88999938964844,
+        "prediction": 78.70535278320312,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 432077,
+        "origin": "2026-08-26T00:06:25",
+        "current": 75.55999755859375,
+        "actual": 75.86000061035156,
+        "prediction": 75.6174545288086,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 432078,
+        "origin": "2026-08-26T00:06:30",
+        "current": 75.43000030517578,
+        "actual": 75.94000244140625,
+        "prediction": 75.40167236328125,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 432200,
+        "origin": "2026-08-26T00:16:40",
+        "current": 81.27999877929688,
+        "actual": 81.18000030517578,
+        "prediction": 81.1800765991211,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 439854,
+        "origin": "2026-08-26T10:54:30",
+        "current": 77.18000030517578,
+        "actual": 77.55000305175781,
+        "prediction": 77.49777221679688,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439915,
+        "origin": "2026-08-26T10:59:35",
+        "current": 79.98999786376953,
+        "actual": 83.83000183105469,
+        "prediction": 80.21418762207031,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439916,
+        "origin": "2026-08-26T10:59:40",
+        "current": 80.06999969482422,
+        "actual": 83.94999694824219,
+        "prediction": 80.23661041259766,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 447708,
+        "origin": "2026-08-26T21:49:00",
+        "current": 73.7300033569336,
+        "actual": 72.77999877929688,
+        "prediction": 73.39105987548828,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 455562,
+        "origin": "2026-08-27T08:43:30",
+        "current": 78.43000030517578,
+        "actual": 77.79000091552734,
+        "prediction": 78.0751724243164,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 463416,
+        "origin": "2026-08-27T19:38:00",
+        "current": 78.31999969482422,
+        "actual": 78.52999877929688,
+        "prediction": 78.41915893554688,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 471270,
+        "origin": "2026-08-28T06:32:30",
+        "current": 79.88999938964844,
+        "actual": 80.31999969482422,
+        "prediction": 80.18768310546875,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 474475,
+        "origin": "2026-08-28T10:59:35",
+        "current": 82.19999694824219,
+        "actual": 85.55000305175781,
+        "prediction": 82.19281768798828,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 479124,
+        "origin": "2026-08-28T17:27:00",
+        "current": 77.80000305175781,
+        "actual": 77.97000122070312,
+        "prediction": 77.63175201416016,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 486978,
+        "origin": "2026-08-29T04:21:30",
+        "current": 77.7699966430664,
+        "actual": 77.9000015258789,
+        "prediction": 77.95231628417969,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 494832,
+        "origin": "2026-08-29T15:16:00",
+        "current": 75.66999816894531,
+        "actual": 75.55000305175781,
+        "prediction": 75.69793701171875,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 502686,
+        "origin": "2026-08-30T02:10:30",
+        "current": 79.36000061035156,
+        "actual": 79.5999984741211,
+        "prediction": 79.62909698486328,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 510540,
+        "origin": "2026-08-30T13:05:00",
+        "current": 77.83000183105469,
+        "actual": 78.43000030517578,
+        "prediction": 78.103515625,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 518394,
+        "origin": "2026-08-30T23:59:30",
+        "current": 79.77999877929688,
+        "actual": 80.06999969482422,
+        "prediction": 80.41217041015625,
+        "bad_channel_count": 0
+      }
+    ],
+    "mae": 0.19556397780740667,
+    "worst_examples": [
+      {
+        "index": 439916,
+        "origin": "2026-08-26T10:59:40",
+        "current": 80.06999969482422,
+        "actual": 83.94999694824219,
+        "prediction": 80.23661041259766,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439915,
+        "origin": "2026-08-26T10:59:35",
+        "current": 79.98999786376953,
+        "actual": 83.83000183105469,
+        "prediction": 80.21418762207031,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 474475,
+        "origin": "2026-08-28T10:59:35",
+        "current": 82.19999694824219,
+        "actual": 85.55000305175781,
+        "prediction": 82.19281768798828,
+        "bad_channel_count": 0
+      }
+    ]
+  },
+  {
+    "seed": 123,
+    "examples": [
+      {
+        "index": 432000,
+        "origin": "2026-08-26T00:00:00",
+        "current": 79.02999877929688,
+        "actual": 78.88999938964844,
+        "prediction": 78.76494598388672,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 432077,
+        "origin": "2026-08-26T00:06:25",
+        "current": 75.55999755859375,
+        "actual": 75.86000061035156,
+        "prediction": 75.68865203857422,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 432078,
+        "origin": "2026-08-26T00:06:30",
+        "current": 75.43000030517578,
+        "actual": 75.94000244140625,
+        "prediction": 75.44290161132812,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 432200,
+        "origin": "2026-08-26T00:16:40",
+        "current": 81.27999877929688,
+        "actual": 81.18000030517578,
+        "prediction": 81.25785064697266,
+        "bad_channel_count": 2
+      },
+      {
+        "index": 439854,
+        "origin": "2026-08-26T10:54:30",
+        "current": 77.18000030517578,
+        "actual": 77.55000305175781,
+        "prediction": 77.63228607177734,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439915,
+        "origin": "2026-08-26T10:59:35",
+        "current": 79.98999786376953,
+        "actual": 83.83000183105469,
+        "prediction": 80.27474975585938,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439916,
+        "origin": "2026-08-26T10:59:40",
+        "current": 80.06999969482422,
+        "actual": 83.94999694824219,
+        "prediction": 80.39212036132812,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 447708,
+        "origin": "2026-08-26T21:49:00",
+        "current": 73.7300033569336,
+        "actual": 72.77999877929688,
+        "prediction": 73.34979248046875,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 455562,
+        "origin": "2026-08-27T08:43:30",
+        "current": 78.43000030517578,
+        "actual": 77.79000091552734,
+        "prediction": 78.11593627929688,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 463416,
+        "origin": "2026-08-27T19:38:00",
+        "current": 78.31999969482422,
+        "actual": 78.52999877929688,
+        "prediction": 78.40975952148438,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 471270,
+        "origin": "2026-08-28T06:32:30",
+        "current": 79.88999938964844,
+        "actual": 80.31999969482422,
+        "prediction": 80.1229019165039,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 474475,
+        "origin": "2026-08-28T10:59:35",
+        "current": 82.19999694824219,
+        "actual": 85.55000305175781,
+        "prediction": 82.19164276123047,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 479124,
+        "origin": "2026-08-28T17:27:00",
+        "current": 77.80000305175781,
+        "actual": 77.97000122070312,
+        "prediction": 77.60252380371094,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 486978,
+        "origin": "2026-08-29T04:21:30",
+        "current": 77.7699966430664,
+        "actual": 77.9000015258789,
+        "prediction": 78.00247192382812,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 494832,
+        "origin": "2026-08-29T15:16:00",
+        "current": 75.66999816894531,
+        "actual": 75.55000305175781,
+        "prediction": 75.74761962890625,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 502686,
+        "origin": "2026-08-30T02:10:30",
+        "current": 79.36000061035156,
+        "actual": 79.5999984741211,
+        "prediction": 79.67350769042969,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 510540,
+        "origin": "2026-08-30T13:05:00",
+        "current": 77.83000183105469,
+        "actual": 78.43000030517578,
+        "prediction": 77.92402648925781,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 518394,
+        "origin": "2026-08-30T23:59:30",
+        "current": 79.77999877929688,
+        "actual": 80.06999969482422,
+        "prediction": 80.413330078125,
+        "bad_channel_count": 0
+      }
+    ],
+    "mae": 0.19516954945775603,
+    "worst_examples": [
+      {
+        "index": 439916,
+        "origin": "2026-08-26T10:59:40",
+        "current": 80.06999969482422,
+        "actual": 83.94999694824219,
+        "prediction": 80.39212036132812,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 439915,
+        "origin": "2026-08-26T10:59:35",
+        "current": 79.98999786376953,
+        "actual": 83.83000183105469,
+        "prediction": 80.27474975585938,
+        "bad_channel_count": 0
+      },
+      {
+        "index": 474475,
+        "origin": "2026-08-28T10:59:35",
+        "current": 82.19999694824219,
+        "actual": 85.55000305175781,
+        "prediction": 82.19164276123047,
+        "bad_channel_count": 0
+      }
+    ]
+  }
+]

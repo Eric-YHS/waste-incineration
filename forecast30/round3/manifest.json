@@ -1,0 +1,15 @@
+{
+  "round3\\rates_tcn12_release_123.pt": "4571baf376c8c491ecf76c193b16677629dbb4628b15b7408238a6013f4b8440",
+  "round3\\rates_tcn12_release_42.pt": "a9030e6e9585c7e566850104f00b659032e4ad2b0beedc8da9a6203966bd9417",
+  "round3\\rates_tcn12_release_123_scaler.npz": "496dac33935812092523283c86de227a1ec062ce4fd520b68b949538539ab372",
+  "round3\\rates_tcn12_release_42_scaler.npz": "496dac33935812092523283c86de227a1ec062ce4fd520b68b949538539ab372",
+  "round3\\rates_tcn12_release_123_fallback.npz": "c37f2022a33ccb42750c8a846a7041c3d397de18800407ab7d16ddfd9db2c0e7",
+  "round3\\rates_tcn12_release_42_fallback.npz": "c37f2022a33ccb42750c8a846a7041c3d397de18800407ab7d16ddfd9db2c0e7",
+  "round3\\rates_tcn12_release_123_guard_parameters.npz": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b",
+  "round3\\rates_tcn12_release_42_guard_parameters.npz": "f20ea711cf5787ed79f6cf4584e204c0cbfe48b67aec3408483babcfe1befe8b",
+  "robust_predictor.py": "3a5d25c6a3d04942d620d653aacab7f71580d219c118862a8ed7a0676a403b1b",
+  "round3_train.py": "fae6e599ba8965a3b3bc2b20b7bef1c275e5655d9bc8d8ee6b096951c83e635a",
+  "round3_guard.py": "4f9be6fbaae223eb4354173e4a7ea8ea0e71733cc835ea3fae4095a7c0f7fbc8",
+  "round3_protocol.json": "b412c59845ed47498af2cc559fbb66fd7252482ee65a685dba9f8e0739d65b69",
+  "round3_selection.json": "efa7dfa194b5e14d470ff900929173c3ea5b4c81618f7298e6b083e80d4c545b"
+}

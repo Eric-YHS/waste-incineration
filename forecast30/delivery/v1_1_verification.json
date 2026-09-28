@@ -1,0 +1,10 @@
+{
+  "archive": "steam30_pilot_v1_1.zip",
+  "sha256": "53385d812c27b77164d868f2ebc1ba77713eab85096893348d39a2f1df86561d",
+  "files": 30,
+  "windows_selfcheck": true,
+  "nscc_selfcheck": true,
+  "contract_cases": 9,
+  "replay_checks": 924,
+  "weights_changed": false
+}

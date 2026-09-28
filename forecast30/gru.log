@@ -1,0 +1,25 @@
+{"model": "gru", "seed": 42, "epoch": 1, "loss": 0.6160477163462803, "validation_mae": 0.2312134951353073, "seconds": 1.5}
+{"model": "gru", "seed": 42, "epoch": 2, "loss": 0.5196578680294488, "validation_mae": 0.22490432858467102, "seconds": 2.2}
+{"model": "gru", "seed": 42, "epoch": 3, "loss": 0.4902876957590357, "validation_mae": 0.21689505875110626, "seconds": 3.0}
+{"model": "gru", "seed": 42, "epoch": 4, "loss": 0.4702274336897094, "validation_mae": 0.2153392732143402, "seconds": 3.7}
+{"model": "gru", "seed": 42, "epoch": 5, "loss": 0.4556352870511304, "validation_mae": 0.2132510244846344, "seconds": 4.5}
+{"model": "gru", "seed": 42, "epoch": 6, "loss": 0.4448876558559869, "validation_mae": 0.2120969146490097, "seconds": 5.2}
+{"model": "gru", "seed": 42, "epoch": 7, "loss": 0.4364117314956458, "validation_mae": 0.21125422418117523, "seconds": 6.0}
+{"model": "gru", "seed": 42, "epoch": 8, "loss": 0.42851932794589714, "validation_mae": 0.2092597931623459, "seconds": 6.7}
+{"model": "gru", "seed": 42, "epoch": 9, "loss": 0.42161336805432886, "validation_mae": 0.2113511860370636, "seconds": 7.5}
+{"model": "gru", "seed": 42, "epoch": 10, "loss": 0.4166354694096326, "validation_mae": 0.2093317061662674, "seconds": 8.2}
+{"model": "gru", "seed": 42, "epoch": 11, "loss": 0.4111519871380529, "validation_mae": 0.20769450068473816, "seconds": 9.0}
+{"model": "gru", "seed": 42, "epoch": 12, "loss": 0.4075574121745349, "validation_mae": 0.20613665878772736, "seconds": 9.7}
+{"model": "gru", "seed": 123, "epoch": 1, "loss": 0.6271452439829633, "validation_mae": 0.2316095530986786, "seconds": 0.8}
+{"model": "gru", "seed": 123, "epoch": 2, "loss": 0.5238311182101959, "validation_mae": 0.22409361600875854, "seconds": 1.5}
+{"model": "gru", "seed": 123, "epoch": 3, "loss": 0.49251668735090737, "validation_mae": 0.21787692606449127, "seconds": 2.2}
+{"model": "gru", "seed": 123, "epoch": 4, "loss": 0.47370128707932724, "validation_mae": 0.2147458791732788, "seconds": 3.0}
+{"model": "gru", "seed": 123, "epoch": 5, "loss": 0.46222840946883403, "validation_mae": 0.2138916701078415, "seconds": 3.8}
+{"model": "gru", "seed": 123, "epoch": 6, "loss": 0.4514331935074529, "validation_mae": 0.21301521360874176, "seconds": 4.5}
+{"model": "gru", "seed": 123, "epoch": 7, "loss": 0.4417216506203994, "validation_mae": 0.21025727689266205, "seconds": 5.2}
+{"model": "gru", "seed": 123, "epoch": 8, "loss": 0.4343232142514196, "validation_mae": 0.20976579189300537, "seconds": 6.0}
+{"model": "gru", "seed": 123, "epoch": 9, "loss": 0.42702044040111486, "validation_mae": 0.20844890177249908, "seconds": 6.6}
+{"model": "gru", "seed": 123, "epoch": 10, "loss": 0.4213482624497907, "validation_mae": 0.20710881054401398, "seconds": 7.2}
+{"model": "gru", "seed": 123, "epoch": 11, "loss": 0.4167513235155585, "validation_mae": 0.2065926194190979, "seconds": 7.8}
+{"model": "gru", "seed": 123, "epoch": 12, "loss": 0.4118736901600373, "validation_mae": 0.20608121156692505, "seconds": 8.4}
+DONE

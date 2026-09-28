@@ -1,0 +1,161 @@
+{
+  "status": "completed_research_not_promoted",
+  "files": [
+    {
+      "path": "early_predictions.npz",
+      "sha256": "6e8074c86f9a4e20162b563683f1c42764589f6faa1af21d73dfe00f1fcdd526"
+    },
+    {
+      "path": "gate_early.joblib",
+      "sha256": "faa3933395c09d3403b686cfe29547d26c9e1c180fb870d67db61001d33650db"
+    },
+    {
+      "path": "gate_post_shutdown.joblib",
+      "sha256": "e78f8f2ca77ad12cb4eb3ac10f556fd25c23c804d5a2045271bb4a8a1beecbfe"
+    },
+    {
+      "path": "gate_pre_shutdown.joblib",
+      "sha256": "d766efc129a058f6f32b9af193dd726a496bb501f665d5a552ad7f4d150c387b"
+    },
+    {
+      "path": "numerics_probe.json",
+      "sha256": "30d82f5fad028ebb41636759ce39dea670046182f40f1c1203c0180c9c2dcf6b"
+    },
+    {
+      "path": "post_shutdown_predictions.npz",
+      "sha256": "174cbac7c7fe483eb347ddf8b9578ec4eae92200197cd9ed63a10aa8b9cfc96e"
+    },
+    {
+      "path": "pre_shutdown_predictions.npz",
+      "sha256": "cda2f5c65390d184d54a7423a0c9c2e6dcfa8469dd492ce0addd28a2cfc9e09f"
+    },
+    {
+      "path": "results.json",
+      "sha256": "aaa256cfbe442afa740ab88693a4d8da92be5a307471f19855eca56d60c23251"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "cfbebb1ac7179fb57927b4ddac23c464e02e90c83cb7fcbc76392ddc95ba2077"
+    },
+    {
+      "path": "tcn2026.log",
+      "sha256": "0343ca28e0522c216b2349b5e9a05d6cbc22591c1c0ae8204345211071c793bf"
+    },
+    {
+      "path": "tcn2026.pid",
+      "sha256": "de0cffdcbb781aeca193f4b4cc0175494e61c2b4421681948a4fefdc564b7842"
+    },
+    {
+      "path": "tcn777.log",
+      "sha256": "c2b61dbdde5031e9d107552c07956861273510ccd386fd9b75fbdc53ca240d21"
+    },
+    {
+      "path": "tcn777.pid",
+      "sha256": "f7d6b4d4cb978048732be94935eb726e90c882f4efa25b3331c3616e910eb3dc"
+    },
+    {
+      "path": "tf2026.log",
+      "sha256": "20a87025701776fa58ac3e2a0e0fcca7fc0a627cf14f5714b224dd2628edf654"
+    },
+    {
+      "path": "tf2026.pid",
+      "sha256": "3af7104db0a79db3d6528141259f34eb79cf1ee311991949730d81e94fd0706a"
+    },
+    {
+      "path": "tf777.log",
+      "sha256": "185e251bdcb06d9cc227a73b94cffe2ffac329d8aacb80172bc5225ea7e33f9c"
+    },
+    {
+      "path": "tf777.pid",
+      "sha256": "fff690bba73b8c33cace04fab72791819ccba6e41c1060694486e983fbbee119"
+    },
+    {
+      "path": "verification_canonical.json",
+      "sha256": "6179beec38535b4ad3dd964e3938fe7456cf311d3941ce50ce3fb79b07956141"
+    },
+    {
+      "path": "verification.json",
+      "sha256": "113568ff5b765d74d2dc089b3010fa7ebe42d7f733eeee6c45d75c7618ec31e4"
+    },
+    {
+      "path": "canonical\\export_audit.json",
+      "sha256": "47919c29e32c2a09db97f415f82665a680fb63e38f4f18bc4633b616bd63e409"
+    },
+    {
+      "path": "canonical\\pressure_invariant_early_2026_predictions.npz",
+      "sha256": "fbe2b0a232170f3bf4fb611f4ae44a36b868484f5d70741c04e7dc6d72983461"
+    },
+    {
+      "path": "canonical\\pressure_invariant_early_777_predictions.npz",
+      "sha256": "24eb158b1325ddbf3acd39080b146f0878b82453207138441372ffd3c1ad2e90"
+    },
+    {
+      "path": "canonical\\pressure_invariant_post_shutdown_2026_predictions.npz",
+      "sha256": "c7f44365451775e9c8690a6f8fc823a60aff9f066b2c82b056e3ba484a1ab33c"
+    },
+    {
+      "path": "canonical\\pressure_invariant_post_shutdown_777_predictions.npz",
+      "sha256": "74f3b9040c43461bc9b430e9b29aae9be03ca668a2a49916569d0010c210bd48"
+    },
+    {
+      "path": "canonical\\pressure_invariant_pre_shutdown_2026_predictions.npz",
+      "sha256": "224d242ab6ddb5fe4bd9a3d6bc86aa7997802043c43bef96709e29d207b2f19a"
+    },
+    {
+      "path": "canonical\\pressure_invariant_pre_shutdown_777_predictions.npz",
+      "sha256": "d54f2ade9b828dee4fa089956e3538719c48665de6542b1ec8d460166f784be8"
+    },
+    {
+      "path": "canonical\\small_transformer_early_2026_predictions.npz",
+      "sha256": "d8fe290cd9ec322e6ddb46d78fc1d0992001cd3cada01d97e27cb773a1e4965a"
+    },
+    {
+      "path": "canonical\\small_transformer_early_777_predictions.npz",
+      "sha256": "778fba234b0c1d375f1a64c11459d2968d867bac29230ea043feb135704780d6"
+    },
+    {
+      "path": "canonical\\small_transformer_post_shutdown_2026_predictions.npz",
+      "sha256": "4a9c03b3dd61b0a0d4eaeb073da7030d77607016cae1e5d3ad733a3dce39d685"
+    },
+    {
+      "path": "canonical\\small_transformer_post_shutdown_777_predictions.npz",
+      "sha256": "4fa52aeb08186a5f543a117ea8568bafb98968e177f50944c1fc6f36e476c32a"
+    },
+    {
+      "path": "canonical\\small_transformer_pre_shutdown_2026_predictions.npz",
+      "sha256": "35ade730486bcce162e80bca1ccb0f6967a216c8a9d296ce9a047cb789d637d8"
+    },
+    {
+      "path": "canonical\\small_transformer_pre_shutdown_777_predictions.npz",
+      "sha256": "9ec5bfbb77466f2c7796cb19f97672cb91b9ded5afb9f2b63e8b320dce0bfc1a"
+    },
+    {
+      "path": "canonical_evaluation\\early_predictions.npz",
+      "sha256": "6f659a18bc617792113f0ebd52c5e33bfb30e6fb23d29e314a82d2a1e0871dc8"
+    },
+    {
+      "path": "canonical_evaluation\\gate_early.joblib",
+      "sha256": "402f23f3c9f5476ba7cc24f8a026e638f8ec22ae9fec2fa3e3789be2bc1ebd8e"
+    },
+    {
+      "path": "canonical_evaluation\\gate_post_shutdown.joblib",
+      "sha256": "5cda99a3e4f4939e9dd633d78fe88410430e0511ba3eecc5a21fe4d110fb845e"
+    },
+    {
+      "path": "canonical_evaluation\\gate_pre_shutdown.joblib",
+      "sha256": "0ef9f641cf99f52d489b11ce6b50963e5281392fa1de7b5f92d60f88aa502824"
+    },
+    {
+      "path": "canonical_evaluation\\post_shutdown_predictions.npz",
+      "sha256": "b1e76a4bb85616d4ed841a3bcae812455d6a0a1e20183dafb40057427148e5e8"
+    },
+    {
+      "path": "canonical_evaluation\\pre_shutdown_predictions.npz",
+      "sha256": "91ccad424bd80fd964b89032a7dbb9505d71f88c114e36b5f4d8f63c687e3478"
+    },
+    {
+      "path": "canonical_evaluation\\results.json",
+      "sha256": "fc4896e0e1bb1bd1493650997b965588f46841009b9f199a1d71f9a693a53fa1"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "device": "local CPU",
+  "runs": 30,
+  "median_ms": 9.511200012639165,
+  "p95_ms": 13.357944978633888,
+  "includes": "feature extraction and model prediction; excludes network and DCS reads",
+  "result": {
+    "origin": "2026-08-30 23:51:45",
+    "target_time": "2026-08-30 23:52:15",
+    "unit": "t/h",
+    "status": "ok",
+    "reason": null,
+    "prediction": 74.67599487304688
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "inputs_unchanged": true,
+  "status": "completed_research_not_promoted",
+  "files": [
+    {
+      "name": "block_uncertainty.json",
+      "sha256": "678be285bf2af4b6d8d9ec2528d0119cec299b002d5f35f41c122c7bd525dab5"
+    },
+    {
+      "name": "early_predictions.npz",
+      "sha256": "96a81576a6561e1a503fb87b224ff43c1a89dc7c61ff613cdc24890d98256c18"
+    },
+    {
+      "name": "early_progress.json",
+      "sha256": "1225ef2a12f686727fc8eb52908f54911e4cca5234c10d5c4777d41652c0607f"
+    },
+    {
+      "name": "early.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "early.json",
+      "sha256": "a547023098191f288cc311879e8b253f3f757921c82ee3a0473b82c7698de947"
+    },
+    {
+      "name": "early.log",
+      "sha256": "e557b6ab86c1308cbd65a46f50b1c65e1b4ad9d55ebfc8e050424c0e7d525b8a"
+    },
+    {
+      "name": "early.pid",
+      "sha256": "ed8ea76b4f4c2f30157ae091480d3307158e83f65db0fc385fc5dcd276cc5557"
+    },
+    {
+      "name": "input_manifest.json",
+      "sha256": "6aceab26685ec7d56a1042ab28cf8284116c24fdae1f9ff2d1f4dcf3cca7aa5d"
+    },
+    {
+      "name": "post_shutdown_predictions.npz",
+      "sha256": "6147611409096357f31fc1bd185391874c84f6a31c3aaf1b61ad278fdf88872c"
+    },
+    {
+      "name": "post_shutdown_progress.json",
+      "sha256": "88a05d736eb478990f4998cebfab39737af1e59640fe8b834f938598c6a5bf97"
+    },
+    {
+      "name": "post_shutdown.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "post_shutdown.json",
+      "sha256": "79a562310396a2e1fcbb17f311bcf1c7494d18ffdd0bac37dc65394ebf53ed39"
+    },
+    {
+      "name": "post_shutdown.log",
+      "sha256": "f7b533ed536d8c751071d8544f67f6ee307df8c6a0148c832d58c6b235e2fd39"
+    },
+    {
+      "name": "post_shutdown.pid",
+      "sha256": "6e012c8785939b986933deb325e117d5bd2ca23480329b52eee39faadd49eb1c"
+    },
+    {
+      "name": "pre_shutdown_predictions.npz",
+      "sha256": "8162b9fd6f38528eb454eaf70650ff34b4e3fab55f5a8dd1ee4dd2d70c97655e"
+    },
+    {
+      "name": "pre_shutdown_progress.json",
+      "sha256": "4200fcaf9344f8bb436a53dff78991dbd047c461f11a397138b4b56ab21c2b64"
+    },
+    {
+      "name": "pre_shutdown.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pre_shutdown.json",
+      "sha256": "32f2c5f0b291c4b1752a8c605f199440dcd56a081d69127e4419afeda6335cd4"
+    },
+    {
+      "name": "pre_shutdown.log",
+      "sha256": "c74f16e5b4fac62378b179d26b794db497ed2383f945eaffc736eec92643b373"
+    },
+    {
+      "name": "pre_shutdown.pid",
+      "sha256": "bcf61cc02f9e7c768e7e0fba7b80eb1784fe54e046cf91fe886b83f8eee7ef71"
+    },
+    {
+      "name": "summary.json",
+      "sha256": "5608922f4ab791e20c76031427a86c14bd4ef1cd2d4716f7550a550426f12af8"
+    }
+  ]
+}

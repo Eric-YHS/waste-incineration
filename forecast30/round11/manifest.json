@@ -1,0 +1,35 @@
+{
+  "status": "research_only_not_promoted",
+  "files": [
+    {
+      "name": "early_predictions.npz",
+      "bytes": 423855,
+      "sha256": "4be8bc50f0b5b74e64393289caa63dc6fcbf3c15d63e0911f8a873612e9b4c7c"
+    },
+    {
+      "name": "gate_post_shutdown.joblib",
+      "bytes": 2305,
+      "sha256": "83336ef866ff92f9ead578eb46ddda6a0dec2833937237108d5aa438d6af485c"
+    },
+    {
+      "name": "gate_pre_shutdown.joblib",
+      "bytes": 2305,
+      "sha256": "84c2c1e88c2b097e7d3f9e03996903bb70339fe57520c896a5ba00d41bce3a8c"
+    },
+    {
+      "name": "post_shutdown_predictions.npz",
+      "bytes": 433880,
+      "sha256": "1eba9907277734abee401a4ceb7301ebb8e7c91bac6aec53a40ca209169d9599"
+    },
+    {
+      "name": "pre_shutdown_predictions.npz",
+      "bytes": 649446,
+      "sha256": "721abec5eda5e723b13e6279f5bfa8f33a35fdd1fb4271237eb648bf581bd3c8"
+    },
+    {
+      "name": "results.json",
+      "bytes": 47844,
+      "sha256": "3087fd789878e7827a33cc73e85ccf1ee78ba2822daa0d9dfabfc9e6694275f9"
+    }
+  ]
+}
