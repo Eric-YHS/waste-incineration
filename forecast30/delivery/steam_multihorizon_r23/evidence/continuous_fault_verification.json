@@ -1,0 +1,488 @@
+{
+  "passed": true,
+  "streams": [
+    {
+      "day": 26,
+      "fault": "clean",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 271,
+        "degraded": 19
+      },
+      "recovery_seconds": 0,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.32115928016414713,
+          "recent_direction_all": 0.6787003610108303,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.5909167307727742,
+          "recent_direction_all": 0.5660377358490566,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.7340552891667181,
+          "recent_direction_all": 0.4901185770750988,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 0.8814477712306393,
+          "recent_direction_all": 0.5938864628820961,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 26,
+      "fault": "three_aux_missing",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 188,
+        "fallback": 84,
+        "degraded": 18
+      },
+      "recovery_seconds": 340,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.33417954427670915,
+          "recent_direction_all": 0.5054151624548736,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.538231788491303,
+          "recent_direction_all": 0.4490566037735849,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.6605196866122159,
+          "recent_direction_all": 0.391304347826087,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 0.8072825602568914,
+          "recent_direction_all": 0.4104803493449782,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 26,
+      "fault": "pressure_offset",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 195,
+        "degraded": 95
+      },
+      "recovery_seconds": 305,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.32243980655601306,
+          "recent_direction_all": 0.6714801444043321,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.5255530303379274,
+          "recent_direction_all": 0.6377358490566037,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.6793858524367743,
+          "recent_direction_all": 0.5573122529644269,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 0.8373356115349515,
+          "recent_direction_all": 0.5895196506550219,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 26,
+      "fault": "stale",
+      "statuses": {
+        "unavailable": 153,
+        "ok": 247,
+        "degraded": 19
+      },
+      "recovery_seconds": 0,
+      "monitoring": {
+        "60": {
+          "issued": 266,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.3069313863520566,
+          "recent_direction_all": 0.6798418972332015,
+          "coverage": 0.6333333333333333
+        },
+        "120": {
+          "issued": 266,
+          "scored": 241,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.5542417027643607,
+          "recent_direction_all": 0.5809128630705395,
+          "coverage": 0.6333333333333333
+        },
+        "180": {
+          "issued": 266,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.7428315341732908,
+          "recent_direction_all": 0.49344978165938863,
+          "coverage": 0.6333333333333333
+        },
+        "300": {
+          "issued": 266,
+          "scored": 205,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 0.9398108877786776,
+          "recent_direction_all": 0.5804878048780487,
+          "coverage": 0.6333333333333333
+        }
+      }
+    },
+    {
+      "day": 26,
+      "fault": "target_bad",
+      "statuses": {
+        "unavailable": 213,
+        "ok": 188,
+        "degraded": 18
+      },
+      "recovery_seconds": 340,
+      "monitoring": {
+        "60": {
+          "issued": 206,
+          "scored": 181,
+          "unscored": 13,
+          "pending": 12,
+          "recent_mae": 0.25583100714077606,
+          "recent_direction_all": 0.7569060773480663,
+          "coverage": 0.49047619047619045
+        },
+        "120": {
+          "issued": 206,
+          "scored": 157,
+          "unscored": 25,
+          "pending": 24,
+          "recent_mae": 0.4914180974292148,
+          "recent_direction_all": 0.6560509554140127,
+          "coverage": 0.49047619047619045
+        },
+        "180": {
+          "issued": 206,
+          "scored": 146,
+          "unscored": 24,
+          "pending": 36,
+          "recent_mae": 0.662149873498368,
+          "recent_direction_all": 0.5684931506849316,
+          "coverage": 0.49047619047619045
+        },
+        "300": {
+          "issued": 206,
+          "scored": 122,
+          "unscored": 24,
+          "pending": 60,
+          "recent_mae": 0.9239174889736488,
+          "recent_direction_all": 0.5737704918032787,
+          "coverage": 0.49047619047619045
+        }
+      }
+    },
+    {
+      "day": 28,
+      "fault": "clean",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 283,
+        "degraded": 7
+      },
+      "recovery_seconds": 0,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.39379241061985276,
+          "recent_direction_all": 0.7292418772563177,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.6484129707768278,
+          "recent_direction_all": 0.8226415094339623,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.7318500624343812,
+          "recent_direction_all": 0.8735177865612648,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 0.9708506155222264,
+          "recent_direction_all": 0.8122270742358079,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 28,
+      "fault": "three_aux_missing",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 191,
+        "fallback": 84,
+        "degraded": 15
+      },
+      "recovery_seconds": 340,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.43321475913808666,
+          "recent_direction_all": 0.5270758122743683,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.6964603064195165,
+          "recent_direction_all": 0.5660377358490566,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.8208852775483263,
+          "recent_direction_all": 0.5573122529644269,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 1.1920172012528998,
+          "recent_direction_all": 0.48034934497816595,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 28,
+      "fault": "pressure_offset",
+      "statuses": {
+        "unavailable": 129,
+        "ok": 198,
+        "degraded": 92
+      },
+      "recovery_seconds": 305,
+      "monitoring": {
+        "60": {
+          "issued": 290,
+          "scored": 277,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.4110506519083512,
+          "recent_direction_all": 0.7220216606498195,
+          "coverage": 0.6904761904761905
+        },
+        "120": {
+          "issued": 290,
+          "scored": 265,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.6677136115308078,
+          "recent_direction_all": 0.7773584905660378,
+          "coverage": 0.6904761904761905
+        },
+        "180": {
+          "issued": 290,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.784198776064183,
+          "recent_direction_all": 0.7707509881422925,
+          "coverage": 0.6904761904761905
+        },
+        "300": {
+          "issued": 290,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 1.2094298450186785,
+          "recent_direction_all": 0.6986899563318777,
+          "coverage": 0.6904761904761905
+        }
+      }
+    },
+    {
+      "day": 28,
+      "fault": "stale",
+      "statuses": {
+        "unavailable": 153,
+        "ok": 259,
+        "degraded": 7
+      },
+      "recovery_seconds": 0,
+      "monitoring": {
+        "60": {
+          "issued": 266,
+          "scored": 253,
+          "unscored": 1,
+          "pending": 12,
+          "recent_mae": 0.3963937872483325,
+          "recent_direction_all": 0.7549407114624506,
+          "coverage": 0.6333333333333333
+        },
+        "120": {
+          "issued": 266,
+          "scored": 241,
+          "unscored": 1,
+          "pending": 24,
+          "recent_mae": 0.6844936070105841,
+          "recent_direction_all": 0.8215767634854771,
+          "coverage": 0.6333333333333333
+        },
+        "180": {
+          "issued": 266,
+          "scored": 229,
+          "unscored": 1,
+          "pending": 36,
+          "recent_mae": 0.7806674674088258,
+          "recent_direction_all": 0.8602620087336245,
+          "coverage": 0.6333333333333333
+        },
+        "300": {
+          "issued": 266,
+          "scored": 205,
+          "unscored": 1,
+          "pending": 60,
+          "recent_mae": 1.0463684454196838,
+          "recent_direction_all": 0.7951219512195122,
+          "coverage": 0.6333333333333333
+        }
+      }
+    },
+    {
+      "day": 28,
+      "fault": "target_bad",
+      "statuses": {
+        "unavailable": 213,
+        "ok": 191,
+        "degraded": 15
+      },
+      "recovery_seconds": 340,
+      "monitoring": {
+        "60": {
+          "issued": 206,
+          "scored": 181,
+          "unscored": 13,
+          "pending": 12,
+          "recent_mae": 0.4306706802621072,
+          "recent_direction_all": 0.7624309392265194,
+          "coverage": 0.49047619047619045
+        },
+        "120": {
+          "issued": 206,
+          "scored": 157,
+          "unscored": 25,
+          "pending": 24,
+          "recent_mae": 0.7575773008310112,
+          "recent_direction_all": 0.8471337579617835,
+          "coverage": 0.49047619047619045
+        },
+        "180": {
+          "issued": 206,
+          "scored": 146,
+          "unscored": 24,
+          "pending": 36,
+          "recent_mae": 0.7707475636103381,
+          "recent_direction_all": 0.863013698630137,
+          "coverage": 0.49047619047619045
+        },
+        "300": {
+          "issued": 206,
+          "scored": 122,
+          "unscored": 24,
+          "pending": 60,
+          "recent_mae": 1.0880248898365459,
+          "recent_direction_all": 0.7950819672131147,
+          "coverage": 0.49047619047619045
+        }
+      }
+    }
+  ],
+  "scope": "Ten 35-minute real-history streams with synthetic faults, exact-label accounting and recovery. Not all faults, not field validation; reported errors include the intentionally injected inputs."
+}

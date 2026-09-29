@@ -1,0 +1,82 @@
+{
+  "selection_rule": "Maximum mean four-horizon balanced direction over the three validation intervals; primary seed42 only; evaluation metrics not read by selection.",
+  "selected": {
+    "config": "short_regression",
+    "mean_validation_balanced_direction": 0.7757667221201592,
+    "parameters": 17988,
+    "fold_scores": {
+      "early": 0.7853267785891695,
+      "pre_shutdown": 0.7826828755711245,
+      "post_shutdown": 0.7592905122001838
+    }
+  },
+  "candidates": [
+    {
+      "config": "short_regression",
+      "mean_validation_balanced_direction": 0.7757667221201592,
+      "parameters": 17988,
+      "fold_scores": {
+        "early": 0.7853267785891695,
+        "pre_shutdown": 0.7826828755711245,
+        "post_shutdown": 0.7592905122001838
+      }
+    },
+    {
+      "config": "short_direction",
+      "mean_validation_balanced_direction": 0.7751899753641495,
+      "parameters": 17988,
+      "fold_scores": {
+        "early": 0.7860624437216107,
+        "pre_shutdown": 0.7808773508476738,
+        "post_shutdown": 0.7586301315231637
+      }
+    },
+    {
+      "config": "multiscale_direction",
+      "mean_validation_balanced_direction": 0.7743174178760981,
+      "parameters": 35972,
+      "fold_scores": {
+        "early": 0.7831781357531582,
+        "pre_shutdown": 0.7812041653424915,
+        "post_shutdown": 0.7585699525326441
+      }
+    },
+    {
+      "config": "tf_short_regression",
+      "mean_validation_balanced_direction": 0.7661705185937883,
+      "parameters": 21572,
+      "fold_scores": {
+        "early": 0.7761428405604179,
+        "pre_shutdown": 0.7734273560792331,
+        "post_shutdown": 0.7489413591417142
+      }
+    },
+    {
+      "config": "tf_short_direction",
+      "mean_validation_balanced_direction": 0.7643730746202214,
+      "parameters": 21572,
+      "fold_scores": {
+        "early": 0.7733007004576072,
+        "pre_shutdown": 0.773553992700273,
+        "post_shutdown": 0.7462645307027838
+      }
+    },
+    {
+      "config": "tf_multiscale_direction",
+      "mean_validation_balanced_direction": 0.7697680696995145,
+      "parameters": 43140,
+      "fold_scores": {
+        "early": 0.7793694489125391,
+        "pre_shutdown": 0.7782712886593166,
+        "post_shutdown": 0.7516634715266879
+      }
+    }
+  ],
+  "release_fold": {
+    "name": "release",
+    "train_end": "2026-08-21",
+    "tune_end": "2026-08-26",
+    "eval_end": "2026-08-31T00:00:01"
+  },
+  "confirmation": "Report seed123 sensitivity without choosing whichever seed has better evaluation; no test-driven seed selection"
+}

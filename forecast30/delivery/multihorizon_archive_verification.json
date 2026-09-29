@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "archive_bytes": 233669,
+  "sha256": "511c44140f1867f81caa298cecc5f76630cfa5854c5993e17ff84dd980327757",
+  "extracted_selftest": {
+    "passed": true,
+    "records": 360,
+    "horizons": [
+      60,
+      120,
+      180,
+      300
+    ],
+    "scope": "Manifest and example runtime parity; not field acceptance"
+  },
+  "cli_records": 360,
+  "tamper_rejected": true,
+  "scope": "Actual extracted package in same installed Python environment; not cross-platform certification"
+}

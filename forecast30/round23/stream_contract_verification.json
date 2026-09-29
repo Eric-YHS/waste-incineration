@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "scope": "Synthetic stream accounting and cadence; not learned-model forecast performance",
+  "monitoring": {
+    "60": {
+      "issued": 114,
+      "scored": 99,
+      "unscored": 3,
+      "pending": 12,
+      "recent_mae": 5.885303467911941e-15,
+      "recent_direction_all": 1.0,
+      "coverage": 0.9421487603305785
+    },
+    "120": {
+      "issued": 114,
+      "scored": 87,
+      "unscored": 3,
+      "pending": 24,
+      "recent_mae": 2.9401768376280007e-15,
+      "recent_direction_all": 1.0,
+      "coverage": 0.9421487603305785
+    },
+    "180": {
+      "issued": 114,
+      "scored": 78,
+      "unscored": 1,
+      "pending": 35,
+      "recent_mae": 3.09723756613377e-15,
+      "recent_direction_all": 1.0,
+      "coverage": 0.9421487603305785
+    },
+    "300": {
+      "issued": 114,
+      "scored": 54,
+      "unscored": 1,
+      "pending": 59,
+      "recent_mae": 0.0,
+      "recent_direction_all": 1.0,
+      "coverage": 0.9421487603305785
+    }
+  }
+}

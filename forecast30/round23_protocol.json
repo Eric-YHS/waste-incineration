@@ -1,0 +1,41 @@
+{
+  "status": "preregistered_development_experiment",
+  "cadence_seconds": 5,
+  "horizons_seconds": [
+    60,
+    120,
+    180,
+    300
+  ],
+  "target": "Original point flow minus current flow, no future smoothing",
+  "inputs": "Existing 12 channels; short330 seconds versus fine330+coarse1230 seconds",
+  "architectures": [
+    "short_regression",
+    "short_direction",
+    "multiscale_direction"
+  ],
+  "direction_loss": "0.2 * BCE(predicted physical delta / 0.2, true delta > 0), weighted by min(abs(true delta)/0.2,1); same delta head defines reported direction",
+  "regression_loss": "Huber beta 0.2 on training-std-scaled deltas, equal weighting across four horizons",
+  "checkpoint": "Maximum mean validation nonzero balanced direction across horizons; tie within 0.0001 resolved by lower normalized MAE",
+  "max_epochs": 50,
+  "early_stop": 8,
+  "seed": 42,
+  "confirmation_seed": 123,
+  "baselines": [
+    "persistence",
+    "previous60s linear trend",
+    "training majority direction",
+    "Ridge with history up to20min"
+  ],
+  "split": "Existing three chronological folds; all future labels precede split boundary by strict t+300 < boundary",
+  "limitations": "Seen-month development; current historical-normal scope; no enterprise accuracy threshold or guaranteed trend correctness",
+  "extension_after_tcn_comparison": {
+    "architectures": [
+      "tf_short_regression",
+      "tf_short_direction",
+      "tf_multiscale_direction"
+    ],
+    "reason": "Check whether prior 30-second attention advantage transfers to longer horizons; unchanged fold/loss/training-budget/checkpoint criterion",
+    "numeric_path": "MHA fastpath disabled for both GPU export and CPU"
+  }
+}

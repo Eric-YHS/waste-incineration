@@ -1,0 +1,78 @@
+{
+  "n": 86395,
+  "zero_n": 877,
+  "models": {
+    "candidate": {
+      "all": {
+        "n": 86395,
+        "direction_accuracy": 0.808090745992245
+      },
+      "nonzero": {
+        "n": 85518,
+        "direction_accuracy": 0.81637783858369
+      },
+      "zero": {
+        "n": 877,
+        "direction_accuracy": 0.0
+      },
+      "abs_lt_02": {
+        "n": 33132,
+        "direction_accuracy": 0.6366956416757213
+      },
+      "abs_gt_05": {
+        "n": 19680,
+        "direction_accuracy": 0.9683434959349594
+      }
+    },
+    "tcn": {
+      "all": {
+        "n": 86395,
+        "direction_accuracy": 0.7982406389258637
+      },
+      "nonzero": {
+        "n": 85518,
+        "direction_accuracy": 0.8064267171823476
+      },
+      "zero": {
+        "n": 877,
+        "direction_accuracy": 0.0
+      },
+      "abs_lt_02": {
+        "n": 33132,
+        "direction_accuracy": 0.633737776168055
+      },
+      "abs_gt_05": {
+        "n": 19680,
+        "direction_accuracy": 0.9533028455284552
+      }
+    },
+    "persistence": {
+      "all": {
+        "n": 86395,
+        "direction_accuracy": 0.010151050408009723
+      },
+      "nonzero": {
+        "n": 85518,
+        "direction_accuracy": 0.0
+      },
+      "zero": {
+        "n": 877,
+        "direction_accuracy": 1.0
+      },
+      "abs_lt_02": {
+        "n": 33132,
+        "direction_accuracy": 0.026469878063503562
+      },
+      "abs_gt_05": {
+        "n": 19680,
+        "direction_accuracy": 0.0
+      }
+    }
+  },
+  "actual_direction_counts": {
+    "up": 41162,
+    "down": 44356,
+    "unchanged": 877
+  },
+  "definition": "Exact sign match for original 30-second changes; zero is its own category; all = 86395 paired seen-month replay samples, not independent test."
+}

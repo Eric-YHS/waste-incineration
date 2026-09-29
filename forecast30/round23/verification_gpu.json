@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "gpu": true,
+  "folds": [
+    {
+      "fold": "early",
+      "train": 45948,
+      "validation": 34425,
+      "evaluation": 51703
+    },
+    {
+      "fold": "pre_shutdown",
+      "train": 63177,
+      "validation": 34500,
+      "evaluation": 51780
+    },
+    {
+      "fold": "post_shutdown",
+      "train": 103573,
+      "validation": 51780,
+      "evaluation": 34500
+    }
+  ]
+}
